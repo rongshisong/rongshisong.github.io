@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "site": {
+    "url": "https://rongshisong.github.io",
+    "title": "Shi Song Rong, MD, PhD — Ocular Genomics & Ophthalmology",
+    "description": "Shi Song Rong, MD, PhD, is a Research Scientist at Mass Eye and Ear and Harvard Medical School working on glaucoma genetics, ocular genomics, and inherited eye disease.",
+    "language": "en",
+    "theme_color": "#f5f1e9",
+    "last_updated": "December 2026",
+    "og_image": "assets/img/og-card.jpg"
+  },
+  "identity": {
+    "name": "Shi Song Rong",
+    "first_name": "Shi Song",
+    "last_name": "Rong",
+    "credentials": "MD, PhD",
+    "alternate_names": ["Shisong Rong"],
+    "job_title": "Research Scientist",
+    "affiliations": [
+      "Ocular Genomics Institute, Mass Eye and Ear, Mass General Brigham",
+      "Harvard Medical School"
+    ],
+    "alumni_of": [
+      "The Chinese University of Hong Kong",
+      "Capital Medical University",
+      "Beijing Tongren Hospital"
+    ],
+    "knows_about": [
+      "Ophthalmology",
+      "Glaucoma genetics",
+      "Ocular genomics",
+      "Inherited eye disease",
+      "Zebrafish disease models",
+      "Systematic reviews and meta-analysis",
+      "Translational ophthalmology"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Ocular genomics · Ophthalmology · Harvard Medical School",
+    "statement": "Understanding how genetic variation shapes glaucoma and inherited eye disease — from variant discovery to mechanism, and toward translation.",
+    "roles": [
+      "Research Scientist, Ocular Genomics Institute · Mass Eye and Ear, Mass General Brigham, Harvard Medical School",
+      "Instructor, Medical Language Program · Harvard Medical School"
+    ],
+    "portrait": "assets/img/portrait.jpg",
+    "portrait_alt": "Portrait of Shi Song Rong in a library",
+    "portrait_caption": "Ocular Genomics Institute"
+  },
+  "links": [
+    {
+      "key": "scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=xT9lmlUAAAAJ&hl=en"
+    },
+    {
+      "key": "orcid",
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0001-8352-6363"
+    },
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rong-shi-song/"
+    },
+    {
+      "key": "researchgate",
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Shi-Song-Rong-2"
+    },
+    {
+      "key": "github",
+      "label": "GitHub",
+      "url": "https://github.com/rongshisong"
+    }
+  ],
+  "metrics": {
+    "source": "Google Scholar",
+    "as_of": "December 2026",
+    "items": [
+      {
+        "label": "Citations",
+        "value": "3,218"
+      },
+      {
+        "label": "h-index",
+        "value": "30"
+      },
+      {
+        "label": "i10-index",
+        "value": "46"
+      }
+    ]
+  },
+  "about": {
+    "label": "About",
+    "heading": "Genetics, mechanism, translation.",
+    "paragraphs": [
+      "I am a Research Scientist at the Ocular Genomics Institute, Department of Ophthalmology, Mass Eye and Ear, Mass General Brigham, and Harvard Medical School. I am also an Instructor in the Medical Language Program at Harvard Medical School.",
+      "My research focuses on the genetic architecture of glaucoma and inherited ocular disease. I combine genome-wide association, rare-variant analysis, and cross-ancestry meta-analysis with functional work in zebrafish, aiming to connect genetic signals to disease mechanisms and to inform new diagnostics and treatments.",
+      "I received my MD from Capital Medical University and my PhD in Ophthalmology and Visual Sciences from The Chinese University of Hong Kong. Alongside discovery, I work on evidence synthesis and translational questions in ophthalmology — from epidemiology and biomarkers to clinical-trial registries — and contribute to medical education."
+    ],
+    "keywords": [
+      "Glaucoma genetics",
+      "Ocular genomics",
+      "Inherited eye disease",
+      "Zebrafish disease models",
+      "Translational ophthalmology",
+      "Medical education"
+    ]
+  },
+  "research": {
+    "label": "Research",
+    "heading": "From variants to function.",
+    "intro": "Four connected themes run through my work: the genetic architecture of glaucoma, functional genomics in zebrafish, complex ocular traits, and translational ophthalmology.",
+    "themes": [
+      {
+        "title": "Glaucoma genomics",
+        "text": "Mapping the genetic architecture of primary open-angle, angle-closure, pigmentary, and normal-tension glaucoma through genome-wide association, rare-variant discovery, and cross-ancestry meta-analysis.",
+        "keywords": ["POAG", "PACG", "Pigment dispersion", "GWAS"]
+      },
+      {
+        "title": "Functional genomics in zebrafish",
+        "text": "Testing how candidate glaucoma genes shape eye development and visual behavior in vivo, using zebrafish loss-of-function models and quantitative visual-motor assays.",
+        "keywords": ["Zebrafish", "Visual-motor response", "Disease models", "Gene function"]
+      },
+      {
+        "title": "Complex ocular traits",
+        "text": "Studying shared and distinct genetic influences across myopia, diabetic retinopathy, age-related macular degeneration, keratoconus, and other ocular phenotypes, often through systematic reviews and meta-analyses.",
+        "keywords": ["Myopia", "Retina", "Keratoconus", "Evidence synthesis"]
+      },
+      {
+        "title": "Translation and evidence",
+        "text": "Connecting genomic and biomarker evidence to clinical questions — including diagnostics, therapeutic delivery, trial transparency, and the epidemiology of ophthalmic disease.",
+        "keywords": ["Biomarkers", "Diagnostics", "Therapeutics", "Clinical trials"]
+      }
+    ]
+  },
+  "publications": {
+    "label": "Publications",
+    "heading": "Selected work.",
+    "intro": "A chronological selection of papers that trace the throughline of my research — from gene discovery and functional validation to evidence synthesis.",
+    "note": "Citation counts are from Google Scholar and are shown where available."
+  },
+  "publications_page": {
+    "label": "Publications",
+    "heading": "Published work.",
+    "intro": "A complete record of journal articles, reviews, meta-analyses, and book chapters, including 12 articles in Chinese-language journals.",
+    "note": "Citation counts are from Google Scholar (December 2026); zero counts are omitted."
+  },
+  "background": {
+    "label": "Background",
+    "heading": "Training and appointments.",
+    "intro": "A path through medicine, ophthalmology, genomics, and medical education.",
+    "appointments": [
+      {
+        "start": "2026",
+        "end": "Present",
+        "role": "Instructor",
+        "org": "Medical Language Program, Harvard Medical School"
+      },
+      {
+        "start": "2020",
+        "end": "Present",
+        "role": "Research Scientist",
+        "org": "Ocular Genomics Institute, Department of Ophthalmology, Mass Eye and Ear, Mass General Brigham, Harvard Medical School"
+      },
+      {
+        "start": "2016",
+        "end": "2020",
+        "role": "Research Fellow",
+        "org": "Department of Ophthalmology, Harvard Medical School"
+      },
+      {
+        "start": "2014",
+        "end": "2015",
+        "role": "Postdoctoral Researcher",
+        "org": "Department of Ophthalmology and Visual Sciences, The Chinese University of Hong Kong"
+      }
+    ],
+    "education": [
+      {
+        "start": "2011",
+        "end": "2014",
+        "role": "PhD, Ophthalmology and Visual Sciences",
+        "org": "The Chinese University of Hong Kong"
+      },
+      {
+        "start": "2008",
+        "end": "2011",
+        "role": "MMed, Ophthalmology",
+        "org": "Beijing Tongren Hospital"
+      },
+      {
+        "start": "2003",
+        "end": "2008",
+        "role": "MD, Medicine",
+        "org": "Capital Medical University"
+      }
+    ]
+  },
+  "code": {
+    "label": "Code",
+    "heading": "Open code.",
+    "intro": "Methods and analysis workflows I have developed and shared.",
+    "projects": [
+      {
+        "name": "zebrafish_VMR_analysis",
+        "description": "An R workflow for recoding raw activity data and analyzing visual motor response (VMR) and acoustically evoked behavior response (AEBR) in zebrafish larvae recorded with ZebraLab.",
+        "url": "https://github.com/rongshisong/zebrafish_VMR_analysis",
+        "language": "R",
+        "note": "Under active development"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Glaucoma genetics, ocular genomics, and translational ophthalmology.",
+    "colophon": "Data-driven and statically built."
+  }
+}

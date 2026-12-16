@@ -1,0 +1,48 @@
+<header class="page-header">
+  <div class="container page-header-grid">
+    <div class="page-header-copy">
+      <p class="eyebrow">{{PUBLICATIONS_PAGE_LABEL}}</p>
+      <h1 class="page-title">{{PUBLICATIONS_PAGE_HEADING}}</h1>
+      <p class="page-lead">{{PUBLICATIONS_PAGE_INTRO}}</p>
+    </div>
+    <div class="page-header-aside" aria-label="Publication overview">
+      <p class="page-count">{{PUBLICATIONS_TOTAL}}</p>
+      <p class="page-count-label">publications<br>{{PUBLICATIONS_SPAN}}</p>
+    </div>
+  </div>
+</header>
+
+<section class="publications-section" aria-labelledby="publication-list-title">
+  <div class="container">
+    <h2 class="sr-only" id="publication-list-title">All publications</h2>
+
+    <div class="pub-toolbar">
+      <div class="field field-search">
+        <label for="pub-search">Search</label>
+        <div class="search-wrap">
+          <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="pub-search" type="search" placeholder="Title, author, journal…" autocomplete="off" data-pub-search>
+        </div>
+      </div>
+      <div class="field field-sort">
+        <label for="pub-sort">Sort</label>
+        <select id="pub-sort" data-pub-sort>
+          <option value="newest">Newest first</option>
+          <option value="cited">Most cited</option>
+        </select>
+      </div>
+      <p class="pub-count" aria-live="polite" data-pub-count>Showing {{PUBLICATIONS_TOTAL}} of {{PUBLICATIONS_TOTAL}} publications</p>
+    </div>
+
+    <div class="pub-list pub-list--full" data-pub-list>
+      {{ALL_PUBLICATIONS}}
+    </div>
+
+    <div class="pub-empty" data-pub-empty hidden>
+      <p>No publications match that search.</p>
+      <button class="text-button" type="button" data-pub-reset>Clear search</button>
+    </div>
+
+    <p class="pub-page-note">{{PUBLICATIONS_PAGE_NOTE}}</p>
+  </div>
+</section>

@@ -1,0 +1,4607 @@
+{
+  "10.1007/978-4-431-56511-6_16": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          13
+        ]
+      ],
+      "date-time": "2026-11-13T03:48:01Z",
+      "timestamp": 1794541681238,
+      "version": "4.9.1"
+    },
+    "publisher-location": "Tokyo",
+    "reference-count": 149,
+    "publisher": "Springer Japan",
+    "isbn-type": [
+      {
+        "value": "9784431565093",
+        "type": "print"
+      },
+      {
+        "value": "9784431565116",
+        "type": "electronic"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2017-01-01T00:00:00Z",
+          "timestamp": 1483228800000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 0,
+        "URL": "http://www.springer.com/tdm"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1007/978-4-431-56511-6_16",
+    "type": "book-chapter",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          4,
+          24
+        ]
+      ],
+      "date-time": "2017-04-24T03:39:26Z",
+      "timestamp": 1493005166000
+    },
+    "page": "209-229",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Genome-Wide Association Study of Age-Related Eye Diseases in Chinese Population"
+    ],
+    "prefix": "10.1007",
+    "author": [
+      {
+        "given": "Li Jia",
+        "family": "Chen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shi Song",
+        "family": "Rong",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chi Pui",
+        "family": "Pang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2017,
+          4,
+          25
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "issue": "5720",
+        "key": "16_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "385",
+        "DOI": "10.1126/science.1109557",
+        "volume": "308",
+        "author": "RJ Klein",
+        "year": "2005",
+        "unstructured": "Klein RJ, Zeiss C, Chew EY, et al. Complement factor H polymorphism in age-related macular degeneration. Science. 2005;308(5720):385–9.",
+        "journal-title": "Science"
+      },
+      {
+        "issue": "5801",
+        "key": "16_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "989",
+        "DOI": "10.1126/science.1133807",
+        "volume": "314",
+        "author": "A Dewan",
+        "year": "2006",
+        "unstructured": "Dewan A, Liu M, Hartman S, et al. HTRA1 promoter polymorphism in wet age-related macular degeneration. Science. 2006;314(5801):989–92.",
+        "journal-title": "Science"
+      },
+      {
+        "key": "16_CR3",
+        "first-page": "1536",
+        "volume": "12",
+        "author": "LJ Chen",
+        "year": "2006",
+        "unstructured": "Chen LJ, Liu DT, Tam PO, et al. Association of complement factor H polymorphisms with exudative age-related macular degeneration. Mol Vis. 2006;12:1536–42.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "issue": "8",
+        "key": "16_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "3312",
+        "DOI": "10.1167/iovs.07-1517",
+        "volume": "49",
+        "author": "TK Ng",
+        "year": "2008",
+        "unstructured": "Ng TK, Chen LJ, Liu DT, et al. Multiple gene polymorphisms in the complement factor h gene are associated with exudative age-related macular degeneration in Chinese. Invest Ophthalmol Vis Sci. 2008;49(8):3312–7.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "2357",
+        "DOI": "10.1167/iovs.07-1520",
+        "volume": "49",
+        "author": "PO Tam",
+        "year": "2008",
+        "unstructured": "Tam PO, Ng TK, Liu DT, et al. HTRA1 variants in exudative age-related macular degeneration and interactions with smoking and CFH. Invest Ophthalmol Vis Sci. 2008;49(6):2357–65.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "433",
+        "DOI": "10.1038/ng.2578",
+        "volume": "45",
+        "author": "LG Fritsche",
+        "year": "2013",
+        "unstructured": "Fritsche LG, Chen W, Schu M, et al. Seven new loci associated with age-related macular degeneration. Nat Genet. 2013;45(4):433–9.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "key": "16_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "6063",
+        "DOI": "10.1038/ncomms7063",
+        "volume": "6",
+        "author": "CY Cheng",
+        "year": "2015",
+        "unstructured": "Cheng CY, Yamashiro K, Chen LJ, et al. New loci and coding variants confer risk for age-related macular degeneration in East Asians. Nat Commun. 2015;6:6063.",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "16_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "6687",
+        "DOI": "10.1038/ncomms7687",
+        "volume": "6",
+        "author": "LZ Huang",
+        "year": "2015",
+        "unstructured": "Huang LZ, Li YJ, Xie XF, et al. Whole-exome sequencing implicates UBE3D in age-related macular degeneration in East Asian populations. Nat Commun. 2015;6:6687.",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "316",
+        "DOI": "10.1016/j.survophthal.2006.05.001",
+        "volume": "51",
+        "author": "S Haddad",
+        "year": "2006",
+        "unstructured": "Haddad S, Chen CA, Santangelo SL, Seddon JM. The genetics of age-related macular degeneration: a review of progress to date. Surv Ophthalmol. 2006;51(4):316–63.",
+        "journal-title": "Surv Ophthalmol"
+      },
+      {
+        "issue": "5",
+        "key": "16_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "921",
+        "DOI": "10.1016/j.ophtha.2009.10.007",
+        "volume": "117",
+        "author": "R Kawasaki",
+        "year": "2010",
+        "unstructured": "Kawasaki R, Yasuda M, Song SJ, et al. The prevalence of age-related macular degeneration in Asians: a systematic review and meta-analysis. Ophthalmology. 2010;117(5):921–7.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "1",
+        "key": "16_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "19",
+        "DOI": "10.1016/j.preteyeres.2009.10.001",
+        "volume": "29",
+        "author": "A Laude",
+        "year": "2010",
+        "unstructured": "Laude A, Cackett PD, Vithana EN, et al. Polypoidal choroidal vasculopathy and neovascular age-related macular degeneration: same or different disease? Prog Retin Eye Res. 2010;29(1):19–29.",
+        "journal-title": "Prog Retin Eye Res"
+      },
+      {
+        "issue": "12",
+        "key": "16_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "1646",
+        "DOI": "10.1001/archopht.116.12.1646",
+        "volume": "116",
+        "author": "CC Klaver",
+        "year": "1998",
+        "unstructured": "Klaver CC, Wolfs RC, Assink JJ, van Duijn CM, Hofman A, de Jong PT. Genetic risk of age-related maculopathy. Population-based familial aggregation study. Arch Ophthalmol. 1998;116(12):1646–51.",
+        "journal-title": "Arch Ophthalmol"
+      },
+      {
+        "issue": "1",
+        "key": "16_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "139",
+        "DOI": "10.1007/s00439-006-0187-0",
+        "volume": "120",
+        "author": "N Gotoh",
+        "year": "2006",
+        "unstructured": "Gotoh N, Yamada R, Hiratani H, et al. No association between complement factor H gene polymorphism and exudative age-related macular degeneration in Japanese. Hum Genet. 2006;120(1):139–43.",
+        "journal-title": "Hum Genet"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "339",
+        "DOI": "10.1016/j.ophtha.2010.06.040",
+        "volume": "118",
+        "author": "N Kondo",
+        "year": "2011",
+        "unstructured": "Kondo N, Bessho H, Honda S, Negi A. Complement factor H Y402H variant and risk of age-related macular degeneration in Asians: a systematic review and meta-analysis. Ophthalmology. 2011;118(2):339–44.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "10",
+        "key": "16_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "906",
+        "DOI": "10.1038/ng.661",
+        "volume": "42",
+        "author": "G Thorleifsson",
+        "year": "2010",
+        "unstructured": "Thorleifsson G, Walters GB, Hewitt AW, et al. Common variants near CAV1 and CAV2 are associated with primary open-angle glaucoma. Nat Genet. 2010;42(10):906–9.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "3797",
+        "DOI": "10.1167/iovs.14-14370",
+        "volume": "55",
+        "author": "Y Chen",
+        "year": "2014",
+        "unstructured": "Chen Y, Chen X, Wang L, Hughes G, Qian S, Sun X. Extended association study of PLEKHA7 and COL11A1 with primary angle closure glaucoma in a Han Chinese population. Invest Ophthalmol Vis Sci. 2014;55(6):3797–802.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "3",
+        "key": "16_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "189",
+        "DOI": "10.1002/humu.10053",
+        "volume": "19",
+        "author": "CP Pang",
+        "year": "2002",
+        "unstructured": "Pang CP, Lam DS. Differential occurrence of mutations causative of eye diseases in the Chinese population. Hum Mutat. 2002;19(3):189–208.",
+        "journal-title": "Hum Mutat"
+      },
+      {
+        "issue": "18",
+        "key": "16_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "2077",
+        "DOI": "10.1093/hmg/11.18.2077",
+        "volume": "11",
+        "author": "M Faucher",
+        "year": "2002",
+        "unstructured": "Faucher M, Anctil JL, Rodrigue MA, et al. Founder TIGR/myocilin mutations for glaucoma in the Quebec population. Hum Mol Genet. 2002;11(18):2077–90.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "5",
+        "key": "16_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "899",
+        "DOI": "10.1093/hmg/8.5.899",
+        "volume": "8",
+        "author": "JH Fingert",
+        "year": "1999",
+        "unstructured": "Fingert JH, Heon E, Liebmann JM, et al. Analysis of myocilin mutations in 1703 glaucoma patients from five different populations. Hum Mol Genet. 1999;8(5):899–905.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "key": "16_CR20",
+        "first-page": "284",
+        "volume": "11",
+        "author": "N Weisschuh",
+        "year": "2005",
+        "unstructured": "Weisschuh N, Neumann D, Wolf C, Wissinger B, Gramer E. Prevalence of myocilin and optineurin sequence variants in German normal tension glaucoma patients. Mol Vis. 2005;11:284–7.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "issue": "5",
+        "key": "16_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "377",
+        "DOI": "10.1097/01.ijg.0000133149.37063.84",
+        "volume": "13",
+        "author": "BJ Fan",
+        "year": "2004",
+        "unstructured": "Fan BJ, Leung YF, Pang CP, et al. Polymorphisms in the myocilin promoter unrelated to the risk and severity of primary open-angle glaucoma. J Glaucoma. 2004;13(5):377–84.",
+        "journal-title": "J Glaucoma"
+      },
+      {
+        "key": "16_CR22",
+        "first-page": "625",
+        "volume": "11",
+        "author": "BJ Fan",
+        "year": "2005",
+        "unstructured": "Fan BJ, Wang DY, Fan DS, et al. SNPs and interaction analyses of myocilin, optineurin, and apolipoprotein E in primary open angle glaucoma patients. Mol Vis. 2005;11:625–31.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "e339",
+        "DOI": "10.1016/S2214-109X(13)70113-X",
+        "volume": "1",
+        "author": "RR Bourne",
+        "year": "2013",
+        "unstructured": "Bourne RR, Stevens GA, White RA, et al. Causes of vision loss worldwide, 1990-2010: a systematic analysis. Lancet Glob Health. 2013;1(6):e339–49.",
+        "journal-title": "Lancet Glob Health"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "e106",
+        "DOI": "10.1016/S2214-109X(13)70145-1",
+        "volume": "2",
+        "author": "WL Wong",
+        "year": "2014",
+        "unstructured": "Wong WL, Su X, Li X, et al. Global prevalence of age-related macular degeneration and disease burden projection for 2020 and 2040: a systematic review and meta-analysis. Lancet Glob Health. 2014;2(2):e106–16.",
+        "journal-title": "Lancet Glob Health"
+      },
+      {
+        "key": "16_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "32",
+        "DOI": "10.1097/APO.0b013e31827ff5bc",
+        "volume": "2",
+        "author": "LS Lim",
+        "year": "2013",
+        "unstructured": "Lim LS, Cheung CMG, Wong TY. Asian age-related macular degeneration: current concepts and gaps in knowledge. Asia Pac J Ophthalmol. 2013;2:32–41.",
+        "journal-title": "Asia Pac J Ophthalmol"
+      },
+      {
+        "key": "16_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "2290",
+        "DOI": "10.1016/j.ophtha.2014.06.016",
+        "volume": "121",
+        "author": "Y Li",
+        "year": "2014",
+        "unstructured": "Li Y, You QS, Wei WB, et al. Polypoidal choroidal vasculopathy in adult Chinese: The Beijing Eye Study. Ophthalmology. 2014;121:2290–1.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "11",
+        "key": "16_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "2169",
+        "DOI": "10.1016/j.ophtha.2015.06.052",
+        "volume": "122",
+        "author": "J Chua",
+        "year": "2015",
+        "unstructured": "Chua J, Koh JY, Tan AG, et al. Ancestry, socioeconomic status, and age-related cataract in Asians: The Singapore Epidemiology of Eye Diseases Study. Ophthalmology. 2015;122(11):2169–78.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "11",
+        "key": "16_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "2081",
+        "DOI": "10.1016/j.ophtha.2014.05.013",
+        "volume": "121",
+        "author": "YC Tham",
+        "year": "2014",
+        "unstructured": "Tham YC, Li X, Wong TY, Quigley HA, Aung T, Cheng CY. Global prevalence of glaucoma and projections of glaucoma burden through 2040: a systematic review and meta-analysis. Ophthalmology. 2014;121(11):2081–90.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "key": "16_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "287",
+        "DOI": "10.1007/978-1-4614-4172-4_14",
+        "volume-title": "Clinical glaucoma care: the essentials",
+        "author": "MN Cyrlin",
+        "year": "2014",
+        "unstructured": "Cyrlin MN. Primary and secondary angle-closure glaucomas. In: Samples JR, Schacknow PN, editors. Clinical glaucoma care: the essentials. New York: Springer; 2014. p. 287–322."
+      },
+      {
+        "issue": "4",
+        "key": "16_CR30",
+        "doi-asserted-by": "publisher",
+        "first-page": "387",
+        "DOI": "10.1111/dme.12119",
+        "volume": "30",
+        "author": "LM Ruta",
+        "year": "2013",
+        "unstructured": "Ruta LM, Magliano DJ, Lemesurier R, Taylor HR, Zimmet PZ, Shaw JE. Prevalence of diabetic retinopathy in Type 2 diabetes in developing and developed countries. Diabet Med. 2013;30(4):387–98.",
+        "journal-title": "Diabet Med"
+      },
+      {
+        "issue": "5",
+        "key": "16_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "614",
+        "DOI": "10.1136/bjophthalmol-2011-300539",
+        "volume": "96",
+        "author": "D Pascolini",
+        "year": "2012",
+        "unstructured": "Pascolini D, Mariotti SP. Global estimates of visual impairment: 2010. Br J Ophthalmol. 2012;96(5):614–8.",
+        "journal-title": "Br J Ophthalmol"
+      },
+      {
+        "issue": "15",
+        "key": "16_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "1022",
+        "DOI": "10.1056/NEJM199804093381503",
+        "volume": "338",
+        "author": "WL Alward",
+        "year": "1998",
+        "unstructured": "Alward WL, Fingert JH, Coote MA, et al. Clinical features associated with mutations in the chromosome 1 open-angle glaucoma gene (GLC1A). N Engl J Med. 1998;338(15):1022–7.",
+        "journal-title": "N Engl J Med"
+      },
+      {
+        "issue": "10",
+        "key": "16_CR33",
+        "first-page": "3231",
+        "volume": "43",
+        "author": "CP Pang",
+        "year": "2002",
+        "unstructured": "Pang CP, Leung YF, Fan B, et al. TIGR/MYOC gene sequence alterations in individuals with and without primary open-angle glaucoma. Invest Ophthalmol Vis Sci. 2002;43(10):3231–5.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "1",
+        "key": "16_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "e53830",
+        "DOI": "10.1371/journal.pone.0053830",
+        "volume": "8",
+        "author": "EG Holliday",
+        "year": "2013",
+        "unstructured": "Holliday EG, Smith AV, Cornes BK, et al. Insights into the genetic architecture of early stage age-related macular degeneration: a genome-wide association study meta-analysis. PLoS One. 2013;8(1):e53830.",
+        "journal-title": "PLoS One"
+      },
+      {
+        "issue": "18",
+        "key": "16_CR35",
+        "doi-asserted-by": "publisher",
+        "first-page": "3699",
+        "DOI": "10.1093/hmg/ddr270",
+        "volume": "20",
+        "author": "Y Yu",
+        "year": "2011",
+        "unstructured": "Yu Y, Bhangale TR, Fagerness J, et al. Common variants near FRK/COL10A1 and VEGFA are associated with advanced age-related macular degeneration. Hum Mol Genet. 2011;20(18):3699–709.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "16",
+        "key": "16_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "7401",
+        "DOI": "10.1073/pnas.0912702107",
+        "volume": "107",
+        "author": "W Chen",
+        "year": "2010",
+        "unstructured": "Chen W, Stambolian D, Edwards AO, et al. Genetic variants near TIMP3 and high-density lipoprotein-associated loci influence susceptibility to age-related macular degeneration. Proc Natl Acad Sci U S A. 2010;107(16):7401–6.",
+        "journal-title": "Proc Natl Acad Sci U S A"
+      },
+      {
+        "key": "16_CR37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/hmg/dds225",
+        "author": "V Cipriani",
+        "year": "2012",
+        "unstructured": "Cipriani V, Leung HT, Plagnol V, et al. Genome-wide association study of age-related macular degeneration identifies associated variants in the TNXB-FKBPL-NOTCH4 region of chromosome 6p21.3. Hum Mol Genet. 2012; doi:\n10.1093/hmg/dds225\n\n.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "8",
+        "key": "16_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "609",
+        "DOI": "10.1038/gene.2010.39",
+        "volume": "11",
+        "author": "LJ Kopplin",
+        "year": "2010",
+        "unstructured": "Kopplin LJ, Igo Jr RP, Wang Y, et al. Genome-wide association identifies SKIV2L and MYRIP as protective factors for age-related macular degeneration. Genes Immun. 2010;11(8):609–21.",
+        "journal-title": "Genes Immun"
+      },
+      {
+        "issue": "3",
+        "key": "16_CR39",
+        "doi-asserted-by": "publisher",
+        "first-page": "215",
+        "DOI": "10.1111/ahg.12011",
+        "volume": "77",
+        "author": "AC Naj",
+        "year": "2013",
+        "unstructured": "Naj AC, Scott WK, Courtenay MD, et al. Genetic factors in nonsmokers with age-related macular degeneration revealed through genome-wide gene-environment interaction analysis. Ann Hum Genet. 2013;77(3):215–31.",
+        "journal-title": "Ann Hum Genet"
+      },
+      {
+        "issue": "16",
+        "key": "16_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "7395",
+        "DOI": "10.1073/pnas.0912019107",
+        "volume": "107",
+        "author": "BM Neale",
+        "year": "2010",
+        "unstructured": "Neale BM, Fagerness J, Reynolds R, et al. Genome-wide association study of advanced age-related macular degeneration identifies a role of the hepatic lipase gene (LIPC). Proc Natl Acad Sci U S A. 2010;107(16):7395–400.",
+        "journal-title": "Proc Natl Acad Sci U S A"
+      },
+      {
+        "issue": "8",
+        "key": "16_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "745",
+        "DOI": "10.1002/gepi.20622",
+        "volume": "35",
+        "author": "C Oldmeadow",
+        "year": "2011",
+        "unstructured": "Oldmeadow C, Riveros C, Holliday EG, et al. Sifting the wheat from the chaff: prioritizing GWAS results by identifying consistency across analytical methods. Genet Epidemiol. 2011;35(8):745–54.",
+        "journal-title": "Genet Epidemiol"
+      },
+      {
+        "key": "16_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "217",
+        "DOI": "10.1007/978-1-4939-2155-3_12",
+        "volume": "1253",
+        "author": "C Riveros",
+        "year": "2015",
+        "unstructured": "Riveros C, Vimieiro R, Holliday EG, et al. Identification of genome-wide SNP-SNP and SNP-clinical Boolean interactions in age-related macular degeneration. Methods Mol Biol. 2015;1253:217–55.",
+        "journal-title": "Methods Mol Biol"
+      },
+      {
+        "key": "16_CR43",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Scheetz TE, Fingert JH, Wang K, et al. A genome-wide association study for primary open angle glaucoma and macular degeneration reveals novel loci. PLoS One 2013;8(3) doi: \nhttp://dx.doi.org/10.1371/journal.pone.0058657\n\n [published Online First: Epub Date].",
+        "DOI": "10.1371/journal.pone.0058657"
+      },
+      {
+        "key": "16_CR44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ophtha.2012.03.014",
+        "author": "L Sobrin",
+        "year": "2012",
+        "unstructured": "Sobrin L, Ripke S, Yu Y, et al. Heritability and genome-wide association study to assess genetic differences between advanced age-related macular degeneration subtypes. Ophthalmology. 2012; doi:\n10.1016/j.ophtha.2012.03.014\n\n.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "11",
+        "key": "16_CR45",
+        "doi-asserted-by": "publisher",
+        "first-page": "2295",
+        "DOI": "10.1016/j.ophtha.2015.07.032",
+        "volume": "122",
+        "author": "Y Akagi-Kurashige",
+        "year": "2015",
+        "unstructured": "Akagi-Kurashige Y, Yamashiro K, Gotoh N, et al. MMP20 and ARMS2/HTRA1 are associated with neovascular lesion size in age-related macular degeneration. Ophthalmology. 2015;122(11):2295–302.e.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "10",
+        "key": "16_CR46",
+        "doi-asserted-by": "publisher",
+        "first-page": "1001",
+        "DOI": "10.1038/ng.938",
+        "volume": "43",
+        "author": "S Arakawa",
+        "year": "2011",
+        "unstructured": "Arakawa S, Takahashi A, Ashikawa K, et al. Genome-wide association study identifies two susceptibility loci for exudative age-related macular degeneration in the Japanese population. Nat Genet. 2011;43(10):1001–4.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR47",
+        "doi-asserted-by": "publisher",
+        "first-page": "164",
+        "DOI": "10.1007/s12177-009-9047-1",
+        "volume": "2",
+        "author": "A Goto",
+        "year": "2009",
+        "unstructured": "Goto A, Akahori M, Okamoto H, et al. Genetic analysis of typical wet-type age-related macular degeneration and polypoidal choroidal vasculopathy in Japanese population. J Ocul Biol Dis Infor. 2009;2(4):164–75.",
+        "journal-title": "J Ocul Biol Dis Infor"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR48",
+        "doi-asserted-by": "publisher",
+        "first-page": "574",
+        "DOI": "10.1038/ng.824",
+        "volume": "43",
+        "author": "KP Burdon",
+        "year": "2011",
+        "unstructured": "Burdon KP, Macgregor S, Hewitt AW, et al. Genome-wide association study identifies susceptibility loci for open angle glaucoma at TMCO1 and CDKN2B-AS1. Nat Genet. 2011;43(6):574–8.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "10",
+        "key": "16_CR49",
+        "doi-asserted-by": "publisher",
+        "first-page": "1120",
+        "DOI": "10.1038/ng.3079",
+        "volume": "46",
+        "author": "P Gharahkhani",
+        "year": "2014",
+        "unstructured": "Gharahkhani P, Burdon KP, Fogarty R, et al. Common variants near ABCA1, AFAP1 and GMDS confer risk of primary open-angle glaucoma. Nat Genet. 2014;46(10):1120–5.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "key": "16_CR50",
+        "first-page": "1083",
+        "volume": "18",
+        "author": "J Gibson",
+        "year": "2012",
+        "unstructured": "Gibson J, Griffiths H, De Salvo G, et al. Genome-wide association study of primary open angle glaucoma risk and quantitative traits. Mol Vis. 2012;18:1083–92.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "issue": "24",
+        "key": "16_CR51",
+        "doi-asserted-by": "publisher",
+        "first-page": "6634",
+        "DOI": "10.1093/hmg/ddu364",
+        "volume": "23",
+        "author": "TJ Hoffmann",
+        "year": "2014",
+        "unstructured": "Hoffmann TJ, Tang H, Thornton TA, et al. Genome-wide association and admixture analysis of glaucoma in the Women’s Health Initiative. Hum Mol Genet. 2014;23(24):6634–43.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR52",
+        "doi-asserted-by": "publisher",
+        "first-page": "e1002654",
+        "DOI": "10.1371/journal.pgen.1002654",
+        "volume": "8",
+        "author": "JL Wiggs",
+        "year": "2012",
+        "unstructured": "Wiggs JL, Yaspan BL, Hauser MA, et al. Common variants at 9p21 and 8q22 are associated with increased susceptibility to optic nerve degeneration in glaucoma. PLoS Genet. 2012;8(4):e1002654.",
+        "journal-title": "PLoS Genet"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR53",
+        "doi-asserted-by": "publisher",
+        "first-page": "e9050",
+        "DOI": "10.1371/journal.pone.0009050",
+        "volume": "5",
+        "author": "K Fujikawa",
+        "year": "2010",
+        "unstructured": "Fujikawa K, Iwata T, Inoue K, et al. VAV2 and VAV3 as candidate disease genes for spontaneous glaucoma in mice and humans. PLoS One. 2010;5(2):e9050.",
+        "journal-title": "PLoS One"
+      },
+      {
+        "issue": "10",
+        "key": "16_CR54",
+        "doi-asserted-by": "publisher",
+        "first-page": "1126",
+        "DOI": "10.1038/ng.3087",
+        "volume": "46",
+        "author": "PG Hysi",
+        "year": "2014",
+        "unstructured": "Hysi PG, Cheng CY, Springelkamp H, et al. Genome-wide analysis of multi-ancestry cohorts identifies new loci influencing intraocular pressure and susceptibility to glaucoma. Nat Genet. 2014;46(10):1126–30.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "7",
+        "key": "16_CR55",
+        "doi-asserted-by": "publisher",
+        "first-page": "1331",
+        "DOI": "10.1016/j.ophtha.2009.12.001",
+        "volume": "117",
+        "author": "A Meguro",
+        "year": "2010",
+        "unstructured": "Meguro A, Inoko H, Ota M, Mizuki N, Bahram S. Genome-wide association study of normal tension glaucoma: common variants in SRBD1 and ELOVL5 contribute to disease susceptibility. Ophthalmology. 2010;117(7):1331–8.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "31",
+        "key": "16_CR56",
+        "doi-asserted-by": "publisher",
+        "first-page": "12838",
+        "DOI": "10.1073/pnas.0906397106",
+        "volume": "106",
+        "author": "M Nakano",
+        "year": "2009",
+        "unstructured": "Nakano M, Ikeda Y, Taniguchi T, et al. Three susceptible loci associated with primary open-angle glaucoma identified by genome-wide association study in a Japanese population. Proc Natl Acad Sci U S A. 2009;106(31):12838–42.",
+        "journal-title": "Proc Natl Acad Sci U S A"
+      },
+      {
+        "issue": "3",
+        "key": "16_CR57",
+        "doi-asserted-by": "publisher",
+        "first-page": "e33389",
+        "DOI": "10.1371/journal.pone.0033389",
+        "volume": "7",
+        "author": "M Nakano",
+        "year": "2012",
+        "unstructured": "Nakano M, Ikeda Y, Tokuda Y, et al. Common variants in CDKN2B-AS1 associated with optic-nerve vulnerability of glaucoma identified by genome-wide association studies in Japanese. PLoS One. 2012;7(3):e33389.",
+        "journal-title": "PLoS One"
+      },
+      {
+        "issue": "7",
+        "key": "16_CR58",
+        "doi-asserted-by": "publisher",
+        "first-page": "e40107",
+        "DOI": "10.1371/journal.pone.0040107",
+        "volume": "7",
+        "author": "M Takamoto",
+        "year": "2012",
+        "unstructured": "Takamoto M, Kaburaki T, Mabuchi A, et al. Common variants on chromosome 9p21 are associated with normal tension glaucoma. PLoS One. 2012;7(7):e40107.",
+        "journal-title": "PLoS One"
+      },
+      {
+        "issue": "12",
+        "key": "16_CR59",
+        "doi-asserted-by": "publisher",
+        "first-page": "2836",
+        "DOI": "10.1093/hmg/dds103",
+        "volume": "21",
+        "author": "W Osman",
+        "year": "2012",
+        "unstructured": "Osman W, Low SK, Takahashi A, Kubo M, Nakamura Y. A genome-wide association study in the Japanese population confirms 9p21 and 14q23 as susceptibility loci for Primary Open Angle Glaucoma. Hum Mol Genet. 2012;21(12):2836–42.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "key": "16_CR60",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Fu YP, Hallman DM, Gonzalez VH, et al. Identification of diabetic retinopathy genes through a genome-wide association study among Mexican-Americans from Starr County, Texas. J Ophthalmol. 2010;2010 doi:\n10.1155/2010/861291\n\n.",
+        "DOI": "10.1155/2010/861291"
+      },
+      {
+        "issue": "12",
+        "key": "16_CR61",
+        "doi-asserted-by": "publisher",
+        "first-page": "2472",
+        "DOI": "10.1093/hmg/ddr121",
+        "volume": "20",
+        "author": "MA Grassi",
+        "year": "2011",
+        "unstructured": "Grassi MA, Tikhomirov A, Ramalingam S, Below JE, Cox NJ, Nicolae DL. Genome-wide meta-analysis for severe diabetic retinopathy. Hum Mol Genet. 2011;20(12):2472–81.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "11",
+        "key": "16_CR62",
+        "doi-asserted-by": "publisher",
+        "first-page": "e111715",
+        "DOI": "10.1371/journal.pone.0111715",
+        "volume": "9",
+        "author": "T Awata",
+        "year": "2014",
+        "unstructured": "Awata T, Yamashita H, Kurihara S, et al. A genome-wide association study for diabetic retinopathy in a Japanese population: potential association with a long intergenic non-coding RNA. PLoS One [Electronic Resource]. 2014;9(11):e111715.",
+        "journal-title": "PLoS One [Electronic Resource]"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR63",
+        "doi-asserted-by": "publisher",
+        "first-page": "642",
+        "DOI": "10.1016/j.ophtha.2010.07.020",
+        "volume": "118",
+        "author": "YC Huang",
+        "year": "2011",
+        "unstructured": "Huang YC, Lin JM, Lin HJ, et al. Genome-wide association study of diabetic retinopathy in a Taiwanese population. Ophthalmology. 2011;118(4):642–8.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "15",
+        "key": "16_CR64",
+        "doi-asserted-by": "publisher",
+        "first-page": "3165",
+        "DOI": "10.1093/hmg/ddt161",
+        "volume": "22",
+        "author": "WH Sheu",
+        "year": "2013",
+        "unstructured": "Sheu WH, Kuo JZ, Lee IT, et al. Genome-wide association study in a Chinese population with diabetic retinopathy. Hum Mol Genet. 2013;22(15):3165–73.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "22",
+        "key": "16_CR65",
+        "doi-asserted-by": "publisher",
+        "first-page": "6119",
+        "DOI": "10.1093/hmg/ddu315",
+        "volume": "23",
+        "author": "J Liao",
+        "year": "2014",
+        "unstructured": "Liao J, Su X, Chen P, et al. Meta-analysis of genome-wide association studies in multiethnic Asians identifies two loci for age-related nuclear cataract. Hum Mol Genet. 2014;23(22):6119–28.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "10",
+        "key": "16_CR66",
+        "doi-asserted-by": "publisher",
+        "first-page": "1142",
+        "DOI": "10.1038/ng.2390",
+        "volume": "44",
+        "author": "EN Vithana",
+        "year": "2012",
+        "unstructured": "Vithana EN, Khor CC, Qiao C, et al. Genome-wide association analyses identify three new susceptibility loci for primary angle closure glaucoma. Nat Genet. 2012;44(10):1142–6.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR67",
+        "doi-asserted-by": "publisher",
+        "first-page": "837",
+        "DOI": "10.1016/j.ophtha.2012.10.003",
+        "volume": "120",
+        "author": "K Liu",
+        "year": "2013",
+        "unstructured": "Liu K, Chen LJ, Tam PO, et al. Associations of the C2-CFB-RDBP-SKIV2L locus with age-related macular degeneration and polypoidal choroidal vasculopathy. Ophthalmology. 2013;120(4):837–43.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR68",
+        "doi-asserted-by": "publisher",
+        "first-page": "911",
+        "DOI": "10.1016/j.ophtha.2013.10.042",
+        "volume": "121",
+        "author": "K Liu",
+        "year": "2014",
+        "unstructured": "Liu K, Chen LJ, Lai TY, et al. Genes in the high-density lipoprotein metabolic pathway in age-related macular degeneration and polypoidal choroidal vasculopathy. Ophthalmology. 2014;121(4):911–6.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "7",
+        "key": "16_CR69",
+        "doi-asserted-by": "publisher",
+        "first-page": "636",
+        "DOI": "10.1007/s10038-007-0162-1",
+        "volume": "52",
+        "author": "K Mori",
+        "year": "2007",
+        "unstructured": "Mori K, Horie-Inoue K, Kohda M, et al. Association of the HTRA1 gene variant with age-related macular degeneration in the Japanese population. J Hum Genet. 2007;52(7):636–41.",
+        "journal-title": "J Hum Genet"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR70",
+        "doi-asserted-by": "publisher",
+        "first-page": "608",
+        "DOI": "10.1016/j.ajo.2007.06.003",
+        "volume": "144",
+        "author": "N Kondo",
+        "year": "2007",
+        "unstructured": "Kondo N, Honda S, Ishibashi K, Tsukahara Y, Negi A. LOC387715/HTRA1 variants in polypoidal choroidal vasculopathy and age-related macular degeneration in a Japanese population. Am J Ophthalmol. 2007;144(4):608–12.",
+        "journal-title": "Am J Ophthalmol"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR71",
+        "doi-asserted-by": "publisher",
+        "first-page": "1037",
+        "DOI": "10.1016/j.ajo.2008.12.036",
+        "volume": "147",
+        "author": "N Gotoh",
+        "year": "2009",
+        "unstructured": "Gotoh N, Nakanishi H, Hayashi H, et al. ARMS2 (LOC387715) variants in Japanese patients with exudative age-related macular degeneration and polypoidal choroidal vasculopathy. Am J Ophthalmol. 2009;147(6):1037–41.",
+        "journal-title": "Am J Ophthalmol"
+      },
+      {
+        "issue": "5",
+        "key": "16_CR72",
+        "doi-asserted-by": "publisher",
+        "first-page": "2071",
+        "DOI": "10.1167/iovs.07-1195",
+        "volume": "49",
+        "author": "NR Kim",
+        "year": "2008",
+        "unstructured": "Kim NR, Kang JH, Kwon OW, Lee SJ, Oh JH, Chin HS. Association between complement factor H gene polymorphisms and neovascular age-related macular degeneration in Koreans. Invest Ophthalmol Vis Sci. 2008;49(5):2071–6.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "5801",
+        "key": "16_CR73",
+        "doi-asserted-by": "publisher",
+        "first-page": "992",
+        "DOI": "10.1126/science.1133811",
+        "volume": "314",
+        "author": "Z Yang",
+        "year": "2006",
+        "unstructured": "Yang Z, Camp NJ, Sun H, et al. A variant of the HTRA1 gene increases susceptibility to age-related macular degeneration. Science. 2006;314(5801):992–3.",
+        "journal-title": "Science"
+      },
+      {
+        "issue": "9",
+        "key": "16_CR74",
+        "doi-asserted-by": "publisher",
+        "first-page": "1854",
+        "DOI": "10.1016/j.ophtha.2015.05.012",
+        "volume": "122",
+        "author": "L Ma",
+        "year": "2015",
+        "unstructured": "Ma L, Li Z, Liu K, et al. Association of genetic variants with polypoidal choroidal vasculopathy: a systematic review and updated meta-analysis. Ophthalmology. 2015;122(9):1854–65.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR75",
+        "doi-asserted-by": "publisher",
+        "first-page": "e1000978",
+        "DOI": "10.1371/journal.pgen.1000978",
+        "volume": "6",
+        "author": "WD Ramdas",
+        "year": "2010",
+        "unstructured": "Ramdas WD, van Koolwijk LM, Ikram MK, et al. A genome-wide association study of optic disc parameters. PLoS Genet. 2010;6(6):e1000978.",
+        "journal-title": "PLoS Genet"
+      },
+      {
+        "issue": "8",
+        "key": "16_CR76",
+        "doi-asserted-by": "publisher",
+        "first-page": "4468",
+        "DOI": "10.1167/iovs.12-9784",
+        "volume": "53",
+        "author": "M Ulmer",
+        "year": "2012",
+        "unstructured": "Ulmer M, Li J, Yaspan BL, et al. Genome-wide analysis of central corneal thickness in primary open-angle glaucoma cases in the NEIGHBOR and GLAUGEN consortia. Invest Ophthalmol Vis Sci. 2012;53(8):4468–74.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR77",
+        "doi-asserted-by": "publisher",
+        "first-page": "186",
+        "DOI": "10.1038/ejhg.2010.144",
+        "volume": "19",
+        "author": "M Krumbiegel",
+        "year": "2011",
+        "unstructured": "Krumbiegel M, Pasutto F, Schlotzer-Schrehardt U, et al. Genome-wide association study with DNA pooling identifies variants at CNTNAP2 associated with pseudoexfoliation syndrome. Eur J Hum Genet. 2011;19(2):186–93.",
+        "journal-title": "Eur J Hum Genet"
+      },
+      {
+        "issue": "5",
+        "key": "16_CR78",
+        "doi-asserted-by": "publisher",
+        "first-page": "e1002611",
+        "DOI": "10.1371/journal.pgen.1002611",
+        "volume": "8",
+        "author": "LM Koolwijk van",
+        "year": "2012",
+        "unstructured": "van Koolwijk LM, Ramdas WD, Ikram MK, et al. Common genetic determinants of intraocular pressure and primary open-angle glaucoma. PLoS Genet. 2012;8(5):e1002611.",
+        "journal-title": "PLoS Genet"
+      },
+      {
+        "key": "16_CR79",
+        "first-page": "641596",
+        "volume": "2013",
+        "author": "H Shi",
+        "year": "2013",
+        "unstructured": "Shi H, Zhu R, Hu N, et al. An extensive replication study on three new susceptibility Loci of primary angle closure glaucoma in Han Chinese: Jiangsu Eye Study. J Ophthalmol. 2013;2013:641596.",
+        "journal-title": "J Ophthalmol"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR80",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pone.0067903",
+        "volume": "8",
+        "author": "MS Awadalla",
+        "year": "2013",
+        "unstructured": "Awadalla MS, Thapa SS, Hewitt AW, Burdon KP, Craig JE. Association of genetic variants with primary angle closure glaucoma in two different populations. PLoS One. 2013;8(6):e67903.",
+        "journal-title": "PLoS One"
+      },
+      {
+        "issue": "8",
+        "key": "16_CR81",
+        "doi-asserted-by": "publisher",
+        "first-page": "5624",
+        "DOI": "10.1167/iovs.13-12186",
+        "volume": "54",
+        "author": "R Duvesh",
+        "year": "2013",
+        "unstructured": "Duvesh R, Verma A, Venkatesh R, et al. Association study in a South Indian population supports rs1015213 as a risk factor for primary angle closure. Invest Ophthalmol Vis Sci. 2013;54(8):5624–8.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR82",
+        "doi-asserted-by": "publisher",
+        "first-page": "2377",
+        "DOI": "10.1167/iovs.11-8068",
+        "volume": "53",
+        "author": "MA Grassi",
+        "year": "2012",
+        "unstructured": "Grassi MA, Tikhomirov A, Ramalingam S, et al. Replication analysis for severe diabetic retinopathy. Invest Ophthalmol Vis Sci. 2012;53(4):2377–81.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR83",
+        "doi-asserted-by": "publisher",
+        "first-page": "264",
+        "DOI": "10.1016/j.ajhg.2013.06.016",
+        "volume": "93",
+        "author": "CY Cheng",
+        "year": "2013",
+        "unstructured": "Cheng CY, Schache M, Ikram MK, et al. Nine loci for ocular axial length identified through genome-wide association studies, including shared loci with refractive error. Am J Hum Genet. 2013;93(2):264–77.",
+        "journal-title": "Am J Hum Genet"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR84",
+        "doi-asserted-by": "publisher",
+        "first-page": "e1002753",
+        "DOI": "10.1371/journal.pgen.1002753",
+        "volume": "8",
+        "author": "Q Fan",
+        "year": "2012",
+        "unstructured": "Fan Q, Barathi VA, Cheng CY, et al. Genetic variants on chromosome 1q41 influence ocular axial length and high myopia. PLoS Genet. 2012;8(6):e1002753.",
+        "journal-title": "PLoS Genet"
+      },
+      {
+        "issue": "5",
+        "key": "16_CR85",
+        "doi-asserted-by": "publisher",
+        "first-page": "e1000947",
+        "DOI": "10.1371/journal.pgen.1000947",
+        "volume": "6",
+        "author": "Y Lu",
+        "year": "2010",
+        "unstructured": "Lu Y, Dimasi DP, Hysi PG, et al. Common genetic variants near the Brittle Cornea Syndrome locus ZNF469 influence the blinding disease risk factor central corneal thickness. PLoS Genet. 2010;6(5):e1000947.",
+        "journal-title": "PLoS Genet"
+      },
+      {
+        "issue": "25",
+        "key": "16_CR86",
+        "doi-asserted-by": "publisher",
+        "first-page": "5288",
+        "DOI": "10.1093/hmg/ddt385",
+        "volume": "22",
+        "author": "CC Khor",
+        "year": "2013",
+        "unstructured": "Khor CC, Miyake M, Chen LJ, et al. Genome-wide association study identifies ZFHX1B as a susceptibility locus for severe myopia. Hum Mol Genet. 2013;22(25):5288–94.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR87",
+        "doi-asserted-by": "publisher",
+        "first-page": "131",
+        "DOI": "10.1007/s00439-014-1500-y",
+        "volume": "134",
+        "author": "Q Li",
+        "year": "2015",
+        "unstructured": "Li Q, Wojciechowski R, Simpson CL, et al. Genome-wide association study for refractive astigmatism reveals genetic co-determination with spherical equivalent refractive error: the CREAM consortium. Hum Genet. 2015;134(2):131–46.",
+        "journal-title": "Hum Genet"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR88",
+        "doi-asserted-by": "publisher",
+        "first-page": "368",
+        "DOI": "10.1016/j.ophtha.2010.06.016",
+        "volume": "118",
+        "author": "YJ Li",
+        "year": "2011",
+        "unstructured": "Li YJ, Goh L, Khor CC, et al. Genome-wide association studies reveal genetic variants in CTNND2 for high myopia in Singapore Chinese. Ophthalmology. 2011;118(2):368–75.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "14",
+        "key": "16_CR89",
+        "doi-asserted-by": "publisher",
+        "first-page": "2861",
+        "DOI": "10.1093/hmg/ddr169",
+        "volume": "20",
+        "author": "Z Li",
+        "year": "2011",
+        "unstructured": "Li Z, Qu J, Xu X, et al. A genome-wide association study reveals association between common variants in an intergenic region of 4q25 and high-grade myopia in the Chinese Han population. Hum Mol Genet. 2011;20(14):2861–8.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "13",
+        "key": "16_CR90",
+        "doi-asserted-by": "publisher",
+        "first-page": "7983",
+        "DOI": "10.1167/iovs.12-10409",
+        "volume": "53",
+        "author": "W Meng",
+        "year": "2012",
+        "unstructured": "Meng W, Butterworth J, Bradley DT, et al. A genome-wide association study provides evidence for association of chromosome 8p23 (MYP10) and 10q21.1 (MYP15) with high myopia in the French Population. Invest Ophthalmol Vis Sci. 2012;53(13):7983–8.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "9",
+        "key": "16_CR91",
+        "doi-asserted-by": "publisher",
+        "first-page": "e1000660",
+        "DOI": "10.1371/journal.pgen.1000660",
+        "volume": "5",
+        "author": "H Nakanishi",
+        "year": "2009",
+        "unstructured": "Nakanishi H, Yamada R, Gotoh N, et al. A genome-wide association analysis identified a novel susceptible locus for pathological myopia at 11q24.1. PLoS Genet. 2009;5(9):e1000660.",
+        "journal-title": "PLoS Genet"
+      },
+      {
+        "issue": "11",
+        "key": "16_CR92",
+        "doi-asserted-by": "publisher",
+        "first-page": "2325",
+        "DOI": "10.1093/hmg/ddt066",
+        "volume": "22",
+        "author": "Y Shi",
+        "year": "2013",
+        "unstructured": "Shi Y, Gong B, Chen L, et al. A genome-wide meta-analysis identifies two novel loci associated with high myopia in the Han Chinese population. Hum Mol Genet. 2013;22(11):2325–33.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR93",
+        "doi-asserted-by": "publisher",
+        "first-page": "805",
+        "DOI": "10.1016/j.ajhg.2011.04.022",
+        "volume": "88",
+        "author": "Y Shi",
+        "year": "2011",
+        "unstructured": "Shi Y, Qu J, Zhang D, et al. Genetic variants at 13q12.12 are associated with high myopia in the Han Chinese population. Am J Hum Genet. 2011;88(6):805–13.",
+        "journal-title": "Am J Hum Genet"
+      },
+      {
+        "issue": "9",
+        "key": "16_CR94",
+        "doi-asserted-by": "publisher",
+        "first-page": "e107110",
+        "DOI": "10.1371/journal.pone.0107110",
+        "volume": "9",
+        "author": "CL Simpson",
+        "year": "2014",
+        "unstructured": "Simpson CL, Wojciechowski R, Oexle K, et al. Genome-wide meta-analysis of myopia and hyperopia provides evidence for replication of 11 loci. PLoS One. 2014;9(9):e107110.",
+        "journal-title": "PLoS One"
+      },
+      {
+        "issue": "10",
+        "key": "16_CR95",
+        "doi-asserted-by": "publisher",
+        "first-page": "897",
+        "DOI": "10.1038/ng.663",
+        "volume": "42",
+        "author": "AM Solouki",
+        "year": "2010",
+        "unstructured": "Solouki AM, Verhoeven VJ, van Duijn CM, et al. A genome-wide association study identifies a susceptibility locus for refractive errors and myopia at 15q14. Nat Genet. 2010;42(10):897–901.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "13",
+        "key": "16_CR96",
+        "doi-asserted-by": "publisher",
+        "first-page": "2754",
+        "DOI": "10.1093/hmg/ddt116",
+        "volume": "22",
+        "author": "D Stambolian",
+        "year": "2013",
+        "unstructured": "Stambolian D, Wojciechowski R, Oexle K, et al. Meta-analysis of genome-wide association studies in five cohorts reveals common variants in RBFOX1, a regulator of tissue-specific splicing, associated with refractive error. Hum Mol Genet. 2013;22(13):2754–64.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "3",
+        "key": "16_CR97",
+        "doi-asserted-by": "publisher",
+        "first-page": "314",
+        "DOI": "10.1038/ng.2554",
+        "volume": "45",
+        "author": "VJ Verhoeven",
+        "year": "2013",
+        "unstructured": "Verhoeven VJ, Hysi PG, Wojciechowski R, et al. Genome-wide meta-analyses of multiancestry cohorts identify multiple new susceptibility loci for refractive error and myopia. Nat Genet. 2013;45(3):314–8.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "3",
+        "key": "16_CR98",
+        "doi-asserted-by": "publisher",
+        "first-page": "R66",
+        "DOI": "10.1186/ar2695",
+        "volume": "11",
+        "author": "Y Fei",
+        "year": "2009",
+        "unstructured": "Fei Y, Webb R, Cobb BL, Direskeneli H, Saruhan-Direskeneli G, Sawalha AH. Identification of novel genetic susceptibility loci for Behcet’s disease using a genome-wide association study. Arthritis Res Ther. 2009;11(3):R66.",
+        "journal-title": "Arthritis Res Ther"
+      },
+      {
+        "issue": "12",
+        "key": "16_CR99",
+        "doi-asserted-by": "publisher",
+        "first-page": "4104",
+        "DOI": "10.1002/art.37708",
+        "volume": "64",
+        "author": "S Hou",
+        "year": "2012",
+        "unstructured": "Hou S, Yang Z, Du L, et al. Identification of a susceptibility locus in STAT4 for Behcet’s disease in Han Chinese in a genome-wide association study. Arthritis Rheum. 2012;64(12):4104–13.",
+        "journal-title": "Arthritis Rheum"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR100",
+        "doi-asserted-by": "publisher",
+        "first-page": "202",
+        "DOI": "10.1038/ng.2520",
+        "volume": "45",
+        "author": "Y Kirino",
+        "year": "2013",
+        "unstructured": "Kirino Y, Bertsias G, Ishigatsubo Y, et al. Genome-wide association analysis identifies new susceptibility loci for Behcet’s disease and epistasis between HLA-B*51 and ERAP1. Nat Genet. 2013;45(2):202–7.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "9",
+        "key": "16_CR101",
+        "doi-asserted-by": "publisher",
+        "first-page": "1510",
+        "DOI": "10.1136/annrheumdis-2011-200288",
+        "volume": "72",
+        "author": "YJ Lee",
+        "year": "2013",
+        "unstructured": "Lee YJ, Horie Y, Wallace GR, et al. Genome-wide association study identifies GIMAP as a novel susceptibility locus for Behcet’s disease. Ann Rheum Dis. 2013;72(9):1510–6.",
+        "journal-title": "Ann Rheum Dis"
+      },
+      {
+        "issue": "8",
+        "key": "16_CR102",
+        "doi-asserted-by": "publisher",
+        "first-page": "703",
+        "DOI": "10.1038/ng.624",
+        "volume": "42",
+        "author": "N Mizuki",
+        "year": "2010",
+        "unstructured": "Mizuki N, Meguro A, Ota M, et al. Genome-wide association studies identify IL23R-IL12RB2 and IL10 as Behcet’s disease susceptibility loci. Nat Genet. 2010;42(8):703–6.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "8",
+        "key": "16_CR103",
+        "doi-asserted-by": "publisher",
+        "first-page": "698",
+        "DOI": "10.1038/ng.625",
+        "volume": "42",
+        "author": "EF Remmers",
+        "year": "2010",
+        "unstructured": "Remmers EF, Cosan F, Kirino Y, et al. Genome-wide association study identifies variants in the MHC class I, IL10, and IL23R-IL12RB2 regions associated with Behcet’s disease. Nat Genet. 2010;42(8):698–702.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "9",
+        "key": "16_CR104",
+        "doi-asserted-by": "publisher",
+        "first-page": "1007",
+        "DOI": "10.1038/ng.3061",
+        "volume": "46",
+        "author": "S Hou",
+        "year": "2014",
+        "unstructured": "Hou S, Du L, Lei B, et al. Genome-wide association analysis of Vogt-Koyanagi-Harada syndrome identifies two new susceptibility loci at 1p31.2 and 10q21.3. Nat Genet. 2014;46(9):1007–11.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "21",
+        "key": "16_CR105",
+        "doi-asserted-by": "publisher",
+        "first-page": "4304",
+        "DOI": "10.1093/hmg/ddq349",
+        "volume": "19",
+        "author": "V Vitart",
+        "year": "2010",
+        "unstructured": "Vitart V, Bencic G, Hayward C, et al. New loci associated with central cornea thickness include COL5A1, AKAP13 and AVGR8. Hum Mol Genet. 2010;19(21):4304–11.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR106",
+        "doi-asserted-by": "publisher",
+        "first-page": "649",
+        "DOI": "10.1093/hmg/ddq511",
+        "volume": "20",
+        "author": "EN Vithana",
+        "year": "2011",
+        "unstructured": "Vithana EN, Aung T, Khor CC, et al. Collagen-related genes influence the glaucoma risk factor, central corneal thickness. Hum Mol Genet. 2011;20(4):649–58.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "key": "16_CR107",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00439-012-1201-3",
+        "author": "R Hoehn",
+        "year": "2012",
+        "unstructured": "Hoehn R, Zeller T, Verhoeven VJ, et al. Population-based meta-analysis in Caucasians confirms association with COL5A1 and ZNF469 but not COL8A2 with central corneal thickness. Hum Genet. 2012; doi:\n10.1007/s00439-012-1201-3\n\n.",
+        "journal-title": "Hum Genet"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR108",
+        "doi-asserted-by": "publisher",
+        "first-page": "2435",
+        "DOI": "10.1167/iovs.13-11692",
+        "volume": "54",
+        "author": "X Gao",
+        "year": "2013",
+        "unstructured": "Gao X, Gauderman WJ, Liu Y, et al. A genome-wide association study of central corneal thickness in Latinos. Invest Ophthalmol Vis Sci. 2013;54(4):2435–43.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR109",
+        "doi-asserted-by": "publisher",
+        "first-page": "155",
+        "DOI": "10.1038/ng.2506",
+        "volume": "45",
+        "author": "Y Lu",
+        "year": "2013",
+        "unstructured": "Lu Y, Vitart V, Burdon KP, et al. Genome-wide association analyses identify multiple loci associated with central corneal thickness and keratoconus. Nat Genet. 2013;45(2):155–63.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "3",
+        "key": "16_CR110",
+        "doi-asserted-by": "publisher",
+        "first-page": "e1004089",
+        "DOI": "10.1371/journal.pgen.1004089",
+        "volume": "10",
+        "author": "ME Nongpiur",
+        "year": "2014",
+        "unstructured": "Nongpiur ME, Khor CC, Jia H, et al. ABCC5, a gene that influences the anterior chamber depth, is associated with primary angle closure glaucoma. PLoS Genet. 2014;10(3):e1004089.",
+        "journal-title": "PLoS Genet"
+      },
+      {
+        "issue": "22",
+        "key": "16_CR111",
+        "doi-asserted-by": "publisher",
+        "first-page": "4653",
+        "DOI": "10.1093/hmg/ddt293",
+        "volume": "22",
+        "author": "S Blue Mountains Eye",
+        "year": "2013",
+        "unstructured": "Blue Mountains Eye S, Wellcome Trust Case Control C. Genome-wide association study of intraocular pressure identifies the GLCCI1/ICA1 region as a glaucoma susceptibility locus. Hum Mol Genet. 2013;22(22):4653–60.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "12",
+        "key": "16_CR112",
+        "doi-asserted-by": "publisher",
+        "first-page": "3343",
+        "DOI": "10.1093/hmg/ddu050",
+        "volume": "23",
+        "author": "A Nag",
+        "year": "2014",
+        "unstructured": "Nag A, Venturini C, Small KS, et al. A genome-wide association study of intra-ocular pressure suggests a novel association in the gene FAM125B in the Twins UK cohort. Hum Mol Genet. 2014;23(12):3343–8.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "1",
+        "key": "16_CR113",
+        "doi-asserted-by": "publisher",
+        "first-page": "41",
+        "DOI": "10.1007/s00439-013-1349-5",
+        "volume": "133",
+        "author": "AB Ozel",
+        "year": "2014",
+        "unstructured": "Ozel AB, Moroi SE, Reed DM, et al. Genome-wide association study and meta-analysis of intraocular pressure. Hum Genet. 2014;133(1):41–57.",
+        "journal-title": "Hum Genet"
+      },
+      {
+        "issue": "1",
+        "key": "16_CR114",
+        "doi-asserted-by": "publisher",
+        "first-page": "544",
+        "DOI": "10.1167/iovs.14-15204",
+        "volume": "56",
+        "author": "F Chen",
+        "year": "2015",
+        "unstructured": "Chen F, Klein AP, Klein BE, et al. Exome array analysis identifies CAV1/CAV2 as a susceptibility locus for intraocular pressure. Invest Ophthalmol Vis Sci. 2015;56(1):544–51.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "9",
+        "key": "16_CR115",
+        "doi-asserted-by": "publisher",
+        "first-page": "2689",
+        "DOI": "10.1093/hmg/ddv027",
+        "volume": "24",
+        "author": "H Springelkamp",
+        "year": "2015",
+        "unstructured": "Springelkamp H, Iglesias AI, Cuellar-Partida G, et al. ARHGEF12 influences the risk of glaucoma by increasing intraocular pressure. Hum Mol Genet. 2015;24(9):2689–99.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "13",
+        "key": "16_CR116",
+        "doi-asserted-by": "publisher",
+        "first-page": "2716",
+        "DOI": "10.1093/hmg/ddq144",
+        "volume": "19",
+        "author": "S Macgregor",
+        "year": "2010",
+        "unstructured": "Macgregor S, Hewitt AW, Hysi PG, et al. Genome-wide association identifies ATOH7 as a major gene determining human optic disc size. Hum Mol Genet. 2010;19(13):2716–24.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "9",
+        "key": "16_CR117",
+        "doi-asserted-by": "publisher",
+        "first-page": "1864",
+        "DOI": "10.1093/hmg/ddr060",
+        "volume": "20",
+        "author": "CC Khor",
+        "year": "2011",
+        "unstructured": "Khor CC, Ramdas WD, Vithana EN, et al. Genome-wide association studies in Asians confirm the involvement of ATOH7 and TGFBR3, and further identify CARD10 as a novel locus influencing optic disc area. Hum Mol Genet. 2011;20(9):1864–72.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "key": "16_CR118",
+        "doi-asserted-by": "publisher",
+        "first-page": "4883",
+        "DOI": "10.1038/ncomms5883",
+        "volume": "5",
+        "author": "H Springelkamp",
+        "year": "2014",
+        "unstructured": "Springelkamp H, Hohn R, Mishra A, et al. Meta-analysis of genome-wide association studies identifies novel loci that influence cupping and the glaucomatous process. Nat Commun. 2014;5:4883.",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "issue": "3",
+        "key": "16_CR119",
+        "doi-asserted-by": "publisher",
+        "first-page": "207",
+        "DOI": "10.1002/gepi.21886",
+        "volume": "39",
+        "author": "H Springelkamp",
+        "year": "2015",
+        "unstructured": "Springelkamp H, Mishra A, Hysi PG, et al. Meta-analysis of genome-wide association studies identifies novel loci associated with optic disc morphology. Genet Epidemiol. 2015;39(3):207–16.",
+        "journal-title": "Genet Epidemiol"
+      },
+      {
+        "issue": "7",
+        "key": "16_CR120",
+        "doi-asserted-by": "publisher",
+        "first-page": "3509",
+        "DOI": "10.1167/iovs.09-4786",
+        "volume": "51",
+        "author": "J Charlesworth",
+        "year": "2010",
+        "unstructured": "Charlesworth J, Kramer PL, Dyer T, et al. The path to open-angle glaucoma gene discovery: endophenotypic status of intraocular pressure, cup-to-disc ratio, and central corneal thickness. Invest Ophthalmol Vis Sci. 2010;51(7):3509–14.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "10",
+        "key": "16_CR121",
+        "doi-asserted-by": "publisher",
+        "first-page": "3718",
+        "DOI": "10.1167/iovs.04-1497",
+        "volume": "46",
+        "author": "T Toh",
+        "year": "2005",
+        "unstructured": "Toh T, Liew SH, MacKinnon JR, et al. Central corneal thickness is highly heritable: the twin eye studies. Invest Ophthalmol Vis Sci. 2005;46(10):3718–22.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "9",
+        "key": "16_CR122",
+        "doi-asserted-by": "publisher",
+        "first-page": "1779",
+        "DOI": "10.1016/j.ophtha.2007.04.068",
+        "volume": "114",
+        "author": "DK Dueker",
+        "year": "2007",
+        "unstructured": "Dueker DK, Singh K, Lin SC, et al. Corneal thickness measurement in the management of primary open-angle glaucoma: a report by the American Academy of Ophthalmology. Ophthalmology. 2007;114(9):1779–87.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "1",
+        "key": "16_CR123",
+        "doi-asserted-by": "publisher",
+        "first-page": "59",
+        "DOI": "10.1167/iovs.03-0516",
+        "volume": "45",
+        "author": "BE Klein",
+        "year": "2004",
+        "unstructured": "Klein BE, Klein R, Lee KE. Heritability of risk factors for primary open-angle glaucoma: The Beaver Dam Eye Study. Invest Ophthalmol Vis Sci. 2004;45(1):59–62.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "8",
+        "key": "16_CR124",
+        "doi-asserted-by": "publisher",
+        "first-page": "3669",
+        "DOI": "10.1167/iovs.06-1519",
+        "volume": "48",
+        "author": "LM Koolwijk van",
+        "year": "2007",
+        "unstructured": "van Koolwijk LM, Despriet DD, van Duijn CM, et al. Genetic contributions to glaucoma: heritability of intraocular pressure, retinal nerve fiber layer thickness, and optic disc morphology. Invest Ophthalmol Vis Sci. 2007;48(8):3669–76.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "16_CR125",
+        "doi-asserted-by": "publisher",
+        "first-page": "6689",
+        "DOI": "10.1038/ncomms7689",
+        "volume": "6",
+        "author": "M Miyake",
+        "year": "2015",
+        "unstructured": "Miyake M, Yamashiro K, Tabara Y, et al. Identification of myopia-associated WNT7B polymorphisms provides insights into the mechanism underlying the development of myopia. Nat Commun. 2015;6:6689.",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "16_CR126",
+        "first-page": "243",
+        "volume": "19",
+        "author": "JA Guggenheim",
+        "year": "2013",
+        "unstructured": "Guggenheim JA, McMahon G, Kemp JP, et al. A genome-wide association study for corneal curvature identifies the platelet-derived growth factor receptor alpha gene as a quantitative trait locus for eye size in white Europeans. Mol Vis. 2013;19:243–53.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "issue": "7181",
+        "key": "16_CR127",
+        "doi-asserted-by": "publisher",
+        "first-page": "998",
+        "DOI": "10.1038/nature06742",
+        "volume": "451",
+        "author": "M Jakobsson",
+        "year": "2008",
+        "unstructured": "Jakobsson M, Scholz SW, Scheet P, et al. Genotype, haplotype and copy-number variation in worldwide human populations. Nature. 2008;451(7181):998–1003.",
+        "journal-title": "Nature"
+      },
+      {
+        "issue": "6253",
+        "key": "16_CR128",
+        "doi-asserted-by": "publisher",
+        "first-page": "aab3761",
+        "DOI": "10.1126/science.aab3761",
+        "volume": "349",
+        "author": "PH Sudmant",
+        "year": "2015",
+        "unstructured": "Sudmant PH, Mallick S, Nelson BJ, et al. Global diversity, population stratification, and selection of human copy-number variation. Science. 2015;349(6253):aab3761.",
+        "journal-title": "Science"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR129",
+        "doi-asserted-by": "publisher",
+        "first-page": "762",
+        "DOI": "10.1016/j.ajhg.2009.10.015",
+        "volume": "85",
+        "author": "S Xu",
+        "year": "2009",
+        "unstructured": "Xu S, Yin X, Li S, et al. Genomic dissection of population substructure of Han Chinese and its implication in association studies. Am J Hum Genet. 2009;85(6):762–74.",
+        "journal-title": "Am J Hum Genet"
+      },
+      {
+        "issue": "6",
+        "key": "16_CR130",
+        "doi-asserted-by": "publisher",
+        "first-page": "775",
+        "DOI": "10.1016/j.ajhg.2009.10.016",
+        "volume": "85",
+        "author": "J Chen",
+        "year": "2009",
+        "unstructured": "Chen J, Zheng H, Bei JX, et al. Genetic structure of the Han Chinese population revealed by genome-wide SNP variation. Am J Hum Genet. 2009;85(6):775–85.",
+        "journal-title": "Am J Hum Genet"
+      },
+      {
+        "key": "16_CR131",
+        "first-page": "997",
+        "volume": "17",
+        "author": "E Sun",
+        "year": "2011",
+        "unstructured": "Sun E, Lim A, Liu X, Snellingen T, Wang N, Liu N. Apolipoprotein E gene and age-related macular degeneration in a Chinese population. Mol Vis. 2011;17:997–1002.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR132",
+        "doi-asserted-by": "publisher",
+        "first-page": "230",
+        "DOI": "10.1177/1535370214553770",
+        "volume": "240",
+        "author": "M Kan",
+        "year": "2015",
+        "unstructured": "Kan M, Weng X, Wang T, et al. No evidence of association between variant rs2075650 in lipid metabolism-related locus APOE/TOMM40 and advanced age-related macular degeneration in Han Chinese population. Exp Biol Med (Maywood). 2015;240(2):230–4.",
+        "journal-title": "Exp Biol Med (Maywood)"
+      },
+      {
+        "issue": "4",
+        "key": "16_CR133",
+        "doi-asserted-by": "publisher",
+        "first-page": "289",
+        "DOI": "10.1159/000027506",
+        "volume": "214",
+        "author": "CP Pang",
+        "year": "2000",
+        "unstructured": "Pang CP, Baum L, Chan WM, Lau TC, Poon PM, Lam DS. The apolipoprotein E epsilon4 allele is unlikely to be a major risk factor of age-related macular degeneration in Chinese. Ophthalmologica. 2000;214(4):289–91.",
+        "journal-title": "Ophthalmologica"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR134",
+        "first-page": "242",
+        "volume": "5",
+        "author": "YL Quan",
+        "year": "2012",
+        "unstructured": "Quan YL, Zhou AY, Feng ZH. Association between complementary factor H Y402H polymorphisms and age-related macular degeneration in Chinese: systematic review and meta-analysis. Int J Ophthalmol. 2012;5(2):242–6.",
+        "journal-title": "Int J Ophthalmol"
+      },
+      {
+        "key": "16_CR135",
+        "doi-asserted-by": "publisher",
+        "first-page": "9424",
+        "DOI": "10.1038/srep09424",
+        "volume": "5",
+        "author": "K Liu",
+        "year": "2015",
+        "unstructured": "Liu K, Lai TY, Ma L, et al. Ethnic differences in the association of SERPING1 with age-related macular degeneration and polypoidal choroidal vasculopathy. Sci Rep. 2015;5:9424.",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "issue": "12",
+        "key": "16_CR136",
+        "doi-asserted-by": "publisher",
+        "first-page": "1232",
+        "DOI": "10.1038/ng.976",
+        "volume": "43",
+        "author": "S Raychaudhuri",
+        "year": "2011",
+        "unstructured": "Raychaudhuri S, Iartchouk O, Chin K, et al. A rare penetrant mutation in CFH confers high risk of age-related macular degeneration. Nat Genet. 2011;43(12):1232–6.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR137",
+        "doi-asserted-by": "publisher",
+        "first-page": "1116",
+        "DOI": "10.1167/iovs.09-4265",
+        "volume": "51",
+        "author": "L Cui",
+        "year": "2010",
+        "unstructured": "Cui L, Zhou H, Yu J, et al. Noncoding variant in the complement factor H gene and risk of exudative age-related macular degeneration in a Chinese population. Invest Ophthalmol Vis Sci. 2010;51(2):1116–20.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "10",
+        "key": "16_CR138",
+        "doi-asserted-by": "publisher",
+        "first-page": "1173",
+        "DOI": "10.1038/ng1890",
+        "volume": "38",
+        "author": "AE Hughes",
+        "year": "2006",
+        "unstructured": "Hughes AE, Orr N, Esfandiary H, Diaz-Torres M, Goodship T, Chakravarthy U. A common CFH haplotype, with deletion of CFHR1 and CFHR3, is associated with lower risk of age-related macular degeneration. Nat Genet. 2006;38(10):1173–7.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "7",
+        "key": "16_CR139",
+        "doi-asserted-by": "publisher",
+        "first-page": "553",
+        "DOI": "10.1038/ng0710-553",
+        "volume": "42",
+        "author": "S Raychaudhuri",
+        "year": "2010",
+        "unstructured": "Raychaudhuri S, Ripke S, Li M, et al. Associations of CFHR1-CFHR3 deletion and a CFH SNP to age-related macular degeneration are not independent. Nat Genet. 2010;42(7):553–5. author reply 55-6",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "8",
+        "key": "16_CR140",
+        "doi-asserted-by": "publisher",
+        "first-page": "1177",
+        "DOI": "10.1097/IAE.0b013e3181cea676",
+        "volume": "30",
+        "author": "X Liu",
+        "year": "2010",
+        "unstructured": "Liu X, Zhao P, Tang S, et al. Association study of complement factor H, C2, CFB, and C3 and age-related macular degeneration in a Han Chinese population. Retina. 2010;30(8):1177–84.",
+        "journal-title": "Retina"
+      },
+      {
+        "issue": "3",
+        "key": "16_CR141",
+        "doi-asserted-by": "publisher",
+        "first-page": "249",
+        "DOI": "10.1016/j.clinbiochem.2005.11.001",
+        "volume": "39",
+        "author": "BJ Fan",
+        "year": "2006",
+        "unstructured": "Fan BJ, Wang DY, Lam DS, Pang CP. Gene mapping for primary open angle glaucoma. Clin Biochem. 2006;39(3):249–58.",
+        "journal-title": "Clin Biochem"
+      },
+      {
+        "issue": "1",
+        "key": "16_CR142",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1007/s10384-013-0286-0",
+        "volume": "58",
+        "author": "M Takamoto",
+        "year": "2014",
+        "unstructured": "Takamoto M, Araie M. Genetics of primary open angle glaucoma. Jpn J Ophthalmol. 2014;58(1):1–15.",
+        "journal-title": "Jpn J Ophthalmol"
+      },
+      {
+        "issue": "10",
+        "key": "16_CR143",
+        "doi-asserted-by": "publisher",
+        "first-page": "1115",
+        "DOI": "10.1038/ng.3078",
+        "volume": "46",
+        "author": "Y Chen",
+        "year": "2014",
+        "unstructured": "Chen Y, Lin Y, Vithana EN, et al. Common variants near ABCA1 and in PMM2 are associated with primary open-angle glaucoma. Nat Genet. 2014;46(10):1115–9.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "key": "16_CR144",
+        "first-page": "430",
+        "volume": "17",
+        "author": "MH Kuehn",
+        "year": "2011",
+        "unstructured": "Kuehn MH, Wang K, Roos B, et al. Chromosome 7q31 POAG locus: ocular expression of caveolins and lack of association with POAG in a US cohort. Mol Vis. 2011;17:430–5.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "issue": "23",
+        "key": "16_CR145",
+        "doi-asserted-by": "publisher",
+        "first-page": "4707",
+        "DOI": "10.1093/hmg/ddr382",
+        "volume": "20",
+        "author": "JL Wiggs",
+        "year": "2011",
+        "unstructured": "Wiggs JL, Kang JH, Yaspan BL, et al. Common variants near CAV1 and CAV2 are associated with primary open-angle glaucoma in Caucasians from the USA. Hum Mol Genet. 2011;20(23):4707–13.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "issue": "2",
+        "key": "16_CR146",
+        "doi-asserted-by": "publisher",
+        "first-page": "508",
+        "DOI": "10.1016/j.ophtha.2013.09.012",
+        "volume": "121",
+        "author": "SJ Loomis",
+        "year": "2014",
+        "unstructured": "Loomis SJ, Kang JH, Weinreb RN, et al. Association of CAV1/CAV2 genomic variants with primary open-angle glaucoma overall and by gender and pattern of visual field loss. Ophthalmology. 2014;121(2):508–16.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "key": "16_CR147",
+        "first-page": "548",
+        "volume": "21",
+        "author": "S Kim",
+        "year": "2015",
+        "unstructured": "Kim S, Kim K, Heo DW, et al. Expression-associated polymorphisms of CAV1-CAV2 affect intraocular pressure and high-tension glaucoma risk. Mol Vis. 2015;21:548–54.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "16_CR148",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Rong SS, Chen LJ, Leung CK, et al. Ethnic specific association of the CAV1/CAV2 locus with primary open-angle glaucoma. Sci Rep. 2016a;6:27837.",
+        "DOI": "10.1038/srep27837"
+      },
+      {
+        "key": "16_CR149",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Rong SS, Tang FY, Chu WK, et al. Genetic associations of primary angle-closure disease: a systematic review and meta-analysis. Ophthalmology. 2016b;123(6):1211-21.",
+        "DOI": "10.1016/j.ophtha.2015.12.027"
+      }
+    ],
+    "container-title": [
+      "Essentials in Ophthalmology",
+      "Advances in Vision Research, Volume I"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://link.springer.com/content/pdf/10.1007/978-4-431-56511-6_16",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2017,
+          4,
+          24
+        ]
+      ],
+      "date-time": "2017-04-24T03:43:56Z",
+      "timestamp": 1493005436000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://link.springer.com/10.1007/978-4-431-56511-6_16"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "ISBN": [
+      "9784431565093",
+      "9784431565116"
+    ],
+    "references-count": 149,
+    "URL": "https://doi.org/10.1007/978-4-431-56511-6_16",
+    "relation": {
+      "is-part-of": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1007/978-4-431-56511-6",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "1612-3212",
+      "2196-890X"
+    ],
+    "issn-type": [
+      {
+        "value": "1612-3212",
+        "type": "print"
+      },
+      {
+        "value": "2196-890X",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    }
+  },
+  "10.1007/978-981-15-8120-5_15": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          14
+        ]
+      ],
+      "date-time": "2026-11-14T10:56:49Z",
+      "timestamp": 1794653809323,
+      "version": "4.9.1"
+    },
+    "publisher-location": "Singapore",
+    "reference-count": 63,
+    "publisher": "Springer Singapore",
+    "isbn-type": [
+      {
+        "value": "9789811581199",
+        "type": "print"
+      },
+      {
+        "value": "9789811581205",
+        "type": "electronic"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              12,
+              10
+            ]
+          ],
+          "date-time": "2020-12-10T00:00:00Z",
+          "timestamp": 1607558400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://www.springer.com/tdm"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              12,
+              10
+            ]
+          ],
+          "date-time": "2020-12-10T00:00:00Z",
+          "timestamp": 1607558400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://www.springer.com/tdm"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1007/978-981-15-8120-5_15",
+    "type": "book-chapter",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2020-12-09T05:49:50Z",
+      "timestamp": 1607492990000
+    },
+    "page": "131-141",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "title": [
+      "Recent Advances in our Understanding of the Genetic Basis of Primary Angle-Closure Glaucoma"
+    ],
+    "prefix": "10.1007",
+    "author": [
+      {
+        "given": "Shi Song",
+        "family": "Rong",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chi Pui",
+        "family": "Pang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Li Jia",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          10
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "15_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "657",
+        "DOI": "10.1016/j.ajo.2009.08.009",
+        "volume": "148",
+        "author": "HA Quigley",
+        "year": "2009",
+        "unstructured": "Quigley HA. Angle-closure Glaucoma – simpler answers to complex mechanisms. Am J Ophthalmol. 2009;148:657–69.",
+        "journal-title": "Am J Ophthalmol"
+      },
+      {
+        "key": "15_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "9553",
+        "DOI": "10.1073/pnas.0501451102",
+        "volume": "102",
+        "author": "OH Sundin",
+        "year": "2005",
+        "unstructured": "Sundin OH, Leppert GS, Silva ED, Yang JM, Dharmaraj S, Maumenee IH, Santos LC, Parsa CF, Traboulsi EI, Broman KW, Dibernardo C, Sunness JS, Toy J, Weinberg EM. Extreme hyperopia is the result of null mutations in MFRP, which encodes a frizzled-related protein. Proc Natl Acad Sci U S A. 2005;102:9553–8.",
+        "journal-title": "Proc Natl Acad Sci U S A"
+      },
+      {
+        "key": "15_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "96",
+        "DOI": "10.1097/ICU.0b013e32834372b9",
+        "volume": "22",
+        "author": "ME Nongpiur",
+        "year": "2011",
+        "unstructured": "Nongpiur ME, Ku JY, Aung T. Angle closure glaucoma: a mechanistic review. Curr Opin Ophthalmol. 2011;22:96–101.",
+        "journal-title": "Curr Opin Ophthalmol"
+      },
+      {
+        "key": "15_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "23",
+        "DOI": "10.1097/00061198-199204000-00006",
+        "volume": "1",
+        "author": "R Ritch",
+        "year": "1992",
+        "unstructured": "Ritch R. Plateau iris is caused by abnormally positioned ciliary processes. J Glaucoma. 1992;1:23–6.",
+        "journal-title": "J Glaucoma"
+      },
+      {
+        "key": "15_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "2735465",
+        "DOI": "10.1155/2018/2735465",
+        "volume": "2018",
+        "author": "PC Carricondo",
+        "year": "2018",
+        "unstructured": "Carricondo PC, Andrade T, Prasov L, Ayres BM, Moroi SE. Nanophthalmos: a review of the clinical Spectrum and genetics. J Ophthalmol. 2018;2018:2735465.",
+        "journal-title": "J Ophthalmol"
+      },
+      {
+        "key": "15_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "121",
+        "DOI": "10.1016/S1350-9462(98)00007-X",
+        "volume": "18",
+        "author": "JF Salmon",
+        "year": "1998",
+        "unstructured": "Salmon JF. Predisposing factors for chronic angle-closure glaucoma. Prog Retinal Eye Res. 1998;18:121.",
+        "journal-title": "Prog Retinal Eye Res"
+      },
+      {
+        "issue": "11",
+        "key": "15_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "1334",
+        "DOI": "10.1080/02713683.2018.1493129",
+        "volume": "43",
+        "author": "X Wang",
+        "year": "2018",
+        "unstructured": "Wang X, Liu X, Huang L, Fang S, Jia X, Xiao X, Li S, Guo X. Mutation survey of candidate genes and genotype-phenotype analysis in 20 southeastern Chinese patients with Axenfeld-Rieger syndrome. Curr Eye Res. 2018 Nov;43(11):1334–41.",
+        "journal-title": "Curr Eye Res"
+      },
+      {
+        "key": "15_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "R21",
+        "DOI": "10.1093/hmg/ddx184",
+        "volume": "26",
+        "author": "JL Wiggs",
+        "year": "2017",
+        "unstructured": "Wiggs JL, Pasquale LR. Genetics of glaucoma. Hum Mol Genet. 2017;26:R21–7.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "key": "15_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "1251",
+        "DOI": "10.1038/eye.2015.124",
+        "volume": "29",
+        "author": "DF Ahram",
+        "year": "2015",
+        "unstructured": "Ahram DF, Alward WL, Kuehn MH. The genetic mechanisms of primary angle closure glaucoma. Eye (Lond). 2015;29:1251–9.",
+        "journal-title": "Eye (Lond)"
+      },
+      {
+        "key": "15_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "1211",
+        "DOI": "10.1016/j.ophtha.2015.12.027",
+        "volume": "123",
+        "author": "SS Rong",
+        "year": "2016",
+        "unstructured": "Rong SS, Tang FY, Chu WK, Ma L, Yam JC, Tang SM, Li J, Gu H, Young AL, Tham CC, Pang CP, Chen LJ. Genetic associations of primary angle-closure disease: a systematic review and Meta-analysis. Ophthalmology. 2016;123:1211–21.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "key": "15_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "256",
+        "DOI": "10.1097/APO.0000000000000229",
+        "volume": "5",
+        "author": "T Aung",
+        "year": "2016",
+        "unstructured": "Aung T, Khor CC. Glaucoma genetics: recent advances and future directions. Asia Pacific J Ophthalmol. 2016;5:256–9.",
+        "journal-title": "Asia Pacific J Ophthalmol"
+      },
+      {
+        "key": "15_CR12",
+        "first-page": "5",
+        "volume": "127",
+        "author": "PH Alsbirk",
+        "year": "1976",
+        "unstructured": "Alsbirk PH. Primary angle-closure glaucoma. Oculometry, epidemiology, and genetics in a high risk population. Acta Ophthalmol Suppl. 1976;127:5–31.",
+        "journal-title": "Acta Ophthalmol Suppl"
+      },
+      {
+        "key": "15_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "443",
+        "DOI": "10.1111/j.1755-3768.1977.tb06121.x",
+        "volume": "55",
+        "author": "PH Alsbirk",
+        "year": "1977",
+        "unstructured": "Alsbirk PH. Variation and heritability of ocular dimensions. A population study among adult Greenland Eskimos. Acta Ophthalmol. 1977;55:443–56.",
+        "journal-title": "Acta Ophthalmol"
+      },
+      {
+        "key": "15_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "1162",
+        "DOI": "10.1136/bjophthalmol-2011-301189",
+        "volume": "96",
+        "author": "AC Day",
+        "year": "2012",
+        "unstructured": "Day AC, Baio G, Gazzard G, Bunce C, Azuara-Blanco A, Munoz B, Friedman DS, Foster PJ. The prevalence of primary angle closure glaucoma in European derived populations: a systematic review. Br J Ophthalmol. 2012;96:1162–7.",
+        "journal-title": "Br J Ophthalmol"
+      },
+      {
+        "key": "15_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "2081",
+        "DOI": "10.1016/j.ophtha.2014.05.013",
+        "volume": "121",
+        "author": "YC Tham",
+        "year": "2014",
+        "unstructured": "Tham YC, Li X, Wong TY, Quigley HA, Aung T, Cheng CY. Global prevalence of glaucoma and projections of glaucoma burden through 2040: a systematic review and meta-analysis. Ophthalmology. 2014;121:2081–90.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "key": "15_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "78",
+        "DOI": "10.1136/bjophthalmol-2014-306102",
+        "volume": "100",
+        "author": "EW Chan",
+        "year": "2016",
+        "unstructured": "Chan EW, Li X, Tham YC, Liao J, Wong TY, Aung T, Cheng CY. Glaucoma in Asia: regional prevalence variations and future projections. Br J Ophthalmol. 2016;100:78–85.",
+        "journal-title": "Br J Ophthalmol"
+      },
+      {
+        "key": "15_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "1285",
+        "DOI": "10.4103/ijo.IJO_344_18",
+        "volume": "66",
+        "author": "C Paul",
+        "year": "2018",
+        "unstructured": "Paul C, Sengupta S, Banerjee S, Choudbury S. Angle closure glaucoma in rural and urban populations in eastern India – the Hooghly River Glaucoma study. Indian J Ophthalmol. 2018;66:1285–90.",
+        "journal-title": "Indian J Ophthalmol"
+      },
+      {
+        "key": "15_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "301",
+        "DOI": "10.1097/IJG.0b013e31824083ca",
+        "volume": "22",
+        "author": "JW Cheng",
+        "year": "2013",
+        "unstructured": "Cheng JW, Cheng SW, Ma XY, Cai JP, Li Y, Wei RL. The prevalence of primaryglaucoma in mainland China: a systematic review and meta-analysis. J Glaucoma. 2013;22:301–6.",
+        "journal-title": "J Glaucoma"
+      },
+      {
+        "key": "15_CR19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.7189/jogh.07.020705",
+        "volume": "7",
+        "author": "P Song",
+        "year": "2017",
+        "unstructured": "Song P, Wang J, Bucan K, Theodoratou E, Rudan I, Chan KY. National and subnational prevalence and burden of glaucoma in China: a systematic analysis. J Glob Health. 2017;7:020705.",
+        "journal-title": "J Glob Health"
+      },
+      {
+        "key": "15_CR20",
+        "doi-asserted-by": "publisher",
+        "first-page": "8672",
+        "DOI": "10.1167/iovs.11-7480",
+        "volume": "52",
+        "author": "Y Liang",
+        "year": "2011",
+        "unstructured": "Liang Y, Friedman DS, Zhou Q, Yang XH, Sun LP, Guo L, Chang DS, Lian L, Wang NL. Handan eye study group. Prevalance and characteristics of primary angle-closure diseases in a rural adult Chinese population: the Handan eye study. Invest Ophthalmol Vis Sci. 2011;52:8672–9.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "2782",
+        "DOI": "10.1167/iovs.06-0051",
+        "volume": "47",
+        "author": "M He",
+        "year": "2006",
+        "unstructured": "He M, Foster PJ, Ge J, Huang W, Zheng Y, Friedman DS, Lee PS, Khaw PT. Prevalence and clinical characteristics of glaucoma in adult Chinese: a population-based study in Liwan District. Guangzhou Invest Ophthalmol Vis Sci. 2006;47:2782–8.",
+        "journal-title": "Guangzhou Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "191",
+        "DOI": "10.1136/bjo.48.4.191",
+        "volume": "48",
+        "author": "RF Lowe",
+        "year": "1964",
+        "unstructured": "Lowe RF. Primary angle closure glaucoma. Family histories and anterior chamber depths. Br J Ophthalmol. 1964;48:191–5.",
+        "journal-title": "Br J Ophthalmol"
+      },
+      {
+        "key": "15_CR23",
+        "first-page": "28",
+        "volume": "96",
+        "author": "DA Leighton",
+        "year": "1976",
+        "unstructured": "Leighton DA. Survey of the first-degree relatives of glaucoma patients. Trans Ophthalmol Soc U K. 1976;96:28–32.",
+        "journal-title": "Trans Ophthalmol Soc U K"
+      },
+      {
+        "key": "15_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "480",
+        "DOI": "10.1016/j.ophtha.2010.06.043",
+        "volume": "118",
+        "author": "N Amerasinghe",
+        "year": "2011",
+        "unstructured": "Amerasinghe N, Zhang J, Thalamuthu A, He M, Vithana EN, Viswanathan A, Wong TY, Foster PJ, Aung T. The heritability and sibling risk of angle closure in Asians. Ophthalmology. 2011;118:480–5.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "key": "15_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "2091",
+        "DOI": "10.1016/j.ophtha.2014.05.001",
+        "volume": "121",
+        "author": "S Kavitha",
+        "year": "2014",
+        "unstructured": "Kavitha S, Zebardast N, Palaniswamy K, Wojciechowski R, Chan ES, Friedman DS, Venkatesh R, Ramulu PY. Family history is a strong risk factor for prevalent angle closure in a south Indian population. Ophthalmology. 2014;121:2091–7.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "key": "15_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "1622",
+        "DOI": "10.1016/j.ophtha.2016.01.028",
+        "volume": "123",
+        "author": "N Zebardast",
+        "year": "2016",
+        "unstructured": "Zebardast N, Kavitha S, Palaniswamy K, Sengupta S, Kader MA, Raman G, Reddy S, Ramulu PY, Venkatesh R. Angle closure phenotypes in siblings of patients at different stages of angle closure. Ophthalmology. 2016;123:1622–4.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "key": "15_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "149",
+        "DOI": "10.1097/IJG.0000000000000091",
+        "volume": "24",
+        "author": "S Yazdani",
+        "year": "2015",
+        "unstructured": "Yazdani S, Akbarian S, Pakravan M, Afrouzifar M. Prevalence of angle closure in siblings of patients with primary angle-closure glaucoma. J Glaucoma. 2015;24:149–53.",
+        "journal-title": "J Glaucoma"
+      },
+      {
+        "key": "15_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "59",
+        "DOI": "10.1167/iovs.03-0516",
+        "volume": "45",
+        "author": "BE Klein",
+        "year": "2004",
+        "unstructured": "Klein BE, Klein R, Lee KE. Heritability of risk factors for primary open-angle glaucoma: the beaver dam eye study. Invest Ophthalmol Vis Sci. 2004;45:59–62.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "1186",
+        "DOI": "10.1016/j.ophtha.2005.03.006",
+        "volume": "112",
+        "author": "TC Chang",
+        "year": "2005",
+        "unstructured": "Chang TC, Congdon NG, Wojciechowski R, Muñoz B, Gilbert D, Chen P, Friedman DS, West SK. Determinants and heritability of intraocular pressure and cup-to-disc ratio in a defined older population. Ophthalmology. 2005;112:1186–91.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "key": "15_CR30",
+        "doi-asserted-by": "publisher",
+        "first-page": "1350",
+        "DOI": "10.1167/iovs.07-1146",
+        "volume": "49",
+        "author": "M He",
+        "year": "2008",
+        "unstructured": "He M, Liu B, Huang W, Zhang J, Yin Q, Zheng Y, Wang D, Ge J. Heritability of optic disc and cup measured by the Heidelberg retinal tomography in Chinese: the Guangzhou twin eye study. Invest Ophthalmol Vis Sci. 2008;49:1350–5.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "1356",
+        "DOI": "10.1167/iovs.07-1397",
+        "volume": "49",
+        "author": "M He",
+        "year": "2008",
+        "unstructured": "He M, Ge J, Wang D, Zhang J, Hewitt AW, Hur YM, Mackey DA, Foster PJ. Heritability of the iridotrabecular angle width measured by optical coherence tomography in Chinese children: the Guangzhou twin eye study. Invest Ophthalmol Vis Sci. 2008;49:1356–61.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "171",
+        "DOI": "10.1080/13816810802324532",
+        "volume": "29",
+        "author": "YS Tu",
+        "year": "2008",
+        "unstructured": "Tu YS, Yin ZQ, Pen HM, Yuan CM. Genetic heritability of a shallow anterior chamber in Chinese families with primary angle closure glaucoma. Ophthalmic Genet. 2008;29:171–6.",
+        "journal-title": "Ophthalmic Genet"
+      },
+      {
+        "key": "15_CR33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pone.0206935",
+        "volume": "13",
+        "author": "W Zhuang",
+        "year": "2018",
+        "unstructured": "Zhuang W, Wang S, Hao J, Xu M, Chi H, Piao S, Ma J, Zhang X, Ha S. Genotype-ocular biometry correlation analysis of eight primary angle closure glaucoma susceptibility loci in a cohort from northern China. PLoS One. 2018;13:e0206935.",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "15_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "271",
+        "DOI": "10.1186/s12886-018-0934-8",
+        "volume": "18",
+        "author": "S Wang",
+        "year": "2018",
+        "unstructured": "Wang S, Zhuang W, Ma J, Xu M, Piao S, Hao J, Zhang W, Chi H, Xue Z, Ha S. Association of Genes implicated in primary angle-closure Glaucoma and the ocular biometric parameters of anterior chamber depth and axial length in a northern Chinese population. BMC Ophthalmol. 2018;18:271.",
+        "journal-title": "BMC Ophthalmol"
+      },
+      {
+        "key": "15_CR35",
+        "doi-asserted-by": "publisher",
+        "first-page": "704",
+        "DOI": "10.1136/bjophthalmol-2012-302969",
+        "volume": "97",
+        "author": "AC Day",
+        "year": "2013",
+        "unstructured": "Day AC, Luben R, Khawaja AP, Low S, Hayat S, Dalzell N, Wareham NJ, Khaw KT, Foster PJ. Genotype-phenotype analysis of SNPs associated with primary angle closure glaucoma (rs1015213, rs3753841 and rs11024102) and ocular biometry in the EPIC-Norfolk eye study. Br J Ophthalmol. 2013;97:704–7.",
+        "journal-title": "Br J Ophthalmol"
+      },
+      {
+        "key": "15_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "743",
+        "DOI": "10.1097/IJG.0000000000001026",
+        "volume": "27",
+        "author": "AP Khawaja",
+        "year": "2018",
+        "unstructured": "Khawaja AP, Chan MPY, Yip JLY, Broadway DC, Garway-Heath DF, Viswanathan AC, Luben R, Hayat S, Hauser MA, Wareham NJ, Khaw KT, Fortune B, Allingham RR, Foster PJ. A common Glaucoma-risk variant of SIX6 alters retinal nerve Fiber layer and optic disc measures in a European population: the EPIC-Norfolk eye study. J Glaucoma. 2018;27:743–9.",
+        "journal-title": "J Glaucoma"
+      },
+      {
+        "key": "15_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "478",
+        "DOI": "10.1167/iovs.14-15863",
+        "volume": "56",
+        "author": "CY Cheng",
+        "year": "2014",
+        "unstructured": "Cheng CY, Allingham RR, Aung T, Tham YC, Hauser MA, Vithana EN, Khor CC, Wong TY. Association of common SIX6 polymorphisms with peripapillary retinal nerve fiber layer thickness: the Singapore Chinese eye study. Invest Ophthalmol Vis Sci. 2014;56:478–83.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "1485",
+        "DOI": "10.1167/iovs.11-7384",
+        "volume": "53",
+        "author": "AC Gasten",
+        "year": "2012",
+        "unstructured": "Gasten AC, Ramdas WD, Broer L, van Koolwijk LM, Ikram MK, de Jong PT, Aulchenko YS, Wolfs RC, Hofman A, Rivadeneira F, Uitterlinden AG, Oostra BA, Lemij HG, Klaver CC, Jansonius NM, Vingerling JR, van Duijn CM. A genetic epidemiologic study of candidate genes involved in the optic nerve head morphology. Invest Ophthalmol Vis Sci. 2012;53:1485–91.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pgen.1000978",
+        "volume": "6",
+        "author": "WD Ramdas",
+        "year": "2010",
+        "unstructured": "Ramdas WD, van Koolwijk LM, Ikram MK, Jansonius NM, de Jong PT, Bergen AA, Isaacs A, Amin N, Aulchenko YS, Wolfs RC, Hofman A, Rivadeneira F, Oostra BA, Uitterlinden AG, Hysi P, Hammond CJ, Lemij HG, Vingerling JR, Klaver CC, van Duijn CM. A genome-wide association study of optic disc parameters. PLoS Genet. 2010;6:e1000978.",
+        "journal-title": "PLoS Genet"
+      },
+      {
+        "key": "15_CR40",
+        "first-page": "2268",
+        "volume": "15",
+        "author": "S Micheal",
+        "year": "2009",
+        "unstructured": "Micheal S, Qamar R, Akhtar F, Khan MI, Khan WA, Ahmed A. MTHFR gene C677T and A1298C polymorphisms and homocysteine levels in primary open angle and primaryclosed angle glaucoma. Mol Vis. 2009;15:2268–78.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "15_CR41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pone.0166055",
+        "volume": "11",
+        "author": "H Shi",
+        "year": "2016",
+        "unstructured": "Shi H, Zhang J, Zhu R, Hu N, Lu H, Yang M, Qin B, Shi J, Guan H. Primary angle closure and sequence variants within MicroRNA binding sites of genes involved in eye development. PLoS One. 2016;11:e0166055.",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "15_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "5439",
+        "DOI": "10.1167/iovs.07-0629",
+        "volume": "48",
+        "author": "S Chakrabarti",
+        "year": "2007",
+        "unstructured": "Chakrabarti S, Devi KR, Komatireddy S, Kaur K, Parikh RS, Mandal AK, Chandrasekhar G, Thomas R. Glaucoma-associated CYP1B1 mutations share similar haplotype backgrounds in POAG and PACG phenotypes. Invest Ophthalmol Vis Sci. 2007;48:5439–44.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR43",
+        "first-page": "2247",
+        "volume": "18",
+        "author": "MS Awadalla",
+        "year": "2012",
+        "unstructured": "Awadalla MS, Burdon KP, Thapa SS, Hewitt AW, Craig JE. A cross-ethnicity investigation of genes previously implicated in primary angle closure glaucoma. Mol Vis. 2012;18:2247–54.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "15_CR44",
+        "first-page": "2202",
+        "volume": "15",
+        "author": "D Cao",
+        "year": "2009",
+        "unstructured": "Cao D, Liu X, Guo X, Cong Y, Huang J, Mao Z. Investigation of the association between CALCRL polymorphisms and primary angle closure glaucoma. Mol Vis. 2009;15:2202–8.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "15_CR45",
+        "first-page": "2248",
+        "volume": "17",
+        "author": "MS Awadalla",
+        "year": "2011",
+        "unstructured": "Awadalla MS, Thapa SS, Burdon KP, Hewitt AW, Craig JE. The association of hepatocyte growth factor (HGF) gene with primary angle closure glaucoma in the Nepalese population. Mol Vis. 2011;17:2248–54.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "15_CR46",
+        "first-page": "18",
+        "volume": "16",
+        "author": "H Ayub",
+        "year": "2010",
+        "unstructured": "Ayub H, Khan MI, Micheal S, Akhtar F, Ajmal M, Shafique S, Ali SH, den Hollander AI, Ahmed A, Qamar R. Association of eNOS and HSP70 gene polymorphisms with glaucoma in Pakistani cohorts. Mol Vis. 2010;16:18–25.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "15_CR47",
+        "doi-asserted-by": "publisher",
+        "first-page": "2108",
+        "DOI": "10.1167/iovs.12-11391",
+        "volume": "54",
+        "author": "MS Awadalla",
+        "year": "2013",
+        "unstructured": "Awadalla MS, Thapa SS, Hewitt AW, Craig JE, Burdon KP. Association of eNOSpolymorphisms with primary angle-closure glaucoma. Invest Ophthalmol Vis Sci. 2013;54:2108–14.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR48",
+        "first-page": "128",
+        "volume": "19",
+        "author": "H Shi",
+        "year": "2013",
+        "unstructured": "Shi H, Zhu R, Hu N, Shi J, Zhang J, Jiang L, Jiang H, Guan H. Association of frizzled-related protein (MFRP) and heat shock protein 70 (HSP70) singlenucleotide polymorphisms with primary angle closure in a Han Chinese population: Jiangsu eye study. Mol Vis. 2013;19:128–34.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "15_CR49",
+        "first-page": "1420",
+        "volume": "17",
+        "author": "MS Awadalla",
+        "year": "2011",
+        "unstructured": "Awadalla MS, Burdon KP, Kuot A, Hewitt AW, Craig JE. Matrix metalloproteinase-9 genetic variation and primary angle closure glaucoma in a Caucasian population. Mol Vis. 2011;17:1420–4.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "15_CR50",
+        "first-page": "1223",
+        "volume": "12",
+        "author": "IJ Wang",
+        "year": "2006",
+        "unstructured": "Wang IJ, Chiang TH, Shih YF, Lu SC, Lin LL, Shieh JW, Wang TH, Samples JR, Hung PT. The association of single nucleotide polymorphisms in the MMP-9 genes with susceptibility to acute primary angle closure glaucoma in Taiwanese patients. Mol Vis. 2006;12:1223–32.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "15_CR51",
+        "first-page": "1412",
+        "volume": "15",
+        "author": "Y Cong",
+        "year": "2009",
+        "unstructured": "Cong Y, Guo X, Liu X, Cao D, Jia X, Xiao X, Li S, Fang S, Zhang Q. Association of the single nucleotide polymorphisms in the extracellular matrix metalloprotease-9 gene with PACG in southern China. Mol Vis. 2009;15:1412–7.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "15_CR52",
+        "first-page": "441",
+        "volume": "19",
+        "author": "S Micheal",
+        "year": "2013",
+        "unstructured": "Micheal S, Yousaf S, Khan MI, Akhtar F, Islam F, Khan WA, den Hollander AI, Qamar R. Ahmed a polymorphisms in matrix metalloproteinases MMP1 and MMP9 are associated with primary open-angle and angle closure glaucoma in a Pakistani population. Mol Vis. 2013;19:441–7.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "key": "15_CR53",
+        "doi-asserted-by": "publisher",
+        "first-page": "3772",
+        "DOI": "10.1093/hmg/ddy256",
+        "volume": "27",
+        "author": "F Suri",
+        "year": "2018",
+        "unstructured": "Suri F, Yazdani S, Chapi M, Safari I, Rasooli P, Daftarian N, Jafarinasab MR, Ghasemi Firouzabadi S, Alehabib E, Darvish H, Klotzle B, Fan JB, Turk C. Elahi E.COL18A1 is a candidate eye iridocorneal angle-closure gene in humans. Hum Mol Genet. 2018;27:3772–86.",
+        "journal-title": "Hum Mol Genet"
+      },
+      {
+        "key": "15_CR54",
+        "doi-asserted-by": "publisher",
+        "first-page": "520",
+        "DOI": "10.1080/13816810.2017.1300922",
+        "volume": "38",
+        "author": "JW Jeoung",
+        "year": "2017",
+        "unstructured": "Jeoung JW, Ko JH, Kim YJ, Kim YW, Park KH, Oh JY. Microarray-based analysis of gene expression profiles in peripheral blood of patients with acute primary angle closure. Ophthalmic Genet. 2017;38:520–6.",
+        "journal-title": "Ophthalmic Genet"
+      },
+      {
+        "key": "15_CR55",
+        "doi-asserted-by": "publisher",
+        "first-page": "1142",
+        "DOI": "10.1038/ng.2390",
+        "volume": "44",
+        "author": "EN Vithana",
+        "year": "2012",
+        "unstructured": "Vithana EN, Khor CC, Qiao C, Nongpiur ME, George R, Chen LJ, Do T, Abu-Amero K, Huang CK, Low S, Tajudin LA, Perera SA, Cheng CY, Xu L, Jia H, Ho CL, Sim KS, Wu RY, CCY T, PTK C, Su DH, Oen FT, Sarangapani S, Soumittra N, Osman EA, Wong HT, Tang G, Fan S, Meng H, DTL H, Wang H, Feng B, Baskaran M, Shantha B, Ramprasad VL, Kumaramanickavel G, Iyengar SK, How AC, Lee KY, Sivakumaran TA, VHK Y, SML T, Li Y, Wang YX, Tay WT, Sim X, Lavanya R, Cornes BK, Zheng YF, Wong TT, Loon SC, VKY Y, Waseem N, Yaakub A, Chia KS, Allingham RR, Hauser MA, DSC L, Hibberd ML, Bhattacharya SS, Zhang M, Teo YY, Tan DT, Jonas JB, Tai ES, Saw SM, Hon DN, Al-Obeidan SA, Liu J, TNB C, Simmons CP, Bei JX, Zeng YX, Foster PJ, Vijaya L, Wong TY, Pang CP, Wang N, Aung T. Genome-wide association analyses identify three new susceptibility loci for primary angle closure glaucoma. Nat Genet. 2012;44:1142–6.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "key": "15_CR56",
+        "doi-asserted-by": "publisher",
+        "first-page": "664",
+        "DOI": "10.1016/j.ophtha.2017.11.016",
+        "volume": "125",
+        "author": "ME Nongpiur",
+        "year": "2018",
+        "unstructured": "Nongpiur ME, Cheng CY, Duvesh R, Vijayan S, Baskaran M, Khor CC, Allen J, Kavitha S, Venkatesh R, Goh D, Husain R, Boey PY, Quek D, Ho CL, Wong TT, Perera S, Wong TY, Krishnadas SR, Sundaresan P, Aung T, Vithana EN. Evaluation of primary angle-closure Glaucoma susceptibility loci in patients with early stages of angle-closure disease. Ophthalmology. 2018;125:664–70.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "key": "15_CR57",
+        "doi-asserted-by": "publisher",
+        "first-page": "5624",
+        "DOI": "10.1167/iovs.13-12186",
+        "volume": "54",
+        "author": "R Duvesh",
+        "year": "2013",
+        "unstructured": "Duvesh R, Verma A, Venkatesh R, Kavitha S, Ramulu PY, Wojciechowski R, Sundaresan P. Association study in a south Indian population supports rs1015213 as a risk factor for primary angle closure. Invest Ophthalmol Vis Sci. 2013;54:5624–8.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR58",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pone.0067903",
+        "volume": "8",
+        "author": "MS Awadalla",
+        "year": "2013",
+        "unstructured": "Awadalla MS, Thapa SS, Hewitt AW, Burdon KP, Craig JE. Association of genetic variants with primary angle closure glaucoma in two different populations. PLoS One. 2013;8:e67903.",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "15_CR59",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pgen.1004089",
+        "volume": "10",
+        "author": "ME Nongpiur",
+        "year": "2014",
+        "unstructured": "Nongpiur ME, Khor CC, Jia H, Cornes BK, Chen LJ, Qiao C, Nair KS, Cheng CY, Xu L, George R, Tan D, Abu-Amero K, Perera SA, Ozaki M, Mizoguchi T, Kurimoto Y, Low S, Tajudin LS, Ho CL, Tham CC, Soto I, Chew PT, Wong HT, Shantha B, Kuroda M, Osman EA, Tang G, Fan S, Meng H, Wang H, Feng B, Yong VH, Ting SM, Li Y, Wang YX, Li Z, Lavanya R, Wu RY, Zheng YF, Su DH, Loon SC, Yong VK, Allingham RR, Hauser MA, Soumittra N, Ramprasad VL, Waseem N, Yaakub A, Chia KS, Kumaramanickavel G, Wong TT, How AC, Chau TN, Simmons CP, Bei JX, Zeng YX, Bhattacharya SS, Zhang M, Tan DT, Teo YY, Al-Obeidan SA, Hon DN, Tai ES, Saw SM, Foster PJ, Vijaya L, Jonas JB, Wong TY, John SW, Pang CP, Vithana EN, Wang N, Aung T. ABCC5, a gene that influences the anterior chamber depth, is associated with primary angle closure glaucoma. PLoS Genet. 2014;10:e1004089.",
+        "journal-title": "PLoS Genet"
+      },
+      {
+        "key": "15_CR60",
+        "doi-asserted-by": "publisher",
+        "first-page": "4384",
+        "DOI": "10.1167/iovs.17-22304",
+        "volume": "58",
+        "author": "FY Tang",
+        "year": "2017",
+        "unstructured": "Tang FY, Ma L, Tam POS, Pang CP, Tham CC, Chen LJ. Genetic association of the PARL-ABCC5-HTR3D-HTR3C locus with primary angle-closure Glaucoma in Chinese. Invest Ophthalmol Vis Sci. 2017;58:4384–9.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "key": "15_CR61",
+        "doi-asserted-by": "publisher",
+        "first-page": "556",
+        "DOI": "10.1038/ng.3540",
+        "volume": "48",
+        "author": "CC Khor",
+        "year": "2016",
+        "unstructured": "Khor CC, Do T, Jia H, Nakano M, George R, Abu-Amero K, Duvesh R, Chen LJ, Li Z, Nongpiur ME, Perera SA, Qiao C, Wong HT, Sakai H, Barbosa de Melo M, Lee MC, Chan AS, Azhany Y, Dao TL, Ikeda Y, Perez-Grossmann RA, Zarnowski T, Day AC, Jonas JB, Tam PO, Tran TA, Ayub H, Akhtar F, Micheal S, Chew PT, Aljasim LA, Dada T, Luu TT, Awadalla MS, Kitnarong N, Wanichwecharungruang B, Aung YY, Mohamed-Noor J, Vijayan S, Sarangapani S, Husain R, Jap A, Baskaran M, Goh D, Su DH, Wang H, Yong VK, Yip LW, Trinh TB, Makornwattana M, Nguyen TT, Leuenberger EU, Park KH, Wiyogo WA, Kumar RS, Tello C, Kurimoto Y, Thapa SS, Pathanapitoon K, Salmon JF, Sohn YH, Fea A, Ozaki M, Lai JS, Tantisevi V, Khaing CC, Mizoguchi T, Nakano S, Kim CY, Tang G, Fan S, Wu R, Meng H, Nguyen TT, Tran TD, Ueno M, Martinez JM, Ramli N, Aung YM, Reyes RD, Vernon SA, Fang SK, Xie Z, Chen XY, Foo JN, Sim KS, Wong TT, Quek DT, Venkatesh R, Kavitha S, Krishnadas SR, Soumittra N, Shantha B, Lim BA, Ogle J, de Vasconcellos JP, Costa VP, Abe RY, de Souza BB, Sng CC, Aquino MC, Kosior-Jarecka E, Fong GB, Tamanaja VC, Fujita R, Jiang Y, Waseem N, Low S, Pham HN, Al-Shahwan S, Craven ER, Khan MI, Dada R, Mohanty K, Faiq MA, Hewitt AW, Burdon KP, Gan EH, Prutthipongsit A, Patthanathamrongkasem T, Catacutan MA, Felarca IR, Liao CS, Rusmayani E, Istiantoro VW, Consolandi G, Pignata G, Lavia C, Rojanapongpun P, Mangkornkanokpong L, Chansangpetch S, Chan JC, Choy BN, Shum JW, Than HM, Oo KT, Han AT, Yong VH, Ng XY, Goh SR, Chong YF, Hibberd ML, Seielstad M, Png E, Dunstan SJ, Chau NV, Bei J, Zeng YX, Karkey A, Basnyat B, Pasutto F, Paoli D, Frezzotti P, Wang JJ, Mitchell P, Fingert JH, Allingham RR, Hauser MA, Lim ST, Chew SH, Ebstein RP, Sakuntabhai A, Park KH, Ahn J, Boland G, Snippe H, Stead R, Quino R, Zaw SN, Lukasik U, Shetty R, Zahari M, Bae HW, Oo NL, Kubota T, Manassakorn A, Ho WL, Dallorto L, Hwang YH, Kiire CA, Kuroda M, Djamal ZE, Peregrino JI, Ghosh A, Jeoung JW, Hoan TS, Srisamran N, Sandragasu T, Set SH, Doan VH, Bhattacharya SS, Ho CL, Tan DT, Sihota R, Loon SC, Mori K, Kinoshita S, Hollander AI, Qamar R, Wang YX, Teo YY, Tai ES, Hartleben-Matkin C, Lozano-Giral D, Saw SM, Cheng CY, Zenteno JC, Pang CP, Bui HT, Hee O, Craig JE, Edward DP, Yonahara M, Neto JM, Guevara-Fujita ML, Xu L, Ritch R, Liza-Sharmini AT, Wong TY, Al-Obeidan S, Do NH SP, Tham CC, Foster PJ, Vijaya L, Tashiro K, Vithana EN, Wang N, Aung T. Genome-wide association study identifies five new susceptibility loci for primary angle closure glaucoma. Nat Genet. 2016;48:556–62.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "key": "15_CR62",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pone.0067903",
+        "volume": "8",
+        "author": "MS Awadalla",
+        "year": "2013",
+        "unstructured": "Awadalla MS, Thapa SS, Hewitt AW, Burdon KP, Craig JE. Association of genetic variants with primary angle closure glaucoma in two different populations. PLoS One. 2013;8:e67903.",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "15_CR63",
+        "doi-asserted-by": "publisher",
+        "first-page": "4011",
+        "DOI": "10.1093/hmg/ddx292",
+        "volume": "26",
+        "author": "MC Lee",
+        "year": "2017",
+        "unstructured": "Lee MC, Shei W, Chan AS, Chua BT, Goh SR, Chong YF, Hilmy MH, Nongpiur ME, Baskaran M, Khor CC, Aung T, Hunziker W, Vithana EN. Primary angle closure glaucoma (PACG) susceptibility gene PLEKHA7 encodes a novel Rac1/Cdc42 GAP that modulates cell migration and blood-aqueous barrier function. Hum Mol Genet. 2017;26:4011–27.",
+        "journal-title": "Hum Mol Genet"
+      }
+    ],
+    "container-title": [
+      "Primary Angle Closure Glaucoma (PACG)"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://link.springer.com/content/pdf/10.1007/978-981-15-8120-5_15",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2020-12-09T05:59:56Z",
+      "timestamp": 1607493596000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://link.springer.com/10.1007/978-981-15-8120-5_15"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          10
+        ]
+      ]
+    },
+    "ISBN": [
+      "9789811581199",
+      "9789811581205"
+    ],
+    "references-count": 63,
+    "URL": "https://doi.org/10.1007/978-981-15-8120-5_15",
+    "relation": {
+      "is-part-of": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1007/978-981-15-8120-5",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          10
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "10 December 2020",
+        "order": 1,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ChapterHistory",
+          "label": "Chapter History"
+        }
+      },
+      {
+        "value": "Li Jia Chen, Shi Song Rong, and Chi Pui Pang declare that they have no conflict of interest. No human or animal studies were performed by the authors for this article.",
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Compliance with Ethical Requirements"
+        }
+      }
+    ]
+  },
+  "10.1007/978-981-13-0884-0_29": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          13
+        ]
+      ],
+      "date-time": "2026-11-13T14:31:18Z",
+      "timestamp": 1794580278587,
+      "version": "4.9.1"
+    },
+    "publisher-location": "Singapore",
+    "reference-count": 135,
+    "publisher": "Springer Singapore",
+    "isbn-type": [
+      {
+        "value": "9789811308833",
+        "type": "print"
+      },
+      {
+        "value": "9789811308840",
+        "type": "electronic"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              11,
+              4
+            ]
+          ],
+          "date-time": "2018-11-04T00:00:00Z",
+          "timestamp": 1541289600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://www.springer.com/tdm"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1007/978-981-13-0884-0_29",
+    "type": "book-chapter",
+    "created": {
+      "date-parts": [
+        [
+          2018,
+          11,
+          3
+        ]
+      ],
+      "date-time": "2018-11-03T10:12:00Z",
+      "timestamp": 1541239920000
+    },
+    "page": "357-371",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Glaucoma Genes in East Asian Studies"
+    ],
+    "prefix": "10.1007",
+    "author": [
+      {
+        "given": "Shi Yao",
+        "family": "Lu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Clement C. Y.",
+        "family": "Tham",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pancy O. S.",
+        "family": "Tam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shisong",
+        "family": "Rong",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Calvin C. P.",
+        "family": "Pang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Guy L. J.",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wai Kit",
+        "family": "Chu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2018,
+          11,
+          4
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "issue": "8",
+        "key": "29_CR1",
+        "doi-asserted-by": "crossref",
+        "first-page": "938",
+        "DOI": "10.1001/jamaophthalmol.2015.1478",
+        "volume": "133",
+        "author": "J Chua",
+        "year": "2015",
+        "unstructured": "Chua J, Baskaran M, Ong PG, Zheng Y, Wong TY, Aung T, Cheng CY. Prevalence, risk factors, and visual features of undiagnosed Glaucoma: the Singapore epidemiology of eye diseases study. JAMA Ophthalmol. 2015;133(8):938–46.",
+        "journal-title": "JAMA Ophthalmol"
+      },
+      {
+        "issue": "1",
+        "key": "29_CR2",
+        "doi-asserted-by": "crossref",
+        "first-page": "78",
+        "DOI": "10.1136/bjophthalmol-2014-306102",
+        "volume": "100",
+        "author": "EW Chan",
+        "year": "2016",
+        "unstructured": "Chan EW, Li X, Tham YC, Liao J, Wong TY, Aung T, Cheng CY. Glaucoma in Asia: regional prevalence variations and future projections. Br J Ophthalmol. 2016;100(1):78–85.",
+        "journal-title": "Br J Ophthalmol"
+      },
+      {
+        "issue": "11",
+        "key": "29_CR3",
+        "doi-asserted-by": "crossref",
+        "first-page": "2081",
+        "DOI": "10.1016/j.ophtha.2014.05.013",
+        "volume": "121",
+        "author": "YC Tham",
+        "year": "2014",
+        "unstructured": "Tham YC, Li X, Wong TY, Quigley HA, Aung T, Cheng CY. Global prevalence of glaucoma and projections of glaucoma burden through 2040: a systematic review and meta-analysis. Ophthalmology. 2014;121(11):2081–90.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "issue": "10108",
+        "key": "29_CR4",
+        "doi-asserted-by": "crossref",
+        "first-page": "2183",
+        "DOI": "10.1016/S0140-6736(17)31469-1",
+        "volume": "390",
+        "author": "JB Jonas",
+        "year": "2017",
+        "unstructured": "Jonas JB, Aung T, Bourne RR, Bron AM, Ritch R, Panda-Jonas S. Glaucoma. Lancet. 2017;390(10108):2183–93.",
+        "journal-title": "Lancet"
+      },
+      {
+        "issue": "3",
+        "key": "29_CR5",
+        "doi-asserted-by": "crossref",
+        "first-page": "471",
+        "DOI": "10.1016/j.ophtha.2009.08.016",
+        "volume": "117",
+        "author": "DY Leung",
+        "year": "2010",
+        "unstructured": "Leung DY, Li FC, Kwong YY, Tham CC, Chi SC, Lam DS. Simvastatin and disease stabilization in normal tension glaucoma: a cohort study. Ophthalmology. 2010;117(3):471–6.",
+        "journal-title": "Ophthalmology"
+      },
+      {
+        "key": "29_CR6",
+        "doi-asserted-by": "crossref",
+        "first-page": "315",
+        "DOI": "10.1016/bs.pmbts.2015.04.008",
+        "volume": "134",
+        "author": "JL Wiggs",
+        "year": "2015",
+        "unstructured": "Wiggs JL. Glaucoma genes and mechanisms. Prog Mol Biol Transl Sci. 2015;134:315–42.",
+        "journal-title": "Prog Mol Biol Transl Sci"
+      },
+      {
+        "key": "29_CR7",
+        "first-page": "167",
+        "volume": "16",
+        "author": "H Chen",
+        "year": "2010",
+        "unstructured": "Chen H, Chen LJ, Zhang M, Gong W, Tam PO, Lam DS, Pang CP. Ethnicity-based subgroup meta-analysis of the association of LOXL1 polymorphisms with glaucoma. Mol Vis. 2010;16:167–77.",
+        "journal-title": "Mol Vis"
+      },
+      {
+        "issue": "1",
+        "key": "29_CR8",
+        "doi-asserted-by": "crossref",
+        "first-page": "102",
+        "DOI": "10.1001/archopht.124.1.102",
+        "volume": "124",
+        "author": "BJ Fan",
+        "year": "2006",
+        "unstructured": "Fan BJ, Leung DY, Wang DY, Gobeil S, Raymond V, Tam PO, Lam DS, Pang CP. Novel myocilin mutation in a Chinese family with juvenile-onset open-angle glaucoma. Arch Ophthalmol. 2006;124(1):102–6.",
+        "journal-title": "Arch Ophthalmol"
+      },
+      {
+        "issue": "6",
+        "key": "29_CR9",
+        "first-page": "1386",
+        "volume": "41",
+        "author": "DS Lam",
+        "year": "2000",
+        "unstructured": "Lam DS, Leung YF, Chua JK, Baum L, Fan DS, Choy KW, Pang CP. Truncations in the TIGR gene in individuals with and without primary open-angle glaucoma. Invest Ophthalmol Vis Sci. 2000;41(6):1386–91.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "4",
+        "key": "29_CR10",
+        "doi-asserted-by": "crossref",
+        "first-page": "404",
+        "DOI": "10.1007/s004390000385",
+        "volume": "107",
+        "author": "YF Leung",
+        "year": "2000",
+        "unstructured": "Leung YF, Baum L, Lam DS, Fan DS, Chua JK, Pang CP. Absence of trabecular meshwork-inducible stretch response (TISR)/oculomedin gene and proximal promoter mutation in primary open angle glaucoma patients. Hum Genet. 2000;107(4):404–5.",
+        "journal-title": "Hum Genet"
+      },
+      {
+        "issue": "3",
+        "key": "29_CR11",
+        "doi-asserted-by": "crossref",
+        "first-page": "e1004089",
+        "DOI": "10.1371/journal.pgen.1004089",
+        "volume": "10",
+        "author": "ME Nongpiur",
+        "year": "2014",
+        "unstructured": "Nongpiur ME, Khor CC, Jia H, Cornes BK, Chen LJ, et al. ABCC5, a gene that influences the anterior chamber depth, is associated with primary angle closure glaucoma. PLoS Genet. 2014;10(3):e1004089.",
+        "journal-title": "PLoS Genet"
+      },
+      {
+        "issue": "10",
+        "key": "29_CR12",
+        "doi-asserted-by": "crossref",
+        "first-page": "1126",
+        "DOI": "10.1038/ng.3087",
+        "volume": "46",
+        "author": "PG Hysi",
+        "year": "2014",
+        "unstructured": "Hysi PG, Cheng CY, Springelkamp H, Macgregor S, Bailey JNC, Wojciechowski R, et al. Genome-wide analysis of multi-ancestry cohorts identifies new loci influencing intraocular pressure and susceptibility to glaucoma. Nat Genet. 2014;46(10):1126–30.",
+        "journal-title": "Nat Genet"
+      },
+      {
+        "issue": "2",
+        "key": "29_CR13",
+        "doi-asserted-by": "crossref",
+        "first-page": "986",
+        "DOI": "10.1167/iovs.13-12968",
+        "volume": "55",
+        "author": "JW Jeoung",
+        "year": "2014",
+        "unstructured": "Jeoung JW, Seong MW, Park SS, Kim DM, Kim SH, Park KH. Mitochondrial DNA variant discovery in normal-tension glaucoma patients by next-generation sequencing. Invest Ophthalmol Vis Sci. 2014;55(2):986–92.",
+        "journal-title": "Invest Ophthalmol Vis Sci"
+      },
+      {
+        "issue": "3",
+        "key": "29_CR14",
+        "doi-asserted-by": "crossref",
+        "first-page": "231",
+        "DOI": "10.1016/j.clinbiochem.2005.11.010",
+        "volume": "39",
+        "author": "BJ Fan",
+        "year": "2006",
+        "unstructured": "Fan BJ, Tam PO, Choy KW, Wang DY, Lam DS, Pang CP. Molecular diagnostics of genetic eye diseases. Clin Biochem. 2006;39(3):231–9.",
+        "journal-title": "Clin Biochem"
+      },
+      {
+        "issue": "Suppl 1",
+        "key": "29_CR15",
+        "doi-asserted-by": "crossref",
+        "first-page": "S8",
+        "DOI": "10.1097/WNO.0000000000000289",
+        "volume": "35",
+        "author": "C Burgoyne",
+        "year": "2015",
+        "unstructured": "Burgoyne C. The morphological difference between glaucoma and other optic neuropathies. J Neuroophthalmol. 2015;35(Suppl 1):S8–s21.",
+        "journal-title": "J Neuroophthalmol."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR16",
+        "doi-asserted-by": "crossref",
+        "first-page": "1299",
+        "DOI": "10.1136/bjo.2003.036020",
+        "volume": "88",
+        "author": "J Morgan-Davies",
+        "year": "2004",
+        "unstructured": "Morgan-Davies J, Taylor N, Hill AR, Aspinall P, O’Brien CJ, Azuara-Blanco A. Three dimensional analysis of the lamina cribrosa in glaucoma. Br J Ophthalmol. 2004;88(10):1299–304.",
+        "journal-title": "Br J Ophthalmol."
+      },
+      {
+        "issue": "12",
+        "key": "29_CR17",
+        "doi-asserted-by": "crossref",
+        "first-page": "9023",
+        "DOI": "10.1167/iovs.11-8183",
+        "volume": "52",
+        "author": "IA Sigal",
+        "year": "2011",
+        "unstructured": "Sigal IA, Yang H, Roberts MD, Grimm JL, Burgoyne CF, Demirel S, Downs JC. IOP-induced lamina cribrosa deformation and scleral canal expansion: independent or related? Invest Ophthalmol Vis Sci. 2011;52(12):9023–32.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "key": "29_CR18",
+        "doi-asserted-by": "crossref",
+        "first-page": "301",
+        "DOI": "10.1016/bs.pmbts.2015.06.007",
+        "volume": "134",
+        "author": "ER Tamm",
+        "year": "2015",
+        "unstructured": "Tamm ER, Braunger BM, Fuchshofer R. Intraocular pressure and the mechanisms involved in resistance of the aqueous humor flow in the trabecular meshwork outflow pathways. Prog Mol Biol Transl Sci. 2015;134:301–14.",
+        "journal-title": "Prog Mol Biol Transl Sci."
+      },
+      {
+        "issue": "11",
+        "key": "29_CR19",
+        "doi-asserted-by": "crossref",
+        "first-page": "4912",
+        "DOI": "10.1167/iovs.08-2192",
+        "volume": "49",
+        "author": "Y He",
+        "year": "2008",
+        "unstructured": "He Y, Ge J, Tombran-Tink J. Mitochondrial defects and dysfunction in calcium regulation in glaucomatous trabecular meshwork cells. Invest Ophthalmol Vis Sci. 2008;49(11):4912–22.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "key": "29_CR20",
+        "doi-asserted-by": "crossref",
+        "first-page": "112",
+        "DOI": "10.1016/j.exer.2014.07.014",
+        "volume": "133",
+        "author": "JA Vranka",
+        "year": "2015",
+        "unstructured": "Vranka JA, Kelley MJ, Acott TS, Keller KE. Extracellular matrix in the trabecular meshwork: intraocular pressure regulation and dysregulation in glaucoma. Exp Eye Res. 2015;133:112–25.",
+        "journal-title": "Exp Eye Res."
+      },
+      {
+        "issue": "1",
+        "key": "29_CR21",
+        "doi-asserted-by": "crossref",
+        "first-page": "135",
+        "DOI": "10.1001/archopht.1982.01030030137016",
+        "volume": "100",
+        "author": "HA Quigley",
+        "year": "1982",
+        "unstructured": "Quigley HA, Addicks EM, Green WR. Optic nerve damage in human glaucoma. III. Quantitative correlation of nerve fiber loss and visual field defect in glaucoma, ischemic neuropathy, papilledema, and toxic neuropathy. Arch Ophthalmol. 1982;100(1):135–46.",
+        "journal-title": "Arch Ophthalmol."
+      },
+      {
+        "issue": "5557",
+        "key": "29_CR22",
+        "doi-asserted-by": "crossref",
+        "first-page": "1077",
+        "DOI": "10.1126/science.1066901",
+        "volume": "295",
+        "author": "T Rezaie",
+        "year": "2002",
+        "unstructured": "Rezaie T, Child A, Hitchings R, Brice G, Miller L, Coca-Prados M, et al. Adult-onset primary open-angle glaucoma caused by mutations in optineurin. Science. 2002;295(5557):1077–9.",
+        "journal-title": "Science."
+      },
+      {
+        "key": "29_CR23",
+        "doi-asserted-by": "crossref",
+        "first-page": "495",
+        "DOI": "10.1016/S0079-6123(08)01134-5",
+        "volume": "173",
+        "author": "M Seki",
+        "year": "2008",
+        "unstructured": "Seki M, Lipton SA. Targeting excitotoxic/free radical signaling pathways for therapeutic intervention in glaucoma. Prog Brain Res. 2008;173:495–510.",
+        "journal-title": "Prog Brain Res."
+      },
+      {
+        "issue": "5",
+        "key": "29_CR24",
+        "doi-asserted-by": "crossref",
+        "first-page": "490",
+        "DOI": "10.1016/j.preteyeres.2006.07.003",
+        "volume": "25",
+        "author": "G Tezel",
+        "year": "2006",
+        "unstructured": "Tezel G. Oxidative stress in glaucomatous neurodegeneration: mechanisms and consequences. Prog Retin Eye Res. 2006;25(5):490–513.",
+        "journal-title": "Prog Retin Eye Res."
+      },
+      {
+        "issue": "7",
+        "key": "29_CR25",
+        "doi-asserted-by": "crossref",
+        "first-page": "3399",
+        "DOI": "10.1167/iovs.09-4867",
+        "volume": "51",
+        "author": "Y Zheng",
+        "year": "2010",
+        "unstructured": "Zheng Y, Wong TY, Mitchell P, Friedman DS, He M, Aung T. Distribution of ocular perfusion pressure and its relationship with open-angle glaucoma: the Singapore Malay eye study. Invest Ophthalmol Vis Sci. 2010;51(7):3399–404.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR26",
+        "doi-asserted-by": "crossref",
+        "first-page": "2004",
+        "DOI": "10.1016/j.ophtha.2014.04.016",
+        "volume": "121",
+        "author": "ME Charlson",
+        "year": "2014",
+        "unstructured": "Charlson ME, de Moraes CG, Link A, Wells MT, Harmon G, Peterson JC, Ritch R, Liebmann JM. Nocturnal systemic hypotension increases the risk of glaucoma progression. Ophthalmology. 2014;121(10):2004–12.",
+        "journal-title": "Ophthalmology."
+      },
+      {
+        "issue": "1",
+        "key": "29_CR27",
+        "doi-asserted-by": "crossref",
+        "first-page": "43",
+        "DOI": "10.1016/j.coph.2012.10.001",
+        "volume": "13",
+        "author": "M Mozaffarieh",
+        "year": "2013",
+        "unstructured": "Mozaffarieh M, Flammer J. New insights in the pathogenesis and treatment of normal tension glaucoma. Curr Opin Pharmacol. 2013;13(1):43–9.",
+        "journal-title": "Curr Opin Pharmacol."
+      },
+      {
+        "issue": "3",
+        "key": "29_CR28",
+        "doi-asserted-by": "crossref",
+        "first-page": "92",
+        "DOI": "10.5005/jp-journals-10008-1192",
+        "volume": "9",
+        "author": "JY Chan",
+        "year": "2015",
+        "unstructured": "Chan JY, Choy BN, Ng AL, Shum JW. Review on the management of primary congenital Glaucoma. J Curr Glaucoma Pract. 2015;9(3):92–9.",
+        "journal-title": "J Curr Glaucoma Pract."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR29",
+        "doi-asserted-by": "crossref",
+        "first-page": "1443",
+        "DOI": "10.1001/archopht.126.10.1443",
+        "volume": "126",
+        "author": "Y Chen",
+        "year": "2008",
+        "unstructured": "Chen Y, Jiang D, Yu L, Katz B, Zhang K, Wan B, Sun X. CYP1B1 and MYOC mutations in 116 Chinese patients with primary congenital glaucoma. Arch Ophthalmol. 2008;126(10):1443–7.",
+        "journal-title": "Arch Ophthalmol."
+      },
+      {
+        "key": "29_CR30",
+        "first-page": "2093",
+        "volume": "17",
+        "author": "HJ Kim",
+        "year": "2011",
+        "unstructured": "Kim HJ, Suh W, Park SC, Kim CY, Park KH, Kook MS, et al. Mutation spectrum of CYP1B1 and MYOC genes in Korean patients with primary congenital glaucoma. Mol Vis. 2011;17:2093–101.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR31",
+        "first-page": "2211",
+        "volume": "42",
+        "author": "Y Mashima",
+        "year": "2001",
+        "unstructured": "Mashima Y, Suzuki Y, Sergeev Y, Ohtake Y, Tanino T, Kimura I, et al. Novel cytochrome P4501B1 (CYP1B1) gene mutations in Japanese patients with primary congenital glaucoma. Invest Ophthalmol Vis Sci. 2001;42(10):2211–6.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "5",
+        "key": "29_CR32",
+        "doi-asserted-by": "crossref",
+        "first-page": "e491",
+        "DOI": "10.1097/IJG.0000000000000331",
+        "volume": "25",
+        "author": "T Do",
+        "year": "2016",
+        "unstructured": "Do T, Shei W, Chau PT, Trang DL, Yong VH, Ng XY, et al. CYP1B1 and MYOC Mutations in Vietnamese primary congenital Glaucoma patients. J Glaucoma. 2016;25(5):e491–8.",
+        "journal-title": "J Glaucoma."
+      },
+      {
+        "issue": "8",
+        "key": "29_CR33",
+        "doi-asserted-by": "crossref",
+        "first-page": "2816",
+        "DOI": "10.1167/iovs.04-1133",
+        "volume": "46",
+        "author": "T Aung",
+        "year": "2005",
+        "unstructured": "Aung T, Rezaie T, Okada K, Viswanathan AC, Child AH, Brice G, et al. Clinical features and course of patients with glaucoma with the E50K mutation in the optineurin gene. Invest Ophthalmol Vis Sci. 2005;46(8):2816–22.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "3",
+        "key": "29_CR34",
+        "doi-asserted-by": "crossref",
+        "first-page": "2439",
+        "DOI": "10.3892/mmr.2016.5557",
+        "volume": "14",
+        "author": "J Park",
+        "year": "2016",
+        "unstructured": "Park J, Kim M, Park CK, Chae H, Lee S, Kim Y, et al. Molecular analysis of myocilin and optineurin genes in Korean primary glaucoma patients. Mol Med Rep. 2016;14(3):2439–48.",
+        "journal-title": "Mol Med Rep."
+      },
+      {
+        "issue": "3",
+        "key": "29_CR35",
+        "doi-asserted-by": "crossref",
+        "first-page": "270",
+        "DOI": "10.1002/1098-1004(200009)16:3<270::AID-HUMU13>3.0.CO;2-M",
+        "volume": "16",
+        "author": "R Kubota",
+        "year": "2000",
+        "unstructured": "Kubota R, Mashima Y, Ohtake Y, Tanino T, Kimura T, Hotta Y, et al. Novel mutations in the myocilin gene in Japanese glaucoma patients. Hum Mutat. 2000;16(3):270.",
+        "journal-title": "Hum Mutat."
+      },
+      {
+        "key": "29_CR36",
+        "doi-asserted-by": "crossref",
+        "first-page": "2482",
+        "DOI": "10.1093/hmg/ddr123",
+        "volume": "20",
+        "author": "JH Fingert",
+        "year": "2011",
+        "unstructured": "Fingert JH, Robin AL, Stone JL, Roos BR, Davis LK, Scheetz TE, et al. Copy number variations on chromosome 12q14 in patients with normal tension glaucoma. Hum Mol Genet. 2011;20:2482–94.",
+        "journal-title": "Hum Mol Genet."
+      },
+      {
+        "issue": "1",
+        "key": "29_CR37",
+        "doi-asserted-by": "crossref",
+        "first-page": "178",
+        "DOI": "10.1016/j.exer.2011.12.021",
+        "volume": "96",
+        "author": "K Kawase",
+        "year": "2012",
+        "unstructured": "Kawase K, Allingham RR, Meguro A, Mizuki N, Roos B, Solivan-Timpe FM, et al. Confirmation of TBK1 duplication in normal tension glaucoma. Exp Eye Res. 2012;96(1):178–80.",
+        "journal-title": "Exp Eye Res."
+      },
+      {
+        "issue": "2",
+        "key": "29_CR38",
+        "doi-asserted-by": "crossref",
+        "first-page": "120",
+        "DOI": "10.1002/iub.1355",
+        "volume": "67",
+        "author": "M Bansal",
+        "year": "2015",
+        "unstructured": "Bansal M, Swarup G, Balasubramanian D. Functional analysis of optineurin and some of its disease-associated mutants. IUBMB Life. 2015;67(2):120–8.",
+        "journal-title": "IUBMB Life."
+      },
+      {
+        "issue": "1",
+        "key": "29_CR39",
+        "doi-asserted-by": "crossref",
+        "first-page": "47",
+        "DOI": "10.1038/ng0593-47",
+        "volume": "4",
+        "author": "VC Sheffield",
+        "year": "1993",
+        "unstructured": "Sheffield VC, Stone EM, Alward WL, Drack AV, Johnson AT, Streb LM, Nichols BE. Genetic linkage of familial open angle glaucoma to chromosome 1q21-q31. Nat Genet. 1993;4(1):47–50.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "3",
+        "key": "29_CR40",
+        "doi-asserted-by": "crossref",
+        "first-page": "360",
+        "DOI": "10.1006/geno.1997.4682",
+        "volume": "41",
+        "author": "R Kubota",
+        "year": "1997",
+        "unstructured": "Kubota R, Noda S, Wang Y, Minoshima S, Asakawa S, Kudoh J, et al. A novel myosin-like protein (myocilin) expressed in the connecting cilium of the photoreceptor: molecular cloning, tissue expression, and chromosomal mapping. Genomics. 1997;41(3):360–9.",
+        "journal-title": "Genomics."
+      },
+      {
+        "issue": "5",
+        "key": "29_CR41",
+        "doi-asserted-by": "crossref",
+        "first-page": "1202",
+        "DOI": "10.1086/301612",
+        "volume": "61",
+        "author": "Y Suzuki",
+        "year": "1997",
+        "unstructured": "Suzuki Y, Shirato S, Taniguchi F, Ohara K, Nishimaki K, Ohta S. Mutations in the TIGR gene in familial primary open-angle glaucoma in Japan. Am J Hum Genet. 1997;61(5):1202–4.",
+        "journal-title": "Am J Hum Genet."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR42",
+        "doi-asserted-by": "crossref",
+        "first-page": "1775",
+        "DOI": "10.1086/302407",
+        "volume": "64",
+        "author": "SJ Yoon",
+        "year": "1999",
+        "unstructured": "Yoon SJ, Kim HS, Moon JI, Lim JM, Joo CK. Mutations of the TIGR/MYOC gene in primary open-angle glaucoma in Korea. Am J Hum Genet. 1999;64(6):1775–8.",
+        "journal-title": "Am J Hum Genet."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR43",
+        "first-page": "3231",
+        "volume": "43",
+        "author": "CP Pang",
+        "year": "2002",
+        "unstructured": "Pang CP, Leung YF, Fan B, Baum L, Tong WC, Lee WS, et al. TIGR/MYOC gene sequence alterations in individuals with and without primary open-angle glaucoma. Invest Ophthalmol Vis Sci. 2002;43(10):3231–5.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "key": "29_CR44",
+        "first-page": "1627",
+        "volume": "13",
+        "author": "YC Yen",
+        "year": "2007",
+        "unstructured": "Yen YC, Yang JJ, Chou MC, Li SY. Identification of mutations in the myocilin (MYOC) gene in Taiwanese patients with juvenile-onset open-angle glaucoma. Mol Vis. 2007;13:1627–34.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "issue": "8",
+        "key": "29_CR45",
+        "doi-asserted-by": "crossref",
+        "first-page": "3743",
+        "DOI": "10.1167/iovs.08-3151",
+        "volume": "50",
+        "author": "LY Jia",
+        "year": "2009",
+        "unstructured": "Jia LY, Gong B, Pang CP, Huang Y, Lam DS, Wang N, Yam GH. Correction of the disease phenotype of myocilin-causing glaucoma by a natural osmolyte. Invest Ophthalmol Vis Sci. 2009;50(8):3743–9.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "2",
+        "key": "29_CR46",
+        "doi-asserted-by": "crossref",
+        "first-page": "188",
+        "DOI": "10.1016/j.gene.2015.06.042",
+        "volume": "571",
+        "author": "Y Yang",
+        "year": "2015",
+        "unstructured": "Yang Y, Shi Y, Huang X, Li X, Ye Z, Shuai P, et al. Identification of a novel MYOC mutation in a Chinese family with primary open-angle glaucoma. Gene. 2015;571(2):188–93.",
+        "journal-title": "Gene."
+      },
+      {
+        "issue": "5",
+        "key": "29_CR47",
+        "doi-asserted-by": "crossref",
+        "first-page": "377",
+        "DOI": "10.1097/01.ijg.0000133149.37063.84",
+        "volume": "13",
+        "author": "BJ Fan",
+        "year": "2004",
+        "unstructured": "Fan BJ, Leung YF, Pang CP, Fan DS, Wang DY, Tong WC, Tam PO, Chua JK, Lau TC, Lam DS. Polymorphisms in the myocilin promoter unrelated to the risk and severity of primary open-angle glaucoma. J Glaucoma. 2004;13(5):377–84.",
+        "journal-title": "J Glaucoma."
+      },
+      {
+        "issue": "5",
+        "key": "29_CR48",
+        "doi-asserted-by": "crossref",
+        "first-page": "639",
+        "DOI": "10.1136/bjo.2009.158261",
+        "volume": "94",
+        "author": "S Sohn",
+        "year": "2010",
+        "unstructured": "Sohn S, Hur W, Choi YR, Chung YS, Ki CS, Kee C. Little evidence for association of the glaucoma gene MYOC with open-angle glaucoma. Br J Ophthalmol. 2010;94(5):639–42.",
+        "journal-title": "Br J Ophthalmol."
+      },
+      {
+        "key": "29_CR49",
+        "first-page": "259",
+        "volume": "12",
+        "author": "T Ikezoe",
+        "year": "2003",
+        "unstructured": "Ikezoe T, Takeuchit S, Komatsu N, Okada M, Fukushima A, Ueno H, et al. A new GLC1A mutation in a sporadic, primary open-angle glaucoma in Japan. Int J Mol Med. 2003;12:259–61.",
+        "journal-title": "Int J Mol Med."
+      },
+      {
+        "key": "29_CR50",
+        "first-page": "89",
+        "volume": "15",
+        "author": "LY Jia",
+        "year": "2009",
+        "unstructured": "Jia LY, Tam PO, Chiang SW, Ding N, Chen LJ, Yam GH, Pang CP, Wang NL. Multiple gene polymorphisms analysis revealed a different profile of genetic polymorphisms of primary open-angle glaucoma in northern Chinese. Mol Vis. 2009;15:89–98.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR51",
+        "doi-asserted-by": "crossref",
+        "first-page": "466",
+        "DOI": "10.1097/0.ijg.0000138204.6d",
+        "volume": "13",
+        "author": "K Ishikawa",
+        "year": "2004",
+        "unstructured": "Ishikawa K, Funayama T, Ohtake Y, Tanino T, Kurosaka D, Suzuki K, et al. Novel MYOC gene mutation, Phe369Leu, in Japanese patients with primary open-angle glaucoma detected by denaturing high-performance liquid chromatography. J Glaucoma. 2004;13(6):466–71.",
+        "journal-title": "J Glaucoma."
+      },
+      {
+        "issue": "1",
+        "key": "29_CR52",
+        "doi-asserted-by": "crossref",
+        "first-page": "603",
+        "DOI": "10.1074/jbc.M708250200",
+        "volume": "283",
+        "author": "X Shen",
+        "year": "2008",
+        "unstructured": "Shen X, Koga T, Park BC, SundarRaj N, Yue BY. Rho GTPase and cAMP/protein kinase a signaling mediates myocilin-induced alterations in cultured human trabecular meshwork cells. J Biol Chem. 2008;283(1):603–12.",
+        "journal-title": "J Biol Chem."
+      },
+      {
+        "issue": "2",
+        "key": "29_CR53",
+        "doi-asserted-by": "crossref",
+        "first-page": "167",
+        "DOI": "10.1007/s00418-008-0518-4",
+        "volume": "131",
+        "author": "A Goldwich",
+        "year": "2009",
+        "unstructured": "Goldwich A, Scholz M, Tamm ER. Myocilin promotes substrate adhesion, spreading and formation of focal contacts in podocytes and mesangial cells. Histochem Cell Biol. 2009;131(2):167–80.",
+        "journal-title": "Histochem Cell Biol."
+      },
+      {
+        "issue": "12",
+        "key": "29_CR54",
+        "doi-asserted-by": "crossref",
+        "first-page": "3392",
+        "DOI": "10.1002/jcp.22701",
+        "volume": "226",
+        "author": "HS Kwon",
+        "year": "2011",
+        "unstructured": "Kwon HS, Tomarev SI. Myocilin, a glaucoma-associated protein, promotes cell migration through activation of integrin-focal adhesion kinase-serine/threonine kinase signaling pathway. J Cell Physiol. 2011;226(12):3392–402.",
+        "journal-title": "J Cell Physiol."
+      },
+      {
+        "issue": "32",
+        "key": "29_CR55",
+        "doi-asserted-by": "crossref",
+        "first-page": "28917",
+        "DOI": "10.1074/jbc.M504803200",
+        "volume": "280",
+        "author": "KM Hardy",
+        "year": "2005",
+        "unstructured": "Hardy KM, Hoffman EA, Gonzalez P, McKay BS, Stamer WD. Extracellular trafficking of myocilin in human trabecular meshwork cells. J Biol Chem. 2005;280(32):28917–26.",
+        "journal-title": "J Biol Chem."
+      },
+      {
+        "key": "29_CR56",
+        "doi-asserted-by": "crossref",
+        "first-page": "1313",
+        "DOI": "10.1167/iovs.08-2326",
+        "volume": "50",
+        "author": "EA Hoffman",
+        "year": "2009",
+        "unstructured": "Hoffman EA, Perkumas KM, Highstrom LM, Stamer WD. Regulation of myocilin-associated exosome release from human trabecular meshwork cells. Invest Ophthalmol Vis Sci. 2009;50:1313–8.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "1",
+        "key": "29_CR57",
+        "first-page": "145",
+        "volume": "42",
+        "author": "JH Fingert",
+        "year": "2001",
+        "unstructured": "Fingert JH, Clark AF, Craig JE, Alward WL, Snibson GR, McLaughlin M, et al. Evaluation of the myocilin (MYOC) glaucoma gene in monkey and human steroid-induced ocular hypertension. Invest Ophthalmol Vis Sci. 2001;42(1):145–52.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "22",
+        "key": "29_CR58",
+        "doi-asserted-by": "crossref",
+        "first-page": "7707",
+        "DOI": "10.1128/MCB.21.22.7707-7713.2001",
+        "volume": "21",
+        "author": "BS Kim",
+        "year": "2001",
+        "unstructured": "Kim BS, Savinova OV, Reedy MV, Martin J, Lun Y, Gan L, et al. Targeted disruption of the myocilin Gene (Myoc) suggests that human glaucoma-causing mutations are gain of function. Mol Cell Biol. 2001;21(22):7707–13.",
+        "journal-title": "Mol Cell Biol."
+      },
+      {
+        "issue": "1",
+        "key": "29_CR59",
+        "doi-asserted-by": "crossref",
+        "first-page": "223",
+        "DOI": "10.1167/iovs.04-0988",
+        "volume": "46",
+        "author": "M Zillig",
+        "year": "2005",
+        "unstructured": "Zillig M, Wurm A, Grehn FJ, Russell P, Tamm ER. Overexpression and properties of wild-type and Tyr437His mutated myocilin in the eyes of transgenic mice. Invest Ophthalmol Vis Sci. 2005;46(1):223–34.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "8",
+        "key": "29_CR60",
+        "doi-asserted-by": "crossref",
+        "first-page": "2111",
+        "DOI": "10.1093/hmg/ddu730",
+        "volume": "24",
+        "author": "RK Donegan",
+        "year": "2015",
+        "unstructured": "Donegan RK, Hill SE, Freeman DM, Nguyen E, Orwig SD, Turnage KC, Lieberman RL. Structural basis for misfolding in myocilin-associated glaucoma. Hum Mol Genet. 2015;24(8):2111–24.",
+        "journal-title": "Hum Mol Genet."
+      },
+      {
+        "issue": "5",
+        "key": "29_CR61",
+        "doi-asserted-by": "crossref",
+        "first-page": "1956",
+        "DOI": "10.1172/JCI69774",
+        "volume": "124",
+        "author": "GS Zode",
+        "year": "2014",
+        "unstructured": "Zode GS, Sharma AB, Lin X, Searby CC, Bugge K, et al. Ocular-specific ER stress reduction rescues glaucoma in murine glucocorticoid-induced glaucoma. J Clin Invest. 2014;124(5):1956–65.",
+        "journal-title": "J Clin Invest."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR62",
+        "doi-asserted-by": "crossref",
+        "first-page": "1314",
+        "DOI": "10.1086/421533",
+        "volume": "74",
+        "author": "JL Wiggs",
+        "year": "2004",
+        "unstructured": "Wiggs JL, Lynch S, Ynagi G, Maselli M, Auguste J, Del Bono EA, et al. A genomewide scan identifies novel early-onset primary open-angle glaucoma loci on 9q22 and 20p12. Am J Hum Genet. 2004;74(6):1314–20.",
+        "journal-title": "Am J Hum Genet."
+      },
+      {
+        "key": "29_CR63",
+        "first-page": "85",
+        "volume": "12",
+        "author": "CP Pang",
+        "year": "2006",
+        "unstructured": "Pang CP, Fan BJ, Canlas O, Wang DY, Dubois S, Tam PO, et al. A genome-wide scan maps a novel juvenile-onset primary open angle glaucoma locus to chromosome 5q. Mol Vis. 2006;12:85–92.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "key": "29_CR64",
+        "first-page": "779",
+        "volume": "13",
+        "author": "BJ Fan",
+        "year": "2007",
+        "unstructured": "Fan BJ, Ko WC, Wang DY, Canlas O, Ritch R, Lam DS, Pang CP. Fine mapping of new glaucoma locus GLC1M and exclusion of neuregulin 2 as the causative gene. Mol Vis. 2007;13:779–84.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "key": "29_CR65",
+        "first-page": "2016",
+        "volume": "16",
+        "author": "LJ Chen",
+        "year": "2010",
+        "unstructured": "Chen LJ, Tam PO, Tham CC, Liang XY, Chiang SW, Canlas O, Ritch R, Rhee DJ, Pang CP. Evaluation of SPARC as a candidate gene of juvenile-onset primary open-angle glaucoma by mutation and copy number analyses. Mol Vis. 2010;16:2016–25.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "issue": "12",
+        "key": "29_CR66",
+        "doi-asserted-by": "crossref",
+        "first-page": "5315",
+        "DOI": "10.1167/iovs.06-0179",
+        "volume": "47",
+        "author": "DY Wang",
+        "year": "2006",
+        "unstructured": "Wang DY, Fan BJ, Chua JK, Tam PO, Leung CK, Lam DS, Pang CP. A genome-wide scan maps a novel juvenile-onset primary open-angle glaucoma locus to 15q. Invest Ophthalmol Vis Sci. 2006;47(12):5315–21.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "key": "29_CR67",
+        "first-page": "739",
+        "volume": "14",
+        "author": "Y Lin",
+        "year": "2008",
+        "unstructured": "Lin Y, Liu T, Li J, Yang J, Du Q, Wang J, et al. A genome-wide scan maps a novel autosomal dominant juvenile-onset open-angle glaucoma locus to 2p15-16. Mol Vis. 2008;14:739–44.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "issue": "7",
+        "key": "29_CR68",
+        "doi-asserted-by": "crossref",
+        "first-page": "e0132529",
+        "DOI": "10.1371/journal.pone.0132529",
+        "volume": "10",
+        "author": "DS Mackay",
+        "year": "2015",
+        "unstructured": "Mackay DS, Bennett TM, Shiels A. Exome sequencing identifies a missense variant in EFEMP1 co-segregating in a family with autosomal dominant POAG. PLoS One. 2015;10(7):e0132529.",
+        "journal-title": "PLoS One."
+      },
+      {
+        "key": "29_CR69",
+        "first-page": "625",
+        "volume": "11",
+        "author": "BJ Fan",
+        "year": "2005",
+        "unstructured": "Fan BJ, Wang DY, Fan DS, Tam PO, Lam DS, Tham CC, et al. SNPs and interaction analyses of myocilin, optineurin, and apo E in primary open angle glaucoma patients. Mol Vis. 2005;11:625–31.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "key": "29_CR70",
+        "first-page": "646",
+        "volume": "15",
+        "author": "BJ Fan",
+        "year": "2009",
+        "unstructured": "Fan BJ, Wang DY, Cheng CY, Ko WC, Lam SC, Pang CP. Different WDR36 mutation pattern in Chinese patients with primary open-angle glaucoma. Mol Vis. 2009;15:646–53.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "issue": "3",
+        "key": "29_CR71",
+        "doi-asserted-by": "crossref",
+        "first-page": "1335",
+        "DOI": "10.1167/iovs.09-3979",
+        "volume": "51",
+        "author": "MK Lee",
+        "year": "2010",
+        "unstructured": "Lee MK, Woo SJ, Kim JI, Cho SI, Kim H, Sung J, Seo JS, Kim DM. Replication of a glaucoma candidate gene on 5q22.1 for intraocular pressure in Mongolian populations: the GENDISCAN Project. Invest Ophthalmol Vis Sci. 2010;51(3):1335–40.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "key": "29_CR72",
+        "doi-asserted-by": "crossref",
+        "first-page": "31",
+        "DOI": "10.1038/sj.eye.6700227",
+        "volume": "17",
+        "author": "HJ Lin",
+        "year": "2003",
+        "unstructured": "Lin HJ, Tsai FJ, Chen WC, Shi YR, Hsu Y, Tsai SW. Association of tumour necrosis factor alpha -308 gene polymorphism with primary open-angle glaucoma in Chinese. Eye (Lond). 2003;17:31–4.",
+        "journal-title": "Eye (Lond)."
+      },
+      {
+        "issue": "8",
+        "key": "29_CR73",
+        "doi-asserted-by": "crossref",
+        "first-page": "4110",
+        "DOI": "10.1167/iovs.09-4974",
+        "volume": "51",
+        "author": "BJ Fan",
+        "year": "2010",
+        "unstructured": "Fan BJ, Liu K, Wang DY, Tham CC, Tam PO, Lam DS, Pang CP. Association of polymorphisms of tumor necrosis factor and tumor protein p53 with primary open-angle glaucoma. Invest Ophthalmol Vis Sci. 2010;51(8):4110–6.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR74",
+        "doi-asserted-by": "crossref",
+        "first-page": "3031",
+        "DOI": "10.1523/JNEUROSCI.06-10-03031.1986",
+        "volume": "6",
+        "author": "JE Johnson",
+        "year": "1986",
+        "unstructured": "Johnson JE, Barde YA, Schwab M, Thoenen H. Brain-derived neurotrophic factor supports the survival of cultured rat retinal ganglion cells. J Neurosci. 1986;6(10):3031–8.",
+        "journal-title": "J Neurosci."
+      },
+      {
+        "issue": "8",
+        "key": "29_CR75",
+        "doi-asserted-by": "crossref",
+        "first-page": "953",
+        "DOI": "10.1002/neu.480250805",
+        "volume": "25",
+        "author": "A Cohen",
+        "year": "1994",
+        "unstructured": "Cohen A, Bray GM, Aguayo AJ. Neurotrophin-4/5 (NT-4/5) increases adult rat retinal ganglion cell survival and neurite outgrowth in vitro. J Neurobiol. 1994;25(8):953–9.",
+        "journal-title": "J Neurobiol."
+      },
+      {
+        "issue": "4",
+        "key": "29_CR76",
+        "first-page": "489",
+        "volume": "37",
+        "author": "P Peinado-Ramon",
+        "year": "1996",
+        "unstructured": "Peinado-Ramon P, Salvador M, Villegas-Perez MP, Vidal-Sanz M. Effects of axotomy and intraocular administration of NT-4, NT-3, and brain-derived neurotrophic factor on the survival of adult rat retinal ganglion cells. Invest Ophthalmol Vis Sci. 1996;37(4):489–500.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "4",
+        "key": "29_CR77",
+        "doi-asserted-by": "crossref",
+        "first-page": "447",
+        "DOI": "10.1016/j.ajhg.2009.08.016",
+        "volume": "85",
+        "author": "F Pasutto",
+        "year": "2009",
+        "unstructured": "Pasutto F, Matsumoto T, Mardin CY, Sticht H, Brandstatter JH, Michels-Rautenstrauss K, et al. Heterozygous NTF4 mutations impairing neurotrophin-4 signaling in patients with primary open-angle glaucoma. Am J Hum Genet. 2009;85(4):447–56.",
+        "journal-title": "Am J Hum Genet."
+      },
+      {
+        "key": "29_CR78",
+        "first-page": "1640",
+        "volume": "16",
+        "author": "EN Vithana",
+        "year": "2010",
+        "unstructured": "Vithana EN, Nongpiur ME, Venkataraman D, Chan SH, Mavinahalli J, Aung T. Identification of a novel mutation in the NTF4 gene that causes primary open-angle glaucoma in a Chinese population. Mol Vis. 2010;16:1640–5.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "key": "29_CR79",
+        "first-page": "1763",
+        "volume": "18",
+        "author": "LJ Chen",
+        "year": "2012",
+        "unstructured": "Chen LJ, Ng TK, Fan AH, Leung DY, Zhang M, Wang N, et al. Evaluation of NTF4 as a causative gene for primary open-angle glaucoma. Mol Vis. 2012;18:1763–72.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "issue": "3",
+        "key": "29_CR80",
+        "doi-asserted-by": "crossref",
+        "first-page": "425",
+        "DOI": "10.1136/bjophthalmol-2014-306054",
+        "volume": "99",
+        "author": "B Gong",
+        "year": "2015",
+        "unstructured": "Gong B, Qu C, Li X, Shi Y, Lin Y, Zhou Y, et al. Mutation spectrum of CYP1B1 in Chinese patients with primary open-angle glaucoma. Br J Ophthalmol. 2015;99(3):425–30.",
+        "journal-title": "Br J Ophthalmol."
+      },
+      {
+        "key": "29_CR81",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gong B, Shi Y, Qu C, Ye Z, Yin Y, Tan C, et al. Association of catalase polymorphisms with primary open-angle glaucoma in a Chinese population. Ophthalmic Genet. 2017:1–6.",
+        "DOI": "10.1080/13816810.2017.1342132"
+      },
+      {
+        "issue": "2",
+        "key": "29_CR82",
+        "doi-asserted-by": "crossref",
+        "first-page": "779",
+        "DOI": "10.1167/iovs.11-8277",
+        "volume": "53",
+        "author": "JH Chen",
+        "year": "2012",
+        "unstructured": "Chen JH, Wang D, Huang C, Zheng Y, Chen H, Pang CP, Zhang M. Interactive effects of ATOH7 and RFTN1 in association with adult-onset primary open-angle glaucoma. Invest Ophthalmol Vis Sci. 2012;53(2):779–85.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR83",
+        "doi-asserted-by": "crossref",
+        "first-page": "751",
+        "DOI": "10.1001/jama.279.10.751",
+        "volume": "279",
+        "author": "MX Tang",
+        "year": "1998",
+        "unstructured": "Tang MX, Stern Y, Marder K, Bell K, Gurland B, Lantigua R, et al. The APOE-epsilon4 allele and the risk of Alzheimer disease among African Americans, whites, and Hispanics. JAMA. 1998;279(10):751–5.",
+        "journal-title": "JAMA."
+      },
+      {
+        "issue": "9084",
+        "key": "29_CR84",
+        "doi-asserted-by": "crossref",
+        "first-page": "1069",
+        "DOI": "10.1016/S0140-6736(97)04318-3",
+        "volume": "350",
+        "author": "GM Teasdale",
+        "year": "1997",
+        "unstructured": "Teasdale GM, Nicoll JA, Murray G, Fiddes M. Association of apolipoprotein E polymorphism with outcome after head injury. Lancet. 1997;350(9084):1069–71.",
+        "journal-title": "Lancet."
+      },
+      {
+        "key": "29_CR85",
+        "first-page": "389",
+        "volume": "8",
+        "author": "JC Vickers",
+        "year": "2002",
+        "unstructured": "Vickers JC, Craig JE, Stankovich J, McCormack GH, West AK, Dickinson JL, et al. The apolipoprotein epsilon4 gene is associated with of normal tension glaucoma. Mol Vis. 2002;8:389–93.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR86",
+        "doi-asserted-by": "crossref",
+        "first-page": "1575",
+        "DOI": "10.1086/340733",
+        "volume": "70",
+        "author": "B Copin",
+        "year": "2002",
+        "unstructured": "Copin B, Brezin AP, Valtot F, Dascotte JC, Bechetoille A, Garchon HJ. Apolipoprotein E-promoter single-nucleotide polymorphisms affect the phenotype of primary open-angle glaucoma and demonstrate interaction with the myocilin gene. Am J Hum Genet. 2002;70(6):1575–81.",
+        "journal-title": "Am J Hum Genet."
+      },
+      {
+        "key": "29_CR87",
+        "doi-asserted-by": "crossref",
+        "first-page": "218",
+        "DOI": "10.1097/01.ijg.0000212217.19804.a7",
+        "volume": "15",
+        "author": "CY Lam",
+        "year": "2006",
+        "unstructured": "Lam CY, Fan BJ, Wang DY, Tam PO, Tham CC, Leung DY, et al. Association of apolipoprotein E polymorphisms with normal tension glaucoma in a Chinese population. J Glaucoma. 2006;15:218–22.",
+        "journal-title": "J Glaucoma."
+      },
+      {
+        "issue": "9",
+        "key": "29_CR88",
+        "doi-asserted-by": "crossref",
+        "first-page": "1293",
+        "DOI": "10.1136/bjo.2008.139980",
+        "volume": "92",
+        "author": "M Akiyama",
+        "year": "2008",
+        "unstructured": "Akiyama M, Yatsu K, Ota M, Katsuyama Y, Kashiwagi K, Mabuchi F, et al. Microsatellite analysis of the GLC1B locus on chromosome 2 points to NCK2 as a new candidate gene for normal tension glaucoma. Br J Ophthalmol. 2008;92(9):1293–6.",
+        "journal-title": "Br J Ophthalmol."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR89",
+        "doi-asserted-by": "crossref",
+        "first-page": "4453",
+        "DOI": "10.1167/iovs.07-1575",
+        "volume": "49",
+        "author": "E Shibuya",
+        "year": "2008",
+        "unstructured": "Shibuya E, Meguro A, Ota M, Kashiwagi K, Mabuchi F, Iijima H, et al. Association of Toll-like receptor 4 gene polymorphisms with normal tension glaucoma. Invest Ophthalmol Vis Sci. 2008;49(10):4453–7.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "key": "29_CR90",
+        "first-page": "2343",
+        "volume": "17",
+        "author": "W Suh",
+        "year": "2011",
+        "unstructured": "Suh W, Kim S, Ki CS, Kee C. Toll-like receptor 4 gene polymorphisms do not associate with normal tension glaucoma in a Korean population. Mol Vis. 2011;17:2343–8.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "key": "29_CR91",
+        "first-page": "1629",
+        "volume": "18",
+        "author": "LJ Chen",
+        "year": "2012",
+        "unstructured": "Chen LJ, Tam PO, Leung DY, Fan AH, Zhang M, Tham CC, et al. SNP rs1533428 at 2p16.3 as a marker for late-onset primary open-angle glaucoma. Mol Vis. 2012;18:1629–39.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "key": "29_CR92",
+        "doi-asserted-by": "crossref",
+        "first-page": "906",
+        "DOI": "10.1038/ng.661",
+        "volume": "42",
+        "author": "G Thorleifsson",
+        "year": "2010",
+        "unstructured": "Thorleifsson G, Walters GB, Hewitt AW, Masson G, Helgason A, DeWan A, et al. Common variants near CAV1 and CAV2 are associated with primary open-angle glaucoma. Nat Genet. 2010;42:906–9.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR93",
+        "doi-asserted-by": "crossref",
+        "first-page": "574",
+        "DOI": "10.1038/ng.824",
+        "volume": "43",
+        "author": "KP Burdon",
+        "year": "2011",
+        "unstructured": "Burdon KP, Macgregor S, Hewitt AW, Sharma S, Chidlow G, Mills RA. et a;. Genome-wide association study identifies susceptibility loci for open angle glaucoma at TMCO1 and CDKN2B-AS1. Nat Genet. 2011;43(6):574–8.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "4",
+        "key": "29_CR94",
+        "doi-asserted-by": "crossref",
+        "first-page": "e1002654",
+        "DOI": "10.1371/journal.pgen.1002654",
+        "volume": "8",
+        "author": "JL Wiggs",
+        "year": "2012",
+        "unstructured": "Wiggs JL, Yaspan BL, Hauser MA, Kang JH, Allingham RR, Olson LM, et al. Common variants at 9p21 and 8q22 are associated with increased susceptibility to optic nerve degeneration in glaucoma. PLoS Genet. 2012;8(4):e1002654.",
+        "journal-title": "PLoS Genet."
+      },
+      {
+        "issue": "12",
+        "key": "29_CR95",
+        "doi-asserted-by": "crossref",
+        "first-page": "2836",
+        "DOI": "10.1093/hmg/dds103",
+        "volume": "21",
+        "author": "W Osman",
+        "year": "2012",
+        "unstructured": "Osman W, Low SK, Takahashi A, Kubo M, Nakamura Y. A genome-wide association study in the Japanese population confirms 9p21 and 14q23 as susceptibility loci for primary open angle glaucoma. Hum Mol Genet. 2012;21(12):2836–42.",
+        "journal-title": "Hum Mol Genet."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR96",
+        "doi-asserted-by": "crossref",
+        "first-page": "1120",
+        "DOI": "10.1038/ng.3079",
+        "volume": "46",
+        "author": "P Gharahkhani",
+        "year": "2014",
+        "unstructured": "Gharahkhani P, Burdon KP, Fogarty R, Sharma S, Hewitt AW, Martin S, et al. Common variants near ABCA1, AFAP1 and GMDS confer risk of primary open-angle glaucoma. Nat Genet. 2014;46(10):1120–5.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR97",
+        "doi-asserted-by": "crossref",
+        "first-page": "1115",
+        "DOI": "10.1038/ng.3078",
+        "volume": "46",
+        "author": "Y Chen",
+        "year": "2014",
+        "unstructured": "Chen Y, Lin Y, Vithana EN, Jia L, Zuo X, Wong TY, et al. Common variants near ABCA1 and in PMM2 are associated with primary open-angle glaucoma. Nat Genet. 2014;46(10):1115–9.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "13",
+        "key": "29_CR98",
+        "doi-asserted-by": "crossref",
+        "first-page": "3880",
+        "DOI": "10.1093/hmg/ddv128",
+        "volume": "24",
+        "author": "Z Li",
+        "year": "2015",
+        "unstructured": "Li Z, Allingham RR, Nakano M, Jia L, Chen Y, Ikeda Y, et al. A common variant near TGFBR3 is associated with primary open angle glaucoma. Hum Mol Genet. 2015;24(13):3880–92.",
+        "journal-title": "Hum Mol Genet."
+      },
+      {
+        "issue": "9",
+        "key": "29_CR99",
+        "doi-asserted-by": "crossref",
+        "first-page": "2689",
+        "DOI": "10.1093/hmg/ddv027",
+        "volume": "24",
+        "author": "H Springelkamp",
+        "year": "2015",
+        "unstructured": "Springelkamp H, Iglesias AI, Cuellar-Partida G, Amin N, Burdon KP, van Leeuwen EM, et al. ARHGEF12 influences the risk of glaucoma by increasing intraocular pressure. Hum Mol Genet. 2015;24(9):2689–99.",
+        "journal-title": "Hum Mol Genet."
+      },
+      {
+        "issue": "2",
+        "key": "29_CR100",
+        "doi-asserted-by": "crossref",
+        "first-page": "189",
+        "DOI": "10.1038/ng.3482",
+        "volume": "48",
+        "author": "JN Bailey",
+        "year": "2016",
+        "unstructured": "Bailey JN, Loomis SJ, Kang JH, Allingham RR, Gharahkhani P, Khor CC, et al. Genome-wide association analysis identifies TXNRD2, ATXN2 and FOXC1 as susceptibility loci for primary open-angle glaucoma. Nat Genet. 2016;48(2):189–94.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "9",
+        "key": "29_CR101",
+        "doi-asserted-by": "crossref",
+        "first-page": "e75067",
+        "DOI": "10.1371/journal.pone.0075067",
+        "volume": "8",
+        "author": "G Chidlow",
+        "year": "2013",
+        "unstructured": "Chidlow G, Wood JP, Sharma S, Dimasi DP, Burdon KP, Casson RJ, Craig JE. Ocular expression and distribution of products of the POAG-associated chromosome 9p21 gene region. PLoS One. 2013;8(9):e75067.",
+        "journal-title": "PLoS One."
+      },
+      {
+        "issue": "4",
+        "key": "29_CR102",
+        "doi-asserted-by": "crossref",
+        "first-page": "985",
+        "DOI": "10.1016/j.ajpath.2015.11.026",
+        "volume": "186",
+        "author": "S Gao",
+        "year": "2016",
+        "unstructured": "Gao S, Jakobs TC. Mice homozygous for a deletion in the Glaucoma susceptibility locus INK4 show increased vulnerability of Retinal Ganglion Cells to elevated intraocular pressure. Am J Pathol. 2016;186(4):985–1005.",
+        "journal-title": "Am J Pathol."
+      },
+      {
+        "issue": "1",
+        "key": "29_CR103",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.bbalip.2005.04.004",
+        "volume": "1735",
+        "author": "G Schmitz",
+        "year": "2005",
+        "unstructured": "Schmitz G, Langmann T. Transcriptional regulatory networks in lipid metabolism control ABCA1 expression. Biochim Biophys Acta. 2005;1735(1):1–19.",
+        "journal-title": "Biochim Biophys Acta."
+      },
+      {
+        "issue": "4",
+        "key": "29_CR104",
+        "doi-asserted-by": "crossref",
+        "first-page": "172",
+        "DOI": "10.1016/j.tibs.2007.02.001",
+        "volume": "32",
+        "author": "AD Attie",
+        "year": "2007",
+        "unstructured": "Attie AD. ABCA1: at the nexus of cholesterol. HDL and atherosclerosis. Trends Biochem Sci. 2007;32(4):172–9.",
+        "journal-title": "HDL and atherosclerosis. Trends Biochem Sci."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR105",
+        "doi-asserted-by": "crossref",
+        "first-page": "625",
+        "DOI": "10.1016/j.ceca.2009.02.009",
+        "volume": "45",
+        "author": "B Pani",
+        "year": "2009",
+        "unstructured": "Pani B, Singh BB. Lipid rafts/caveolae as microdomains of calcium signaling. Cell Calcium. 2009;45(6):625–33.",
+        "journal-title": "Cell Calcium."
+      },
+      {
+        "issue": "8",
+        "key": "29_CR106",
+        "doi-asserted-by": "crossref",
+        "first-page": "2529",
+        "DOI": "10.1681/ASN.2016121312",
+        "volume": "28",
+        "author": "OR Cabezas",
+        "year": "2017",
+        "unstructured": "Cabezas OR, Flanagan SE, Stanescu H, Garcia-Martinez E, Caswell R, Lango-Allen H, et al. Polycystic kidney disease with Hyperinsulinemic Hypoglycemia caused by a promoter mutation in Phosphomannomutase 2. J Am Soc Nephrol. 2017;28(8):2529–39.",
+        "journal-title": "J Am Soc Nephrol."
+      },
+      {
+        "key": "29_CR107",
+        "doi-asserted-by": "crossref",
+        "first-page": "27837",
+        "DOI": "10.1038/srep27837",
+        "volume": "6",
+        "author": "SS Rong",
+        "year": "2016",
+        "unstructured": "Rong SS, Chen LJ, Leung CK, Matsushita K, Jia L, Miki A, et al. Ethnic specific association of the CAV1/CAV2 locus with primary open-angle glaucoma. Sci Rep. 2016;6:27837.",
+        "journal-title": "Sci Rep."
+      },
+      {
+        "issue": "3",
+        "key": "29_CR108",
+        "doi-asserted-by": "crossref",
+        "first-page": "262",
+        "DOI": "10.1136/bjo.2005.081224",
+        "volume": "90",
+        "author": "HA Quigley",
+        "year": "2006",
+        "unstructured": "Quigley HA, Broman AT. The number of people with glaucoma worldwide in 2010 and 2020. Br J Ophthalmol. 2006;90(3):262–7.",
+        "journal-title": "Br J Ophthalmol."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR109",
+        "doi-asserted-by": "crossref",
+        "first-page": "1142",
+        "DOI": "10.1038/ng.2390",
+        "volume": "44",
+        "author": "EN Vithana",
+        "year": "2012",
+        "unstructured": "Vithana EN, Khor CC, Qiao C, Nongpiur ME, George R, Chen LJ, et al. Genome-wide association analyses identify three new susceptibility loci for primary angle closure glaucoma. Nat Genet. 2012;44(10):1142–6.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "key": "29_CR110",
+        "doi-asserted-by": "crossref",
+        "first-page": "556",
+        "DOI": "10.1038/ng.3540",
+        "volume": "48",
+        "author": "CC Khor",
+        "year": "2016",
+        "unstructured": "Khor CC, Do T, Jia H, Nakano M, George R, Abu-Amero K, et al. Genome-wide association study identifies new susceptibility loci for primary angle closure glaucoma. Nat Genet. 2016;48:556–62.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "10",
+        "key": "29_CR111",
+        "doi-asserted-by": "crossref",
+        "first-page": "4384",
+        "DOI": "10.1167/iovs.17-22304",
+        "volume": "58",
+        "author": "FY Tang",
+        "year": "2017",
+        "unstructured": "Tang FY, Ma L, Tam POS, Pang CP, Tham CCY, Chen LJ. Genetic Association of the PARL-ABCC5-HTR3D-HTR3C Locus With Primary Angle-Closure Glaucoma in Chinese. Invest Ophthalmol Vis Sci. 2017;58(10):4384–9.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "32",
+        "key": "29_CR112",
+        "doi-asserted-by": "crossref",
+        "first-page": "17159",
+        "DOI": "10.1016/S0021-9258(18)37512-4",
+        "volume": "263",
+        "author": "M Bernard",
+        "year": "1988",
+        "unstructured": "Bernard M, Yoshioka H, Rodriguez E, Van der Rest M, Kimura T, Ninomiya Y, Olsen BR, Ramirez F. Cloning and sequencing of pro-alpha 1 (XI) collagen cDNA demonstrates that type XI belongs to the fibrillar class of collagens and reveals that the expression of the gene is not restricted to cartilagenous tissue. J Biol Chem. 1988;263(32):17159–66.",
+        "journal-title": "J Biol Chem."
+      },
+      {
+        "issue": "49",
+        "key": "29_CR113",
+        "doi-asserted-by": "crossref",
+        "first-page": "14621",
+        "DOI": "10.1021/bi061536l",
+        "volume": "45",
+        "author": "AR Kim",
+        "year": "2006",
+        "unstructured": "Kim AR, Rylett RJ, Shilton BH. Substrate binding and catalytic mechanism of human choline acetyltransferase. Biochemistry. 2006;45(49):14621–31.",
+        "journal-title": "Biochemistry."
+      },
+      {
+        "issue": "16",
+        "key": "29_CR114",
+        "doi-asserted-by": "crossref",
+        "first-page": "4402",
+        "DOI": "10.1093/emboj/19.16.4402",
+        "volume": "19",
+        "author": "R Watanabe",
+        "year": "2000",
+        "unstructured": "Watanabe R, Murakami Y, Marmor MD, Inoue N, Maeda Y, Hino J, et al. Initial enzyme for glycosylphosphatidylinositol biosynthesis requires PIG-P and is regulated by DPM2. EMBO J. 2000;19(16):4402–11.",
+        "journal-title": "EMBO J."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR115",
+        "doi-asserted-by": "crossref",
+        "first-page": "682",
+        "DOI": "10.1038/ng1802",
+        "volume": "38",
+        "author": "V Senee",
+        "year": "2006",
+        "unstructured": "Senee V, Chelala C, Duchatelet S, Feng D, Blanc H, Cossec JC, et al. Mutations in GLIS3 are responsible for a rare syndrome with neonatal diabetes mellitus and congenital hypothyroidism. Nat Genet. 2006;38(6):682–7.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR116",
+        "doi-asserted-by": "crossref",
+        "first-page": "703",
+        "DOI": "10.1038/ng.381",
+        "volume": "41",
+        "author": "JC Barrett",
+        "year": "2009",
+        "unstructured": "Barrett JC, Clayton DG, Concannon P, Akolkar B, Cooper JD, Erlich HA, et al. Genome-wide association study and meta-analysis find that over 40 loci affect risk of type 1 diabetes. Nat Genet. 2009;41(6):703–7.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "1",
+        "key": "29_CR117",
+        "doi-asserted-by": "crossref",
+        "first-page": "67",
+        "DOI": "10.1038/ng.1019",
+        "volume": "44",
+        "author": "YS Cho",
+        "year": "2011",
+        "unstructured": "Cho YS, Chen CH, Hu C, Long J, Ong RT, Sim X, et al. Meta-analysis of genome-wide association studies identifies eight new loci for type 2 diabetes in east Asians. Nat Genet. 2011;44(1):67–72.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR118",
+        "doi-asserted-by": "crossref",
+        "first-page": "1211",
+        "DOI": "10.1016/j.ophtha.2015.12.027",
+        "volume": "123",
+        "author": "SS Rong",
+        "year": "2016",
+        "unstructured": "Rong SS, Tang FY, Chu WK, Ma L, Yam JC, Tang SM, et al. Genetic associations of primary angle-closure disease: a systematic review and meta-analysis. Ophthalmology. 2016;123(6):1211–21.",
+        "journal-title": "Ophthalmology."
+      },
+      {
+        "issue": "4",
+        "key": "29_CR119",
+        "doi-asserted-by": "crossref",
+        "first-page": "265",
+        "DOI": "10.1016/S0039-6257(00)00196-X",
+        "volume": "45",
+        "author": "R Ritch",
+        "year": "2001",
+        "unstructured": "Ritch R, Schlotzer-Schrehardt U. Exfoliation syndrome. Surv Ophthalmol. 2001;45(4):265–315.",
+        "journal-title": "Surv Ophthalmol."
+      },
+      {
+        "issue": "2",
+        "key": "29_CR120",
+        "doi-asserted-by": "crossref",
+        "first-page": "207",
+        "DOI": "10.1111/j.1755-3768.1993.tb04992.x",
+        "volume": "71",
+        "author": "A Ringvold",
+        "year": "1993",
+        "unstructured": "Ringvold A, Blika S, Elsas T, Guldahl J, Juel E, Brevik T, et al. The middle-Norway eye-screening study. III. The prevalence of capsular glaucoma is influenced by blood-group antigens. Acta Ophthalmol (Copenh). 1993;71(2):207–13.",
+        "journal-title": "Acta Ophthalmol (Copenh)."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR121",
+        "doi-asserted-by": "crossref",
+        "first-page": "863",
+        "DOI": "10.1001/archopht.121.6.863",
+        "volume": "121",
+        "author": "AP Rotchford",
+        "year": "2003",
+        "unstructured": "Rotchford AP, Kirwan JF, Johnson GJ, Roux P. Exfoliation syndrome in black South Africans. Arch Ophthalmol. 2003;121(6):863–70.",
+        "journal-title": "Arch Ophthalmol."
+      },
+      {
+        "issue": "2",
+        "key": "29_CR122",
+        "doi-asserted-by": "crossref",
+        "first-page": "193",
+        "DOI": "10.1136/bjo.2003.021816",
+        "volume": "88",
+        "author": "AL Young",
+        "year": "2004",
+        "unstructured": "Young AL, Tang WW, Lam DS. The prevalence of pseudoexfoliation syndrome in Chinese people. Br J Ophthalmol. 2004;88(2):193–5.",
+        "journal-title": "Br J Ophthalmol."
+      },
+      {
+        "key": "29_CR123",
+        "doi-asserted-by": "crossref",
+        "first-page": "S1",
+        "DOI": "10.1097/IJG.0000000000000119",
+        "volume": "23",
+        "author": "R Ritch",
+        "year": "2014",
+        "unstructured": "Ritch R. Ocular and systemic manifestations of exfoliation syndrome. J Glaucoma. 2014;23:S1–8.",
+        "journal-title": "J Glaucoma."
+      },
+      {
+        "issue": "5843",
+        "key": "29_CR124",
+        "doi-asserted-by": "crossref",
+        "first-page": "1397",
+        "DOI": "10.1126/science.1146554",
+        "volume": "317",
+        "author": "G Thorleifsson",
+        "year": "2007",
+        "unstructured": "Thorleifsson G, Magnusson KP, Sulem P, Walters GB, Gudbjartsson DF, Stefansson H, et al. Common sequence variants in the LOXL1 gene confer susceptibility to exfoliation glaucoma. Science. 2007;317(5843):1397–400.",
+        "journal-title": "Science."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR125",
+        "doi-asserted-by": "crossref",
+        "first-page": "974",
+        "DOI": "10.1016/j.ajo.2007.09.034",
+        "volume": "144",
+        "author": "JH Fingert",
+        "year": "2007",
+        "unstructured": "Fingert JH, Alward WL, Kwon YH, Wang K, Streb LM, Sheffield VC, Stone EM. LOXL1 mutations are associated with exfoliation syndrome in patients from the midwestern United States. Am J Ophthalmol. 2007;144(6):974–5.",
+        "journal-title": "Am J Ophthalmol."
+      },
+      {
+        "issue": "4",
+        "key": "29_CR126",
+        "doi-asserted-by": "crossref",
+        "first-page": "521",
+        "DOI": "10.4161/cc.7.4.5388",
+        "volume": "7",
+        "author": "X Yang",
+        "year": "2008",
+        "unstructured": "Yang X, Zabriskie NA, Hau VS, Chen H, Tong Z, Gibbs D, et al. Genetic association of LOXL1 gene variants and exfoliation glaucoma in a Utah cohort. Cell Cycle. 2008;7(4):521–4.",
+        "journal-title": "Cell Cycle."
+      },
+      {
+        "issue": "5",
+        "key": "29_CR127",
+        "doi-asserted-by": "crossref",
+        "first-page": "710",
+        "DOI": "10.1093/hmg/ddm342",
+        "volume": "17",
+        "author": "AW Hewitt",
+        "year": "2008",
+        "unstructured": "Hewitt AW, Sharma S, Burdon KP, Wang JJ, Baird PN, Dimasi DP, Mackey DA, Mitchell P, Craig JE. Ancestral LOXL1 variants are associated with pseudoexfoliation in Caucasian Australians but with markedly lower penetrance than in Nordic people. Hum Mol Genet. 2008;17(5):710–6.",
+        "journal-title": "Hum Mol Genet."
+      },
+      {
+        "issue": "9",
+        "key": "29_CR128",
+        "doi-asserted-by": "crossref",
+        "first-page": "3976",
+        "DOI": "10.1167/iovs.08-1805",
+        "volume": "49",
+        "author": "M Ozaki",
+        "year": "2008",
+        "unstructured": "Ozaki M, Lee KY, Vithana EN, Yong VH, Thalamuthu A, Mizoguchi T, Venkatraman A, Aung T. Association of LOXL1 gene polymorphisms with pseudoexfoliation in the Japanese. Invest Ophthalmol Vis Sci. 2008;49(9):3976–80.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "key": "29_CR129",
+        "first-page": "2349",
+        "volume": "15",
+        "author": "L Chen",
+        "year": "2009",
+        "unstructured": "Chen L, Jia L, Wang N, Tang G, Zhang C, Fan S, et al. Evaluation of LOXL1 polymorphisms in exfoliation syndrome in a Chinese population. Mol Vis. 2009;15:2349–57.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "key": "29_CR130",
+        "first-page": "2381",
+        "volume": "14",
+        "author": "WF Gong",
+        "year": "2008",
+        "unstructured": "Gong WF, Chiang SW, Chen LJ, Tam PO, Jia LY, Leung DY, et al. Evaluation of LOXL1 polymorphisms in primary open-angle glaucoma in southern and northern Chinese. Mol Vis. 2008;14:2381–9.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "issue": "8",
+        "key": "29_CR131",
+        "doi-asserted-by": "crossref",
+        "first-page": "3465",
+        "DOI": "10.1167/iovs.08-1850",
+        "volume": "49",
+        "author": "Y Liu",
+        "year": "2008",
+        "unstructured": "Liu Y, Schmidt S, Qin X, Gibson J, Hutchins K, Santiago-Turla C, et al. Lack of association between LOXL1 variants and primary open-angle glaucoma in three different populations. Invest Ophthalmol Vis Sci. 2008;49(8):3465–8.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "issue": "6",
+        "key": "29_CR132",
+        "doi-asserted-by": "crossref",
+        "first-page": "2343",
+        "DOI": "10.1167/iovs.07-1557",
+        "volume": "49",
+        "author": "S Chakrabarti",
+        "year": "2008",
+        "unstructured": "Chakrabarti S, Rao KN, Kaur I, Parikh RS, Mandal AK, Chandrasekhar G, Thomas R. The LOXL1 gene variations are not associated with primary open-angle and primary angle-closure glaucomas. Invest Ophthalmol Vis Sci. 2008;49(6):2343–7.",
+        "journal-title": "Invest Ophthalmol Vis Sci."
+      },
+      {
+        "key": "29_CR133",
+        "first-page": "705",
+        "volume": "16",
+        "author": "SE Williams",
+        "year": "2010",
+        "unstructured": "Williams SE, Whigham BT, Liu Y, Carmichael TR, Qin X, Schmidt S, et al. Major LOXL1 risk allele is reversed in exfoliation glaucoma in a black South African population. Mol Vis. 2010;16:705–12.",
+        "journal-title": "Mol Vis."
+      },
+      {
+        "issue": "4",
+        "key": "29_CR134",
+        "doi-asserted-by": "crossref",
+        "first-page": "387",
+        "DOI": "10.1038/ng.3226",
+        "volume": "47",
+        "author": "T Aung",
+        "year": "2015",
+        "unstructured": "Aung T, Ozaki M, Mizoguchi T, Allingham RR, Li Z, Haripriya A, et al. A common variant mapping to CACNA1A is associated with susceptibility to exfoliation syndrome. Nat Genet. 2015;47(4):387–92.",
+        "journal-title": "Nat Genet."
+      },
+      {
+        "issue": "7",
+        "key": "29_CR135",
+        "doi-asserted-by": "crossref",
+        "first-page": "993",
+        "DOI": "10.1038/ng.3875",
+        "volume": "49",
+        "author": "T Aung",
+        "year": "2017",
+        "unstructured": "Aung T, Ozaki M, Lee MC, Schlotzer-Schrehardt U, Thorleifsson G, Mizoguchi T, et al. Genetic association study of exfoliation syndrome identifies a protective rare variant at LOXL1 and five new susceptibility loci. Nat Genet. 2017;49(7):993–1004.",
+        "journal-title": "Nat Genet."
+      }
+    ],
+    "container-title": [
+      "Essentials in Ophthalmology",
+      "Advances in Vision Research, Volume II"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://link.springer.com/content/pdf/10.1007/978-981-13-0884-0_29",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          5
+        ]
+      ],
+      "date-time": "2022-09-05T00:58:38Z",
+      "timestamp": 1662339518000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://link.springer.com/10.1007/978-981-13-0884-0_29"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          11,
+          4
+        ]
+      ]
+    },
+    "ISBN": [
+      "9789811308833",
+      "9789811308840"
+    ],
+    "references-count": 135,
+    "URL": "https://doi.org/10.1007/978-981-13-0884-0_29",
+    "relation": {
+      "is-part-of": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1007/978-981-13-0884-0",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "1612-3212",
+      "2196-890X"
+    ],
+    "issn-type": [
+      {
+        "value": "1612-3212",
+        "type": "print"
+      },
+      {
+        "value": "2196-890X",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          11,
+          4
+        ]
+      ]
+    }
+  }
+}
