@@ -1,8 +1,8 @@
-title: Shi Song Rong
+title: Shisong Rong — A pursuer of light and vision
 description: >-
-  Shi Song Rong, MD, PhD — Research Scientist at the Ocular Genomics Institute,
+  Shisong Rong, MD, PhD — Research Scientist at the Ocular Genomics Institute,
   Mass Eye and Ear / Harvard Medical School. Glaucoma genetics, ocular genomics,
-  and inherited eye disease.
+  inherited eye disease, and public eye health.
 url: https://rongshisong.github.io
 timezone: America/New_York
 
@@ -17,4 +17,4 @@ exclude:
   - scripts
   - sources
   - templates
-
+  - work

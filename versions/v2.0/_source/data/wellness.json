@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-16",
+  "label": "Wellness & Vision",
+  "eyebrow": "Wellness and Eye Care · for everyone",
+  "heading": "Clear eyes, open lives.",
+  "intro": "Sight is one of the quietest gifts. Most of us use it from the first light of morning until we close our eyes at night — and most of us pay it very little attention. This page is for everyone: for patients and families, for the curious, and for anyone who simply wants to see well for as long as possible.",
+  "hero_art": "assets/img/art/wellness-hero.svg",
+  "hero_art_alt": "An eye with a rising sun inside its iris, drawn in warm paper, teal and ochre.",
+  "jump_links": [
+    {
+      "label": "Light",
+      "href": "#light"
+    },
+    {
+      "label": "The quiet disease",
+      "href": "#quiet-disease"
+    },
+    {
+      "label": "A whole life",
+      "href": "#whole-life"
+    },
+    {
+      "label": "From discovery to care",
+      "href": "#from-discovery-to-care"
+    },
+    {
+      "label": "Small habits",
+      "href": "#habits"
+    },
+    {
+      "label": "Questions",
+      "href": "#questions"
+    }
+  ],
+  "letter": {
+    "eyebrow": "A note from Shisong",
+    "heading": "A pursuer of light and vision — for you, too.",
+    "paragraphs": [
+      "I became an ophthalmologist because the eye is a place where medicine, biology, and a person’s everyday life meet. In the clinic, I met people who could describe a whole world in a single sentence: a grandchild’s face, the letters of a book, the road home at dusk. Losing even a little of that world changes everything.",
+      "Research taught me to ask “why?” more precisely. Wellness asks a different question: what can every one of us do, today, to keep sight a little longer? This page is my attempt to answer that question with the best evidence I know, in plain language.",
+      "Most of what protects eyes is gentle and unglamorous: daylight, sleep, regular examinations, and acting early when something changes. The science is often unsettled, so I have tried to say clearly what we know, what we are still learning, and what remains unknown. Where this page touches on medical decisions, please use it as a starting point for a conversation with your own doctor — not a replacement for one."
+    ],
+    "signature": "Shisong Rong, MD, PhD"
+  },
+  "sections": [
+    {
+      "key": "light",
+      "number": "01",
+      "eyebrow": "Light",
+      "heading": "The sun is part of the eye’s day.",
+      "lead": "Children’s eyes grow in conversation with the world around them. Bright outdoor light is one of the most reliable pieces of that conversation we know how to offer.",
+      "art": "assets/img/art/wellness-light.svg",
+      "art_alt": "Concentric rays of sunlight passing through a lens and landing as a focused point.",
+      "paragraphs": [
+        "A baby’s eye is short; as the child grows, the eye elongates until light lands cleanly on the retina. In some children the eye keeps growing too long, and distant things turn soft. This is myopia, or short-sightedness. It has become far more common in parts of the world where children spend most of their days indoors and close to books and screens.",
+        "Genes set the beginning of the story, but daily life helps write the rest. Our 2014 study of schoolchildren in Beijing found that more outdoor time was associated with slightly less short-sightedness in younger children, while near work was not independently associated. Later work has strengthened the outdoor-light connection. The exact mechanism is still being studied — brighter light, more looking into the distance, and changes in how the eye senses light all seem to play a part.",
+        "There is no guaranteed way to prevent myopia. But time outdoors is a joyful, low-risk place to begin: for many children, around two hours a day is a reasonable aim, broken into pieces that fit family life. When a child is already short-sighted, regular eye examinations and careful optical care still matter, because clear vision matters for learning and for living."
+      ],
+      "takeaways": [
+        {
+          "title": "Go outside",
+          "text": "Aim for about two hours of daylight a day for children — not necessarily all at once. A walk, a garden, or a walk to school all count."
+        },
+        {
+          "title": "Let eyes look far",
+          "text": "When indoors, make room for breaks that look out of a window or across a room. Close work is part of growing up; variety is what the eye needs."
+        },
+        {
+          "title": "Check when things blur",
+          "text": "If a child squints, sits very close to books, or complains of headaches, arrange an eye examination rather than waiting."
+        }
+      ],
+      "research": [
+        "10.1097/opx.0000000000000219",
+        "10.1097/apo.0000000000000224"
+      ]
+    },
+    {
+      "key": "quiet-disease",
+      "number": "02",
+      "eyebrow": "The quiet disease",
+      "heading": "A disease that prefers to stay silent.",
+      "lead": "Glaucoma damages the optic nerve slowly, often without pain. Many people learn they have it only after part of their sight is already gone.",
+      "art": "assets/img/art/wellness-quiet.svg",
+      "art_alt": "A soft set of concentric rings opening around a dark center, suggesting an optic nerve and a quiet field of vision.",
+      "paragraphs": [
+        "Think of the optic nerve as a cable connecting the eye to the brain. Glaucoma gradually wears that cable down. The most common form, primary open-angle glaucoma, is not painful. It usually begins with peripheral vision — the edges of what we see — while the center stays sharp. Because each eye helps cover for the other, the loss can remain invisible to us until it is advanced.",
+        "Why does it happen? The answer is different for different people. Age and eye pressure matter, but genes play a large role too. In our genome-wide studies, my colleagues and I have found dozens of places in the genome that shift risk, and some of those effects differ between populations. Rare variants can matter more in a single family. I believe this is one reason glaucoma deserves to be studied across ancestries: a clue found in one population may protect another, or may be missed there entirely.",
+        "Here is the practical message: glaucoma can be found early, and early treatment can usually slow it. A comprehensive eye examination looks at the optic nerve and measures eye pressure; some people also need a visual field test or an imaging scan. If glaucoma runs in your family, or if you have diabetes, high eye pressure, or are older than 40, make a point of asking about glaucoma screening."
+      ],
+      "takeaways": [
+        {
+          "title": "Know your family history",
+          "text": "Tell your doctor if a parent, sibling, or child has glaucoma. This changes when and how often screening may be wise."
+        },
+        {
+          "title": "Silent does not mean harmless",
+          "text": "There is no test that replaces a dilated eye examination. Not all glaucoma starts with high pressure."
+        },
+        {
+          "title": "Treatment is a long walk",
+          "text": "Drops, laser treatment, or surgery can slow the disease. Like watering a garden, consistency is more useful than occasional effort."
+        }
+      ],
+      "research": [
+        "10.1038/s41467-020-20851-4",
+        "10.1001/jamaophthalmol.2024.0363",
+        "10.1038/srep27837"
+      ]
+    },
+    {
+      "key": "whole-life",
+      "number": "03",
+      "eyebrow": "A whole life",
+      "heading": "The eye remembers your whole life.",
+      "lead": "Blood vessels, metabolism, blood pressure, sleep, and time all leave their marks on sight. Eye health is not a separate project; it is a thread running through life.",
+      "art": "assets/img/art/wellness-life.svg",
+      "art_alt": "A long flowing line that passes through three small circles, like years along a single path.",
+      "paragraphs": [
+        "In the retina, we can see living blood vessels — one of the few places in the body where they are visible directly. Diabetes can damage these vessels, which is why diabetic retinopathy is a leading cause of vision loss in working-age adults. Age-related macular degeneration affects the center of the retina, the part we use for reading faces and fine detail. Both conditions are influenced by genes, environments, and the choices we make across decades.",
+        "Our studies have asked who is most at risk, how genes and metabolism interact, and whether simple measurements can signal trouble earlier. For example, we found that vision-related quality of life declines with diabetic macular edema; that systemic diseases and blood markers shape the risk of macular degeneration; and that the brain and the eye age together, with dementia and macular degeneration appearing in the same people more often than chance would predict.",
+        "This is why an eye examination is more than an eye check. It is one of the few moments in which a person’s whole health comes into view. It is also why protecting sight for thirty, forty, fifty years is a daily, gentle practice: sleep, movement, decent food, not smoking, and care for blood pressure and blood sugar."
+      ],
+      "takeaways": [
+        {
+          "title": "Protect the vessels",
+          "text": "If you live with diabetes, keep up with retinal screening even when your vision feels fine. Early changes can be quiet."
+        },
+        {
+          "title": "Check your blood pressure",
+          "text": "High blood pressure is linked to retinal and optic nerve disease. A routine measurement is a gift to your eyes."
+        },
+        {
+          "title": "Sleep and move",
+          "text": "Good sleep and physical activity feel modest, but they support the whole system that the eye depends on."
+        }
+      ],
+      "research": [
+        "10.1016/j.xops.2026.101187",
+        "10.1136/bjophthalmol-2018-313277",
+        "10.1016/j.survophthal.2017.09.009"
+      ]
+    },
+    {
+      "key": "from-discovery-to-care",
+      "number": "04",
+      "eyebrow": "From discovery to care",
+      "heading": "How a discovery becomes a drop, a test, or a safer night.",
+      "lead": "Research is not finished when a paper is published. It has to travel — through trials, regulation, clinics, and into everyday life.",
+      "art": "assets/img/art/wellness-care.svg",
+      "art_alt": "A delicate bridge made of linked lines connecting a small eye to a human hand.",
+      "paragraphs": [
+        "A genetic clue can take many years to become a treatment. First comes an association — a stretch of DNA that shows up in people with glaucoma more often than expected. Then comes a mechanism: what the variant does to a gene, a cell, or a developing eye. Zebrafish help here, because their eyes are transparent and their visual behavior can be measured while they grow.",
+        "Then comes translation. In our recent work, we helped develop nanozyme eye drops that quiet inflammation on the ocular surface in dry eye; we also ask how transparent the clinical-trial pipeline really is. Are important questions being studied? Are results shared? Who gets to benefit? These are scientific questions as much as they are ethical ones.",
+        "Not every clue reaches the clinic, and that is part of the honest story of science. But each one adds to the map. To me, “translation” means keeping the destination in sight: a person, in their own life, seeing a little more clearly for a little longer."
+      ],
+      "takeaways": [
+        {
+          "title": "Ask what is known",
+          "text": "A single study is a clue, not a conclusion. Look for reviews, replication, and the questions still open."
+        },
+        {
+          "title": "Evidence is a public good",
+          "text": "Sharing results — including results that did not work — helps every patient and every researcher make better choices."
+        },
+        {
+          "title": "Be hopeful, not passive",
+          "text": "Research moves slowly and then suddenly. Meanwhile, the everyday care that protects sight is already here."
+        }
+      ],
+      "research": [
+        "10.1136/bjo-2026-330847",
+        "10.1007/s40820-024-01322-7",
+        "10.1016/j.visres.2024.108508"
+      ]
+    }
+  ],
+  "habits": {
+    "label": "Everyday",
+    "heading": "Small habits, lasting sight.",
+    "intro": "None of these is a cure, and none needs to be perfect. They are simple ways to make sight a little more likely to stay.",
+    "items": [
+      {
+        "icon": "sun",
+        "title": "Give children daylight",
+        "text": "Outside time is good for growing eyes. Build it into the day in small pieces: a walk, a garden, or the school run on foot."
+      },
+      {
+        "icon": "eye",
+        "title": "Look far, and blink",
+        "text": "When you work close-up, look across the room every so often and let your eyes relax. Comfort breaks do not replace an eye examination."
+      },
+      {
+        "icon": "heart",
+        "title": "Know your numbers",
+        "text": "Blood pressure and blood sugar matter to your eyes. If you have diabetes, keep your retinal screening appointments."
+      },
+      {
+        "icon": "moon",
+        "title": "Sleep and move",
+        "text": "Regular activity and good sleep support the whole body, including its smallest blood vessels. They are not luxuries."
+      },
+      {
+        "icon": "shield",
+        "title": "Shade bright sun",
+        "text": "UV protection reduces harm to the surface and lens of the eye. A hat and sunglasses are simple, durable medicine."
+      },
+      {
+        "icon": "alert",
+        "title": "Respect sudden change",
+        "text": "A sudden shower of floaters, flashes, a curtain over vision, pain, or a red eye deserves urgent care. Do not wait for it to settle."
+      }
+    ],
+    "note": "These habits support general eye health. They do not replace a diagnosis or treatment from a qualified clinician."
+  },
+  "questions": {
+    "label": "Questions",
+    "heading": "What people often ask.",
+    "intro": "Short answers to questions I hear often. If something worries you, bring it to your own eye professional.",
+    "items": [
+      {
+        "question": "Can short-sightedness be prevented?",
+        "answer": "Not reliably. Time outdoors is associated with less myopia in children and is a sensible, enjoyable habit. Genetics and the visual environment both matter. If a child is already myopic, standard optical care and regular checks remain important."
+      },
+      {
+        "question": "Is glaucoma only a disease of old age?",
+        "answer": "Glaucoma becomes more common with age, but it can occur earlier, especially with a strong family history or certain eye conditions. It often has no symptoms in its early stages, so risk-based screening is what matters."
+      },
+      {
+        "question": "Does reading in the dark damage the eyes?",
+        "answer": "There is no good evidence that reading in dim light permanently damages the eyes. It can strain them and make reading uncomfortable. Use comfortable light and take breaks."
+      },
+      {
+        "question": "Do eye vitamins or supplements replace treatment?",
+        "answer": "No. For some specific retinal conditions, selected nutrient formulas have evidence of benefit. They are not a general cure for eye disease and should not replace treatment your clinician recommends."
+      },
+      {
+        "question": "Are screen breaks enough to protect children’s eyes?",
+        "answer": "Breaks help comfort and may help focusing. They are not a reliable substitute for outdoor time, good display distance, and regular eye examinations."
+      },
+      {
+        "question": "When should I seek care urgently?",
+        "answer": "Sudden vision loss or change, a dark curtain over part of the vision, new flashes or a sudden increase in floaters, severe eye pain, or a red painful eye should be assessed urgently. Do not wait for a routine appointment."
+      }
+    ]
+  },
+  "closing": {
+    "heading": "A little light, carried forward.",
+    "paragraphs": [
+      "I think of eye care as a long conversation between generations. What we do today — a child’s afternoon outside, a parent’s blood pressure check, a grandparent’s eye examination — becomes someone else’s tomorrow.",
+      "If this page helps one person notice a change sooner, ask a better question in a clinic, or spend one more afternoon outdoors, it will have done its work. Thank you for taking care of your sight."
+    ]
+  },
+  "disclaimer": "This page offers general education about vision and eye health. It is not medical advice or a substitute for an examination by a qualified eye care professional. Please consult your own clinician about your situation.",
+  "ctas": {
+    "research_label": "See how this work is done",
+    "research_note": "Why these questions sit at the heart of my research — and what we still do not know.",
+    "publications_label": "Read the research",
+    "back_label": "Back to home"
+  }
+}

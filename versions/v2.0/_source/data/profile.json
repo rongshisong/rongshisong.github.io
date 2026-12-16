@@ -1,0 +1,384 @@
+{
+  "schema_version": 2,
+  "site": {
+    "url": "https://rongshisong.github.io",
+    "title": "Shisong Rong — A pursuer of light and vision",
+    "short_name": "Shisong Rong",
+    "description": "Shisong Rong, MD, PhD, is a Research Scientist at the Ocular Genomics Institute, Mass Eye and Ear, and Harvard Medical School. Through clinical care, research, and translation, his work advances Wellness and Eye Care.",
+    "language": "en",
+    "theme_color": "#f5f1e9",
+    "last_updated": "December 2026",
+    "og_image": "assets/img/og-card.jpg",
+    "version": "2.0"
+  },
+  "identity": {
+    "name": "Shisong Rong",
+    "full_name": "Shi Song Rong",
+    "first_name": "Shisong",
+    "last_name": "Rong",
+    "credentials": "MD, PhD",
+    "alternate_names": [
+      "Shi Song Rong"
+    ],
+    "job_title": "Research Scientist",
+    "affiliations": [
+      "Ocular Genomics Institute, Mass Eye and Ear, Mass General Brigham",
+      "Harvard Medical School"
+    ],
+    "alumni_of": [
+      "The Chinese University of Hong Kong",
+      "Capital Medical University",
+      "Beijing Tongren Hospital"
+    ],
+    "knows_about": [
+      "Ophthalmology",
+      "Glaucoma genetics",
+      "Ocular genomics",
+      "Inherited eye disease",
+      "Zebrafish disease models",
+      "Systematic reviews and meta-analysis",
+      "Translational ophthalmology",
+      "Wellness and eye care"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Ocular genomics · Ophthalmology · Harvard Medical School",
+    "epigraph": "A pursuer of light and vision",
+    "statement": "Clinical care, research, and translation — three ways of working toward one goal: Wellness and Eye Care.",
+    "roles": [
+      "Research Scientist, Ocular Genomics Institute · Mass Eye and Ear, Mass General Brigham, Harvard Medical School",
+      "Instructor, Medical Language Program · Harvard Medical School"
+    ],
+    "portrait": "assets/img/portrait.jpg",
+    "portrait_alt": "Portrait of Shisong Rong in a library",
+    "portrait_caption": "Ocular Genomics Institute",
+    "art": "assets/img/art/hero-orbit.svg",
+    "art_alt": "Fine rings of light circle one another like an iris and a lens."
+  },
+    "links": [
+    {
+      "key": "scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=xT9lmlUAAAAJ&hl=en"
+    },
+    {
+      "key": "orcid",
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0001-8352-6363"
+    },
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rong-shi-song/"
+    },
+    {
+      "key": "researchgate",
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Shi-Song-Rong-2"
+    },
+    {
+      "key": "github",
+      "label": "GitHub",
+      "url": "https://github.com/rongshisong"
+    }
+  ],
+  "navigation": [
+    {
+      "key": "wellness",
+      "label": "Wellness & Vision",
+      "href": "wellness/"
+    },
+    {
+      "key": "research",
+      "label": "Research",
+      "href": "research/"
+    },
+    {
+      "key": "publications",
+      "label": "Publications",
+      "href": "publications/"
+    },
+    {
+      "key": "about",
+      "label": "About",
+      "href": "about/"
+    }
+  ],
+  "metrics": {
+    "source": "Google Scholar",
+    "as_of": "December 2026",
+    "items": [
+      {
+        "label": "Citations",
+        "value": "3,218"
+      },
+      {
+        "label": "h-index",
+        "value": "30"
+      },
+      {
+        "label": "i10-index",
+        "value": "46"
+      }
+    ]
+  },
+  "about": {
+    "label": "About",
+    "heading": "A life in sight.",
+    "section_heading": "The person behind the work.",
+    "lead": "A path through medicine, ophthalmology, genomics, and medical education — held together by one aim: Wellness and Eye Care.",
+    "paragraphs": [
+      "I am a Research Scientist at the Ocular Genomics Institute, Department of Ophthalmology, Mass Eye and Ear, Mass General Brigham, and Harvard Medical School. I am also an Instructor in the Medical Language Program at Harvard Medical School.",
+      "My research focuses on the genetic architecture of glaucoma and inherited ocular disease. I combine genome-wide association, rare-variant analysis, and cross-ancestry meta-analysis with functional work in zebrafish, aiming to connect genetic signals to disease mechanisms and to inform new diagnostics and treatments.",
+      "I received my MD from Capital Medical University and my PhD in Ophthalmology and Visual Sciences from The Chinese University of Hong Kong. Alongside discovery, I work on evidence synthesis and translational questions in ophthalmology — from epidemiology and biomarkers to clinical-trial registries — and contribute to medical education.",
+      "Clinical care, research, and translation are not separate careers to me. They are three faces of the same promise: to understand sight more deeply, protect it earlier, and make care more human."
+    ],
+    "keywords": [
+      "Glaucoma genetics",
+      "Ocular genomics",
+      "Inherited eye disease",
+      "Zebrafish disease models",
+      "Translational ophthalmology",
+      "Medical education"
+    ]
+  },
+  "home": {
+    "purpose": {
+      "label": "Purpose",
+      "heading": "Clinical. Research. Translation.",
+      "intro": "Sight is never only a matter of the eye. It is shaped by the body, by family, by the places we live and learn, and by the care we can reach. My work moves between three worlds so that each can strengthen the other.",
+      "pillars": [
+        {
+          "key": "clinical",
+          "label": "Clinical",
+          "title": "Care begins with a person",
+          "text": "Every eye carries a life. Listening closely in the clinic is where the most useful questions begin.",
+          "icon": "care"
+        },
+        {
+          "key": "research",
+          "label": "Research",
+          "title": "Research follows the light",
+          "text": "Genomes, families, zebrafish, and data help us see how a tiny variation becomes a disease — and where it might be softened.",
+          "icon": "lens"
+        },
+        {
+          "key": "translation",
+          "label": "Translation",
+          "title": "Translation brings sight home",
+          "text": "A discovery matters when it reaches a person. We work on earlier detection, clearer evidence, and everyday paths to Wellness and Eye Care.",
+          "icon": "bridge"
+        }
+      ],
+      "closing": "Three ways of seeing, one shared aim: Wellness and Eye Care."
+    },
+    "story": {
+      "label": "The thread",
+      "heading": "From the clinic to the genome, and back toward care.",
+      "paragraphs": [
+        "My path began in medicine in Beijing, then ophthalmology at Beijing Tongren Hospital and The Chinese University of Hong Kong. Every clinic room held the same question: why does sight fail for some people, and how can we meet that failure sooner?",
+        "That question led me into genetics, then into functional biology and data. Today I work across populations and disciplines — with clinicians and scientists, in the clinic, at the bench, and in the space where evidence becomes care.",
+        "I am a pursuer of light and vision. It is a description of a life's direction, and a simple standard for the work: understand sight more deeply, protect it earlier, and make care more human."
+      ]
+    },
+    "wellness": {
+      "label": "For everyone",
+      "heading": "Wellness & Vision",
+      "lead": "Clear, practical eye health for everyone — and the science behind it.",
+      "art": "assets/img/art/wellness-hero.svg",
+      "art_alt": "An eye holding a rising sun, drawn in paper, teal, and ochre.",
+      "points": [
+        "Why daylight matters for growing eyes",
+        "A quiet disease called glaucoma",
+        "A few habits that protect sight for life"
+      ],
+      "cta_label": "Step into Wellness & Vision"
+    },
+    "directions": {
+      "label": "Research directions",
+      "heading": "Four threads, one aim: sight.",
+      "intro": "Each begins with a question worth asking for its own sake — and with a person whose sight may depend on the answer.",
+      "cta_label": "Explore the research"
+    },
+    "publications": {
+      "label": "Selected publications",
+      "heading": "Selected work.",
+      "intro": "A few papers that trace the thread from gene discovery to function and care.",
+      "note": "Author roles are shown for each paper; the complete, annotated record is available in Publications.",
+      "cta_label": "Browse all {count} publications"
+    }
+  },
+  "research_page": {
+    "label": "Research",
+    "heading": "From a clue in the genome to care that reaches people.",
+    "lead": "Four directions, one purpose. The through-line is simple: understand sight deeply enough to protect it better.",
+    "pipeline_label": "How translation happens",
+    "pipeline_heading": "A loop, not a line.",
+    "pipeline_intro": "Care gives research its questions. Research gives care its next answers. We move around this loop, not along a straight road.",
+    "pipeline": [
+      {
+        "number": "01",
+        "title": "Listen",
+        "subtitle": "Clinics, cohorts, and families",
+        "text": "Begin with what patients, clinicians, and communities are actually living with — and with the records that let us see a question clearly."
+      },
+      {
+        "number": "02",
+        "title": "Read",
+        "subtitle": "Genomes and populations",
+        "text": "Genome-wide association, rare variants, and cross-ancestry studies help locate the inherited signals that make some eyes more vulnerable."
+      },
+      {
+        "number": "03",
+        "title": "Test",
+        "subtitle": "Zebrafish and function",
+        "text": "We ask what those variants do — to development, to the optic nerve and retina, to behavior and sight."
+      },
+      {
+        "number": "04",
+        "title": "Translate",
+        "subtitle": "Biomarkers, trials, and care",
+        "text": "The last mile is rarely a straight road. It is evidence, trial transparency, follow-up, and everyday care."
+      }
+    ],
+    "methods_label": "Ways of working",
+    "methods_heading": "One problem, many lenses.",
+    "methods_intro": "The questions cross boundaries. So do the methods we bring to them.",
+    "methods": [
+      {
+        "title": "Population cohorts & biobanks",
+        "text": "Long-term studies and samples that let us ask who is at risk, and why."
+      },
+      {
+        "title": "Statistical & population genetics",
+        "text": "Genome-wide association, rare-variant analysis, and cross-ancestry meta-analysis."
+      },
+      {
+        "title": "Disease models",
+        "text": "Zebrafish genetics and visual-motor assays that connect a variant to living biology."
+      },
+      {
+        "title": "Evidence synthesis",
+        "text": "Systematic reviews and meta-analyses that gather the best evidence across studies, years, and populations."
+      },
+      {
+        "title": "Clinical translation",
+        "text": "Biomarkers, novel therapeutics, and trial-registry analysis that ask whether discoveries are reaching people."
+      }
+    ],
+    "closing_heading": "The work continues.",
+    "closing_text": "Science reaches further when it is shared. Explore the publication record, or step into Wellness & Vision to see why this work matters beyond the lab.",
+    "closing_primary_label": "Explore Wellness & Vision",
+    "closing_secondary_label": "Read the publications"
+  },
+  "publications_page": {
+    "label": "Publications",
+    "heading": "Published work.",
+    "intro": "A complete record of journal articles, reviews, meta-analyses, and book chapters, including 12 articles in Chinese-language journals.",
+    "note": "Citation counts are from Google Scholar (December 2026); zero counts are omitted.",
+    "roles_label": "How to read the bylines",
+    "roles_intro": "Every entry gives the author's byline position. Role badges are shown only when the published record or the contributor notes support them.",
+    "roles": [
+      {
+        "key": "first_author",
+        "label": "First author",
+        "description": "First name in the byline."
+      },
+      {
+        "key": "co_first_author",
+        "label": "Co-first author",
+        "description": "One of several authors who contributed equally as first authors."
+      },
+      {
+        "key": "corresponding_author",
+        "label": "Corresponding author",
+        "description": "Led correspondence with the journal and assumes responsibility for the work."
+      },
+      {
+        "key": "co_corresponding_author",
+        "label": "Co-corresponding author",
+        "description": "One of several corresponding authors."
+      },
+      {
+        "key": "sole_author",
+        "label": "Sole author",
+        "description": "The only author of the paper."
+      },
+      {
+        "key": "co_author",
+        "label": "Co-author",
+        "description": "Contributed as a co-author; the byline position is shown."
+      }
+    ],
+    "role_note": "Byline positions are given for every publication. Co-first and co-corresponding contributions are marked where the article records them; this page does not infer equal contribution from author order alone."
+  },
+  "background": {
+    "label": "Background",
+    "heading": "Training and appointments.",
+    "intro": "A path through medicine, ophthalmology, genomics, and medical education.",
+    "appointments": [
+      {
+        "start": "2026",
+        "end": "Present",
+        "role": "Instructor",
+        "org": "Medical Language Program, Harvard Medical School"
+      },
+      {
+        "start": "2020",
+        "end": "Present",
+        "role": "Research Scientist",
+        "org": "Ocular Genomics Institute, Department of Ophthalmology, Mass Eye and Ear, Mass General Brigham, Harvard Medical School"
+      },
+      {
+        "start": "2016",
+        "end": "2020",
+        "role": "Research Fellow",
+        "org": "Department of Ophthalmology, Harvard Medical School"
+      },
+      {
+        "start": "2014",
+        "end": "2015",
+        "role": "Postdoctoral Researcher",
+        "org": "Department of Ophthalmology and Visual Sciences, The Chinese University of Hong Kong"
+      }
+    ],
+    "education": [
+      {
+        "start": "2011",
+        "end": "2014",
+        "role": "PhD, Ophthalmology and Visual Sciences",
+        "org": "The Chinese University of Hong Kong"
+      },
+      {
+        "start": "2008",
+        "end": "2011",
+        "role": "MMed, Ophthalmology",
+        "org": "Beijing Tongren Hospital"
+      },
+      {
+        "start": "2003",
+        "end": "2008",
+        "role": "MD, Medicine",
+        "org": "Capital Medical University"
+      }
+    ]
+  },
+  "code": {
+    "label": "Code",
+    "heading": "Open code.",
+    "intro": "Methods and analysis workflows I have developed and shared.",
+    "projects": [
+      {
+        "name": "zebrafish_VMR_analysis",
+        "description": "An R workflow for recoding raw activity data and analyzing visual motor response (VMR) and acoustically evoked behavior response (AEBR) in zebrafish larvae recorded with ZebraLab.",
+        "url": "https://github.com/rongshisong/zebrafish_VMR_analysis",
+        "language": "R",
+        "note": "Under active development"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "A pursuer of light and vision — working toward Wellness and Eye Care.",
+    "colophon": "Data-driven, versioned, and statically built."
+  }
+}

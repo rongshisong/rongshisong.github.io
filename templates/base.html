@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{TITLE}}</title>
   <meta name="description" content="{{DESCRIPTION}}">
-  <meta name="author" content="Shi Song Rong">
+  <meta name="author" content="{{AUTHOR}}">
   <meta name="robots" content="{{ROBOTS}}">
   <meta name="theme-color" content="{{THEME_COLOR}}" id="theme-color-meta">
   <link rel="canonical" href="{{CANONICAL}}">
 
   <meta property="og:type" content="{{OG_TYPE}}">
-  <meta property="og:site_name" content="Shi Song Rong">
+  <meta property="og:site_name" content="{{SITE_NAME}}">
   <meta property="og:title" content="{{TITLE}}">
   <meta property="og:description" content="{{DESCRIPTION}}">
   <meta property="og:url" content="{{CANONICAL}}">
@@ -31,6 +31,7 @@
   <link rel="preload" href="{{HOME}}assets/fonts/newsreader-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{HOME}}assets/fonts/instrument-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{HOME}}assets/css/site.css">
+  <link rel="stylesheet" href="{{HOME}}assets/css/v2.css">
 
   <script>
     (function () {
@@ -51,12 +52,14 @@
 </head>
 <body id="top" class="{{BODY_CLASS}}">
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true" data-scroll-progress></div>
+  {{ARCHIVE_BANNER}}
 
   <header class="site-header" data-header>
     <div class="container header-inner">
-      <a class="brand" href="{{HOME}}" aria-label="Shi Song Rong — home">
+      <a class="brand" href="{{HOME}}" aria-label="{{BRAND_LABEL}}">
         <span class="brand-mark" aria-hidden="true">SR</span>
-        <span class="brand-name">Shi Song Rong</span>
+        <span class="brand-name">{{BRAND_NAME}}</span>
       </a>
 
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-nav-toggle>
@@ -65,11 +68,7 @@
       </button>
 
       <nav class="site-nav" id="site-nav" aria-label="Primary">
-        <a href="{{HOME}}#about">About</a>
-        <a href="{{HOME}}#research">Research</a>
-        <a href="{{PUBLICATIONS_HREF}}"{{PUBLICATIONS_CURRENT}}>Publications</a>
-        <a href="{{HOME}}#background">Background</a>
-        <a href="{{HOME}}#code">Code</a>
+        {{HEADER_NAV}}
         <button class="theme-toggle" type="button" aria-label="Toggle color theme" data-theme-toggle>
           <svg class="icon icon-moon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.5 8.5 0 1 0 20.2 15.2Z"/>
@@ -91,21 +90,17 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-identity">
-          <a class="footer-brand" href="{{HOME}}" aria-label="Shi Song Rong — home">
+          <a class="footer-brand" href="{{HOME}}" aria-label="{{BRAND_LABEL}}">
             <span class="brand-mark" aria-hidden="true">SR</span>
-            <span>Shi Song Rong</span>
+            <span>{{BRAND_NAME}}</span>
           </a>
           <p class="footer-tagline">{{FOOTER_TAGLINE}}</p>
         </div>
         <div class="footer-cols">
           <div>
-            <p class="footer-heading">Navigate</p>
+            <p class="footer-heading">Explore</p>
             <ul class="footer-links">
-              <li><a href="{{HOME}}#about">About</a></li>
-              <li><a href="{{HOME}}#research">Research</a></li>
-              <li><a href="{{PUBLICATIONS_HREF}}">Publications</a></li>
-              <li><a href="{{HOME}}#background">Background</a></li>
-              <li><a href="{{HOME}}#code">Code</a></li>
+              {{FOOTER_NAV}}
             </ul>
           </div>
           <div>
@@ -117,8 +112,8 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© {{COPYRIGHT_YEAR}} Shi Song Rong</p>
-        <p>Last updated {{LAST_UPDATED}} · {{FOOTER_COLOPHON}}</p>
+        <p>© {{COPYRIGHT_YEAR}} {{AUTHOR}}</p>
+        <p>Last updated {{LAST_UPDATED}} · {{FOOTER_COLOPHON}} · <a class="footer-version-link" href="{{VERSIONS_HREF}}">{{VERSION_NOTE}}</a></p>
         <a class="footer-toplink" href="#top">Back to top <span aria-hidden="true">↑</span></a>
       </div>
     </div>

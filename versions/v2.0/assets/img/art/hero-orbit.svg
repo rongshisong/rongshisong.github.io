@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-labelledby="title desc">
+  <title id="title">Orbit of light</title>
+  <desc id="desc">Fine concentric arcs and points of light circle a small iris.</desc>
+  <defs>
+    <radialGradient id="core" cx="50%" cy="48%" r="62%">
+      <stop offset="0" stop-color="#FBF7EE"/>
+      <stop offset="0.78" stop-color="#F7F2E8"/>
+      <stop offset="1" stop-color="#F7F2E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#308695"/>
+      <stop offset="0.55" stop-color="#455054"/>
+      <stop offset="1" stop-color="#E69D45"/>
+    </linearGradient>
+  </defs>
+  <circle cx="260" cy="260" r="238" fill="url(#core)"/>
+  <g fill="none" stroke-linecap="round">
+    <circle cx="260" cy="260" r="214" stroke="#D4CFC9" stroke-width="1"/>
+    <circle cx="260" cy="260" r="176" stroke="#308695" stroke-width="1.2" stroke-opacity=".55" stroke-dasharray="1 9"/>
+    <circle cx="260" cy="260" r="142" stroke="#455054" stroke-width="1" stroke-opacity=".38"/>
+    <path d="M66 300 C 120 170, 206 95, 342 72" stroke="url(#ring)" stroke-width="2.4" stroke-opacity=".8"/>
+    <path d="M454 212 C 430 330, 348 424, 204 456" stroke="#D45769" stroke-width="1.4" stroke-opacity=".5"/>
+    <path d="M130 428 C 202 476, 320 480, 430 410" stroke="#308695" stroke-width="1" stroke-opacity=".4"/>
+    <path d="M352 58 C 414 98, 456 158, 474 222" stroke="#E69D45" stroke-width="2" stroke-opacity=".7"/>
+  </g>
+  <circle cx="260" cy="260" r="108" fill="#FBF7EE" stroke="#D4CFC9" stroke-width="1"/>
+  <circle cx="260" cy="260" r="92" fill="none" stroke="#455054" stroke-width="1.2" stroke-opacity=".55"/>
+  <circle cx="260" cy="260" r="72" fill="#308695" fill-opacity=".12" stroke="#308695" stroke-width="1.2" stroke-opacity=".7"/>
+  <circle cx="260" cy="260" r="38" fill="#455054"/>
+  <circle cx="248" cy="246" r="13" fill="#FBF7EE" fill-opacity=".83"/>
+  <g fill="none" stroke="#455054" stroke-width="1.1" stroke-opacity=".45">
+    <path d="M260 166 V132"/><path d="M260 388 V354"/><path d="M166 260 H132"/><path d="M388 260 H354"/>
+    <path d="M193 193 169 169"/><path d="M327 327 351 351"/><path d="M327 193 351 169"/><path d="M193 327 169 351"/>
+  </g>
+  <g>
+    <circle cx="342" cy="72" r="5" fill="#E69D45"/>
+    <circle cx="454" cy="212" r="3.5" fill="#D45769"/>
+    <circle cx="204" cy="456" r="4" fill="#308695"/>
+    <circle cx="66" cy="300" r="3" fill="#455054"/>
+    <circle cx="474" cy="222" r="2.5" fill="#E69D45"/>
+    <circle cx="130" cy="190" r="2.3" fill="#455054" fill-opacity=".75"/>
+    <circle cx="390" cy="405" r="2.6" fill="#E69D45" fill-opacity=".85"/>
+  </g>
+</svg>

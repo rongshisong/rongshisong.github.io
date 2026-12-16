@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" role="img" aria-labelledby="title desc">
+  <title id="title">Quiet rings</title>
+  <desc id="desc">Soft concentric rings open around a dark center, like a quiet optic nerve.</desc>
+  <rect width="440" height="320" rx="20" fill="#F7F2E8"/>
+  <circle cx="220" cy="160" r="124" fill="#FBF7EE" stroke="#D4CFC9" stroke-width="1"/>
+  <g fill="none">
+    <circle cx="220" cy="160" r="102" stroke="#308695" stroke-width="2" stroke-opacity=".6"/>
+    <circle cx="220" cy="160" r="78" stroke="#455054" stroke-width="1.4" stroke-opacity=".5"/>
+    <circle cx="220" cy="160" r="54" stroke="#D45769" stroke-width="2" stroke-opacity=".55"/>
+    <circle cx="220" cy="160" r="30" fill="#455054"/>
+    <circle cx="211" cy="150" r="8" fill="#FBF7EE" fill-opacity=".7"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M44 160 C 96 128, 130 126, 164 142" stroke="#308695" stroke-width="2" stroke-opacity=".55"/>
+    <path d="M396 160 C 344 192, 310 194, 276 178" stroke="#E69D45" stroke-width="2" stroke-opacity=".75"/>
+    <path d="M60 240 C 128 218, 180 224, 228 248" stroke="#D45769" stroke-width="1.4" stroke-opacity=".35"/>
+  </g>
+  <circle cx="70" cy="64" r="4" fill="#E69D45" fill-opacity=".8"/>
+  <circle cx="382" cy="72" r="3" fill="#308695" fill-opacity=".6"/>
+  <circle cx="376" cy="258" r="4" fill="#D45769" fill-opacity=".6"/>
+</svg>

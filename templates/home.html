@@ -1,16 +1,17 @@
-<section class="hero" aria-labelledby="hero-title">
+<section class="hero hero-v2" aria-labelledby="hero-title">
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="eyebrow">{{HERO_EYEBROW}}</p>
-      <h1 class="hero-title" id="hero-title">
-        <span class="hero-first">{{HERO_FIRST_NAME}}</span>
-        <span class="hero-last">{{HERO_LAST_NAME}}</span>
+      <h1 class="hero-title hero-title--v2" id="hero-title">
+        <span class="hero-name">{{HERO_NAME}}</span> <em class="hero-last">{{HERO_LAST}}</em>
       </h1>
+      <p class="hero-epigraph"><span class="epigraph-mark" aria-hidden="true"></span>{{HERO_EPIGRAPH}}</p>
       <p class="hero-statement">{{HERO_STATEMENT}}</p>
       <div class="hero-roles">{{HERO_ROLES}}</div>
       <div class="hero-actions">{{HERO_ACTIONS}}</div>
     </div>
     <figure class="hero-figure">
+      <img class="hero-art" src="{{HERO_ART_SRC}}" alt="{{HERO_ART_ALT}}" width="520" height="520" aria-hidden="true">
       <div class="portrait-wrap">
         <img src="{{PORTRAIT_SRC}}" alt="{{PORTRAIT_ALT}}" width="250" height="250" fetchpriority="high">
       </div>
@@ -26,83 +27,85 @@
   </div>
 </section>
 
-<section class="section" id="about" aria-labelledby="about-title">
+<section class="section section-purpose reveal" id="purpose" aria-labelledby="purpose-title">
   <div class="container section-grid">
     <aside class="section-aside">
-      <p class="section-label"><span class="section-num">01</span>{{ABOUT_LABEL}}</p>
-      <h2 class="section-title" id="about-title">{{ABOUT_HEADING}}</h2>
+      <p class="section-label"><span class="section-num">01</span>{{PURPOSE_LABEL}}</p>
+      <h2 class="section-title" id="purpose-title">{{PURPOSE_HEADING}}</h2>
     </aside>
     <div class="section-body">
-      <div class="prose">{{ABOUT_PARAGRAPHS}}</div>
-      <ul class="keywords" aria-label="Research areas">{{ABOUT_KEYWORDS}}</ul>
+      <p class="lead">{{PURPOSE_INTRO}}</p>
+      <div class="pillars">{{PURPOSE_PILLARS}}</div>
+      <p class="purpose-closing">{{PURPOSE_CLOSING}}</p>
     </div>
   </div>
 </section>
 
-<section class="section" id="research" aria-labelledby="research-title">
-  <div class="container section-grid">
-    <aside class="section-aside">
-      <p class="section-label"><span class="section-num">02</span>{{RESEARCH_LABEL}}</p>
-      <h2 class="section-title" id="research-title">{{RESEARCH_HEADING}}</h2>
-    </aside>
-    <div class="section-body">
-      <p class="lead">{{RESEARCH_INTRO}}</p>
-      <div class="themes">{{RESEARCH_THEMES}}</div>
+<section class="section section-wellness reveal" id="wellness" aria-labelledby="wellness-title">
+  <div class="container">
+    <div class="wellness-feature" data-glow>
+      <div class="wellness-copy">
+        <p class="section-label"><span class="section-num">02</span>{{WELLNESS_LABEL}}</p>
+        <h2 class="wellness-title" id="wellness-title">{{WELLNESS_HEADING}}</h2>
+        <p class="lead">{{WELLNESS_LEAD}}</p>
+        <ul class="wellness-points">{{WELLNESS_POINTS}}</ul>
+        <a class="btn btn-primary" href="{{HOME}}wellness/">
+          {{WELLNESS_CTA_LABEL}}
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <figure class="wellness-art">
+        <img src="{{WELLNESS_ART_SRC}}" alt="{{WELLNESS_ART_ALT}}" width="760" height="560" loading="lazy">
+      </figure>
     </div>
   </div>
 </section>
 
-<section class="section" id="publications" aria-labelledby="publications-title">
+<section class="section section-story reveal" id="story" aria-labelledby="story-title">
   <div class="container section-grid">
     <aside class="section-aside">
-      <p class="section-label"><span class="section-num">03</span>{{PUBLICATIONS_LABEL}}</p>
+      <p class="section-label"><span class="section-num">03</span>{{STORY_LABEL}}</p>
+      <h2 class="section-title" id="story-title">{{STORY_HEADING}}</h2>
+    </aside>
+    <div class="section-body">
+      <div class="prose prose--story">{{STORY_PARAGRAPHS}}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-directions reveal" id="research" aria-labelledby="directions-title">
+  <div class="container section-grid">
+    <aside class="section-aside">
+      <p class="section-label"><span class="section-num">04</span>{{DIRECTIONS_LABEL}}</p>
+      <h2 class="section-title" id="directions-title">{{DIRECTIONS_HEADING}}</h2>
+    </aside>
+    <div class="section-body">
+      <p class="lead">{{DIRECTIONS_INTRO}}</p>
+      <div class="home-directions">{{DIRECTION_CARDS}}</div>
+      <a class="link-arrow" href="{{HOME}}research/">
+        {{DIRECTIONS_CTA_LABEL}}
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-publications reveal" id="publications" aria-labelledby="publications-title">
+  <div class="container section-grid">
+    <aside class="section-aside">
+      <p class="section-label"><span class="section-num">05</span>{{PUBLICATIONS_LABEL}}</p>
       <h2 class="section-title" id="publications-title">{{PUBLICATIONS_HEADING}}</h2>
     </aside>
     <div class="section-body">
       <p class="lead">{{PUBLICATIONS_INTRO}}</p>
-      <div class="pub-list">{{SELECTED_PUBLICATIONS}}</div>
+      <div class="pub-list pub-list--selected">{{SELECTED_PUBLICATIONS}}</div>
       <div class="pub-footer">
         <p class="pub-note">{{PUBLICATIONS_NOTE}}</p>
         <a class="link-arrow" href="{{HOME}}publications/">
-          All {{PUBLICATIONS_COUNT}} publications
+          {{PUBLICATIONS_CTA_LABEL}}
           <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
         </a>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="background" aria-labelledby="background-title">
-  <div class="container section-grid">
-    <aside class="section-aside">
-      <p class="section-label"><span class="section-num">04</span>{{BACKGROUND_LABEL}}</p>
-      <h2 class="section-title" id="background-title">{{BACKGROUND_HEADING}}</h2>
-    </aside>
-    <div class="section-body">
-      <p class="lead">{{BACKGROUND_INTRO}}</p>
-      <div class="timeline-groups">
-        <div class="timeline-group">
-          <h3 class="group-label">Appointments</h3>
-          <ol class="timeline">{{BACKGROUND_APPOINTMENTS}}</ol>
-        </div>
-        <div class="timeline-group">
-          <h3 class="group-label">Education</h3>
-          <ol class="timeline">{{BACKGROUND_EDUCATION}}</ol>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="code" aria-labelledby="code-title">
-  <div class="container section-grid">
-    <aside class="section-aside">
-      <p class="section-label"><span class="section-num">05</span>{{CODE_LABEL}}</p>
-      <h2 class="section-title" id="code-title">{{CODE_HEADING}}</h2>
-    </aside>
-    <div class="section-body">
-      <p class="lead">{{CODE_INTRO}}</p>
-      <div class="code-list">{{CODE_CARDS}}</div>
     </div>
   </div>
 </section>

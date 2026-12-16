@@ -65,3 +65,30 @@ the site.
    Google Scholar metrics changed.
 5. Run `python scripts/build_site.py` and check the site locally.
 
+## Version 2 reference material
+
+The version-2 redesign also read the local research-planning pack at
+`D:\DSH_workspaces\GitHub_manager\Local profile\`:
+
+- `眼科研究转化方向.pptx` — the three research directions and the
+  clinical / research / translation narrative, plus the research-output panel.
+- `文章与方向.xlsx` — the working classification workbook. Its
+  `征求意见稿参考文献` sheet (55 entries) is the authority for which papers
+  are highlighted as first-or-corresponding; the workbook's practice and
+  attribution tables were used to map all 77 records.
+- `插图_v2.pptx` — the slide diagrams and the teal / rose / amber / slate /
+  sand colour palette that informed the new site visual system.
+
+Local profile and visual-identity notes were also read from the adjacent
+`linkedin_rong-shi-song` folder. Copies of the three reference files and the
+profile notes are kept under `work/reference/inputs/` and
+`work/reference/profile/`. Extracted workbook data, matching tables, PMC/JATS
+files, publisher checks, image extracts and the annotation builder live under
+`work/reference/`. `work/reference/s2_retina.json` is an unrelated Semantic
+Scholar snapshot retained for audit only.
+
+The `work/` directory is deliberately local-only: it is ignored by Git and
+never published. The curated result of this evidence work is committed in
+`data/directions.json`, `data/publication_annotations.json`,
+`data/wellness.json` and `data/version.json`. To rebuild or update content,
+those data files — not the raw workbook or XML — are the operational source.

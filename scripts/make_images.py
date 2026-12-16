@@ -71,7 +71,7 @@ def make_og_card():
     draw_tracked(
         draw,
         (80, 92),
-        "OCULAR GENOMICS · OPHTHALMOLOGY",
+        "A PURSUER OF LIGHT AND VISION",
         eyebrow,
         ACCENT,
         tracking=2.2,
@@ -110,7 +110,7 @@ def make_og_card():
     left, right = 80, frame_x - 48
     max_name_width = right - left
     name_face = fit_font(
-        ["Shi Song", "Rong"],
+        ["Shisong", "Rong"],
         "Newsreader.ttf",
         146,
         96,
@@ -130,7 +130,7 @@ def make_og_card():
     name_size = name_face.size
     baseline_one = 264
     baseline_two = baseline_one + int(name_size * 0.93)
-    draw.text((left, baseline_one), "Shi Song", font=name_face, fill=INK, anchor="ls")
+    draw.text((left, baseline_one), "Shisong", font=name_face, fill=INK, anchor="ls")
     draw.text((left, baseline_two), "Rong", font=name_face_italic, fill=ACCENT, anchor="ls")
 
     rule_y = 457
@@ -154,7 +154,7 @@ def make_og_card():
         anchor="ls",
     )
     draw_tracked(draw, (80, 592), "rongshisong.github.io", small, MUTED, tracking=0.9)
-    draw.text((1120, 592), "MD, PhD", font=small, fill=MUTED, anchor="rs")
+    draw.text((1120, 592), "Wellness · Vision · Eye Care", font=small, fill=MUTED, anchor="rs")
 
     ASSETS.mkdir(parents=True, exist_ok=True)
     canvas.save(ASSETS / "og-card.jpg", "JPEG", quality=93, optimize=True, subsampling=0)

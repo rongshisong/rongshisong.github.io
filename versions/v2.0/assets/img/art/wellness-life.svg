@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" role="img" aria-labelledby="title desc">
+  <title id="title">A whole life in one line</title>
+  <desc id="desc">A rising curving line passes through three bright circles, suggesting years and stages of life.</desc>
+  <rect width="440" height="320" rx="20" fill="#F7F2E8"/>
+  <path d="M36 254 C 104 252, 114 178, 184 178 S 260 236, 316 164 S 388 74, 410 70" fill="none" stroke="#308695" stroke-width="3" stroke-linecap="round"/>
+  <path d="M36 274 C 120 272, 150 210, 220 210 S 300 260, 360 206 S 400 138, 414 128" fill="none" stroke="#E69D45" stroke-width="1.4" stroke-opacity=".7" stroke-dasharray="2 9"/>
+  <circle cx="108" cy="214" r="18" fill="#D45769" fill-opacity=".85"/>
+  <circle cx="232" cy="190" r="26" fill="#308695" fill-opacity=".85"/>
+  <circle cx="348" cy="120" r="34" fill="#E69D45"/>
+  <circle cx="347" cy="108" r="10" fill="#FBF7EE" fill-opacity=".65"/>
+  <g fill="none" stroke="#455054" stroke-width="1" stroke-opacity=".3">
+    <path d="M40 270 H404"/><path d="M40 282 H404" stroke-dasharray="1 10"/>
+  </g>
+  <circle cx="384" cy="236" r="5" fill="#455054" fill-opacity=".55"/>
+  <circle cx="64" cy="96" r="4" fill="#308695" fill-opacity=".6"/>
+</svg>

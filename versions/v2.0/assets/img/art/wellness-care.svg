@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" role="img" aria-labelledby="title desc">
+  <title id="title">A bridge from discovery to care</title>
+  <desc id="desc">A light bridge arches over water, linking a small eye on one bank to a hand on the other.</desc>
+  <rect width="440" height="320" rx="20" fill="#F7F2E8"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M44 226 C 128 178, 312 178, 396 226" stroke="#308695" stroke-width="3"/>
+    <path d="M44 226 H396" stroke="#455054" stroke-width="1.4" stroke-opacity=".5"/>
+    <path d="M86 226 V254 M128 226 V268 M172 226 V276 M220 226 V279 M268 226 V276 M312 226 V268 M354 226 V254" stroke="#455054" stroke-width="1" stroke-opacity=".4"/>
+    <path d="M44 252 C 124 248, 180 266, 244 262 S 336 248, 396 254" stroke="#308695" stroke-width="1" stroke-opacity=".35"/>
+    <path d="M44 266 C 148 262, 206 284, 286 276 S 358 264, 396 268" stroke="#E69D45" stroke-width="1" stroke-opacity=".55"/>
+    <path d="M70 128 C 98 98, 134 98, 162 128 C 134 158, 98 158, 70 128 Z" fill="#FBF7EE" stroke="#14322A" stroke-width="1.6"/>
+    <circle cx="116" cy="128" r="15" fill="#308695" fill-opacity=".9"/>
+    <circle cx="116" cy="128" r="6" fill="#FBF7EE" fill-opacity=".7"/>
+    <path d="M316 104 C 334 92, 358 94, 370 110 L 388 114 C 400 118, 398 132, 386 132 H 348 L 332 146 C 320 158, 302 148, 306 134 L 312 122" fill="#FBF7EE" stroke="#E69D45" stroke-width="1.6"/>
+  </g>
+  <circle cx="214" cy="86" r="24" fill="#E69D45" fill-opacity=".88"/>
+  <circle cx="294" cy="70" r="4" fill="#D45769" fill-opacity=".7"/>
+  <circle cx="74" cy="74" r="3" fill="#308695" fill-opacity=".6"/>
+</svg>

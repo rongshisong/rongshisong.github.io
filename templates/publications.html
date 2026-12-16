@@ -1,4 +1,4 @@
-<header class="page-header">
+<header class="page-header page-header--publications">
   <div class="container page-header-grid">
     <div class="page-header-copy">
       <p class="eyebrow">{{PUBLICATIONS_PAGE_LABEL}}</p>
@@ -21,7 +21,7 @@
         <label for="pub-search">Search</label>
         <div class="search-wrap">
           <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-          <input id="pub-search" type="search" placeholder="Title, author, journal…" autocomplete="off" data-pub-search>
+          <input id="pub-search" type="search" placeholder="Title, author, journal, direction…" autocomplete="off" data-pub-search>
         </div>
       </div>
       <div class="field field-sort">
@@ -34,13 +34,30 @@
       <p class="pub-count" aria-live="polite" data-pub-count>Showing {{PUBLICATIONS_TOTAL}} of {{PUBLICATIONS_TOTAL}} publications</p>
     </div>
 
-    <div class="pub-list pub-list--full" data-pub-list>
+    <div class="filter-bar">
+      <p class="filter-label">Research direction</p>
+      <div class="filter-chips" role="group" aria-label="Filter publications by research direction" data-pub-filters>
+        {{DIRECTION_FILTERS}}
+      </div>
+    </div>
+
+    <details class="role-legend" open>
+      <summary>
+        <span class="role-legend-title">{{ROLES_LABEL}}</span>
+        <span class="role-legend-hint">Author roles, at a glance</span>
+      </summary>
+      <p class="role-intro">{{ROLES_INTRO}}</p>
+      <div class="role-grid">{{ROLE_LEGEND}}</div>
+      <p class="role-note">{{ROLE_NOTE}}</p>
+    </details>
+
+    <div class="pub-list pub-list--full" data-pub-list data-pub-total="{{PUBLICATIONS_TOTAL}}">
       {{ALL_PUBLICATIONS}}
     </div>
 
     <div class="pub-empty" data-pub-empty hidden>
-      <p>No publications match that search.</p>
-      <button class="text-button" type="button" data-pub-reset>Clear search</button>
+      <p>No publications match those filters.</p>
+      <button class="text-button" type="button" data-pub-reset>Clear filters</button>
     </div>
 
     <p class="pub-page-note">{{PUBLICATIONS_PAGE_NOTE}}</p>

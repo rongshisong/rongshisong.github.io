@@ -1,0 +1,20 @@
+title: Shi Song Rong
+description: >-
+  Shi Song Rong, MD, PhD — Research Scientist at the Ocular Genomics Institute,
+  Mass Eye and Ear / Harvard Medical School. Glaucoma genetics, ocular genomics,
+  and inherited eye disease.
+url: https://rongshisong.github.io
+timezone: America/New_York
+
+# The published pages and assets are generated at the repository root by
+# scripts/build_site.py.  Keep development and provenance files out of the
+# GitHub Pages output.
+exclude:
+  - README.md
+  - prompt-log.txt
+  - .gitignore
+  - data
+  - scripts
+  - sources
+  - templates
+

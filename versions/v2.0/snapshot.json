@@ -1,0 +1,15 @@
+{
+  "version": "2.0",
+  "generated": "2026-12-16",
+  "publications": 77,
+  "international_publications": 65,
+  "chinese_language_publications": 12,
+  "directions": {
+    "glaucoma": 23,
+    "immune": 16,
+    "sight": 30,
+    "cross": 8
+  },
+  "selected_publications": 9,
+  "source_included": true
+}

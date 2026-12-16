@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" role="img" aria-labelledby="title desc">
+  <title id="title">Light falling into focus</title>
+  <desc id="desc">Warm rays pass through a lens and come together at a single point.</desc>
+  <rect width="440" height="320" rx="20" fill="#F7F2E8"/>
+  <circle cx="86" cy="84" r="38" fill="#E69D45"/>
+  <g stroke="#E69D45" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M86 24 V10"/><path d="M86 158 V144"/><path d="M26 84 H12"/><path d="M160 84 H146"/>
+    <path d="M44 42 34 32"/><path d="M138 136 128 126"/><path d="M138 32 128 42"/><path d="M44 126 34 136"/>
+  </g>
+  <g stroke="#E69D45" stroke-width="2" stroke-opacity=".5" fill="none">
+    <path d="M112 68 246 152"/><path d="M114 94 246 158"/><path d="M116 118 246 164"/>
+  </g>
+  <path d="M236 112 C 262 66, 300 66, 322 112 C 300 160, 262 160, 236 112 Z" fill="#FBF7EE" stroke="#308695" stroke-width="2"/>
+  <g stroke="#308695" stroke-width="2" stroke-linecap="round" fill="none">
+    <path d="M322 112 392 176"/><path d="M326 100 394 168"/><path d="M318 124 390 184"/>
+  </g>
+  <circle cx="394" cy="176" r="6" fill="#D45769"/>
+  <g fill="none" stroke="#455054" stroke-width="1" stroke-opacity=".35">
+    <path d="M44 246 H396"/><path d="M44 262 H396" stroke-dasharray="2 9"/>
+  </g>
+  <circle cx="344" cy="64" r="5" fill="#D45769" fill-opacity=".8"/>
+  <circle cx="368" cy="238" r="4" fill="#308695" fill-opacity=".8"/>
+</svg>

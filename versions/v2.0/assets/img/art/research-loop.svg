@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title desc">
+  <title id="title">A loop, not a line</title>
+  <desc id="desc">Four labelled points of a research loop — listen, read, test, translate — are joined by a circle.</desc>
+  <rect width="520" height="360" rx="24" fill="#F7F2E8"/>
+  <g fill="none" stroke-linecap="round">
+    <circle cx="260" cy="180" r="112" stroke="#D4CFC9" stroke-width="2"/>
+    <path d="M346 80 A112 112 0 0 1 364 238" stroke="#308695" stroke-width="4"/>
+    <path d="M174 280 A112 112 0 0 1 156 122" stroke="#E69D45" stroke-width="4"/>
+    <path d="M260 68 A112 112 0 0 1 304 76" stroke="#D45769" stroke-width="4"/>
+    <path d="M260 292 A112 112 0 0 1 216 284" stroke="#455054" stroke-width="4"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle" fill="#14322A">
+    <circle cx="260" cy="68" r="30" fill="#FBF7EE" stroke="#308695" stroke-width="1.5"/>
+    <text x="260" y="75" font-size="24">01</text>
+    <circle cx="372" cy="180" r="30" fill="#FBF7EE" stroke="#E69D45" stroke-width="1.5"/>
+    <text x="372" y="187" font-size="24">02</text>
+    <circle cx="260" cy="292" r="30" fill="#FBF7EE" stroke="#D45769" stroke-width="1.5"/>
+    <text x="260" y="299" font-size="24">03</text>
+    <circle cx="148" cy="180" r="30" fill="#FBF7EE" stroke="#455054" stroke-width="1.5"/>
+    <text x="148" y="187" font-size="24">04</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#455054">
+    <text x="260" y="124" font-size="12" letter-spacing="2">LISTEN</text>
+    <text x="422" y="184" font-size="12" letter-spacing="2">READ</text>
+    <text x="260" y="342" font-size="12" letter-spacing="2">TEST</text>
+    <text x="98" y="184" font-size="12" letter-spacing="2">TRANSLATE</text>
+  </g>
+</svg>

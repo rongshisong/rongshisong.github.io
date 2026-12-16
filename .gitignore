@@ -7,10 +7,12 @@ __pycache__/
 sources/.edge-profile*/
 sources/preview/
 
+# Local research and QA workspace (reference extracts, annotation builder, QA)
+work/
+
 # Local working notes
 prompt-log.txt
 
 # OS metadata
 .DS_Store
 Thumbs.db
-

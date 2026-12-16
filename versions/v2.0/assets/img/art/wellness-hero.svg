@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" role="img" aria-labelledby="title desc">
+  <title id="title">An eye holding a rising sun</title>
+  <desc id="desc">An eye shape encloses a teal iris and a warm sun; soft rays and dots surround it.</desc>
+  <rect width="760" height="560" rx="28" fill="#F7F2E8"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M64 280 C 196 116, 564 116, 696 280 C 564 444, 196 444, 64 280 Z" fill="#FBF7EE" stroke="#14322A" stroke-width="2"/>
+    <path d="M118 280 C 228 170, 532 170, 642 280 C 532 390, 228 390, 118 280 Z" stroke="#D4CFC9" stroke-width="1.2" stroke-dasharray="1 8"/>
+    <circle cx="380" cy="280" r="118" fill="#308695" fill-opacity=".84"/>
+    <circle cx="380" cy="280" r="92" fill="none" stroke="#FBF7EE" stroke-opacity=".25" stroke-width="1"/>
+    <circle cx="380" cy="280" r="46" fill="#E69D45"/>
+    <circle cx="380" cy="280" r="24" fill="#FBF7EE" fill-opacity=".28"/>
+  </g>
+  <g stroke="#E69D45" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M380 128 V92"/><path d="M380 432 V468"/><path d="M228 280 H192"/><path d="M532 280 H568"/>
+    <path d="M272 172 248 148"/><path d="M488 388 512 412"/><path d="M488 172 512 148"/><path d="M272 388 248 412"/>
+  </g>
+  <g fill="none" stroke="#308695" stroke-width="1.5" stroke-opacity=".55">
+    <path d="M62 440 C 166 392, 240 454, 334 424 S 510 374, 698 438"/>
+    <path d="M62 464 C 186 420, 260 478, 380 450 S 566 408, 698 462" stroke-opacity=".32"/>
+  </g>
+  <g>
+    <circle cx="120" cy="138" r="5" fill="#D45769" fill-opacity=".75"/>
+    <circle cx="662" cy="160" r="4" fill="#308695" fill-opacity=".65"/>
+    <circle cx="600" cy="462" r="5" fill="#E69D45" fill-opacity=".8"/>
+    <circle cx="154" cy="444" r="3" fill="#455054" fill-opacity=".65"/>
+    <circle cx="668" cy="342" r="3" fill="#D45769" fill-opacity=".55"/>
+  </g>
+</svg>

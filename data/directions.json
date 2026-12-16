@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-16",
+  "label": "Research directions",
+  "heading": "Four threads, one aim: sight.",
+  "intro": "My work follows three research directions, with a fourth cross-cutting thread on evidence and translation. Every publication on this site is assigned to one of these threads.",
+  "note": "Direction labels follow the local research-planning presentation and workbook; role evidence follows the reference worksheet and the published record.",
+  "items": [
+    {
+      "key": "glaucoma",
+      "number": "01",
+      "short_label": "Glaucoma",
+      "title": "Glaucoma, read in the genome",
+      "subtitle": "Why does a quiet disease run in some families — and why do its genetic clues differ between populations?",
+      "summary": "Glaucoma rarely announces itself. We ask what in our genes makes some eyes vulnerable, and how those clues can differ across populations.",
+      "explanation": [
+        "Glaucoma is a family of eye diseases that damage the optic nerve. The common forms are shaped by many genes, each with a small effect, alongside age, eye pressure, ancestry, and the shape of the eye. My colleagues and I bring together cohorts from around the world to find those genes and to ask whether the same variant matters equally in different populations.",
+        "The harder, more interesting step is turning a statistical signal into biology. Some variants change how a gene is switched on; others alter the protein it makes. With zebrafish models and human data, we test what those changes do to an eye as it develops and behaves. Each answer is a possible handle for earlier diagnosis or a new treatment."
+      ],
+      "questions": [
+        "Why does glaucoma run in some families more than others?",
+        "What can genomes from different populations tell us that one study alone cannot?",
+        "Which genetic signals actually change the biology of the eye?"
+      ],
+      "keywords": [
+        "Glaucoma",
+        "Primary open-angle glaucoma",
+        "Angle-closure glaucoma",
+        "GWAS",
+        "Zebrafish"
+      ],
+      "featured": [
+        "10.1038/s41467-020-20851-4",
+        "10.1001/jamaophthalmol.2024.0363",
+        "10.1016/j.visres.2024.108508"
+      ],
+      "origin": "PPT direction 1: 鉴定青光眼的分子遗传基础、明确人群特异性和致病机制; 文章与方向.xlsx: 青光眼的遗传因素的人群特异性与机制研究."
+    },
+    {
+      "key": "immune",
+      "number": "02",
+      "short_label": "Immune & inflammatory",
+      "title": "When the immune system turns on the eye",
+      "subtitle": "Inflammation can cloud the cornea, quiet the tear film, or press on the orbit. We look for the genes and pathways that tip these diseases into being — and for treatments gentle enough to use early.",
+      "summary": "Inflammation can cloud the cornea, quiet the tear film, or press on the orbit. We look for the genes and pathways behind immune-related eye disease, and for treatments gentle enough to use early.",
+      "explanation": [
+        "The eye has a special relationship with the immune system: it must defend itself without wrecking the delicate surface and the nerves behind it. When that balance slips, conditions such as keratoconus, dry eye, uveitis, thyroid eye disease, and inflammatory complications can threaten sight.",
+        "Our work asks who is at risk and why. We combine genetic association studies and global evidence reviews with laboratory testing of new ideas — including nanomaterial-based eye drops designed to calm inflammation and help the ocular surface repair itself."
+      ],
+      "questions": [
+        "Why do some immune-related eye diseases cluster in families?",
+        "Which inflammatory pathways are shared across eye diseases, and which are unique?",
+        "Can a treatment calm the eye without disturbing its defenses?"
+      ],
+      "keywords": [
+        "Keratoconus",
+        "Dry eye",
+        "Uveitis",
+        "Thyroid eye disease",
+        "Immune genetics",
+        "Nanozyme eye drops"
+      ],
+      "featured": [
+        "10.1038/s41598-017-04393-2",
+        "10.1038/srep16672",
+        "10.1007/s40820-024-01322-7"
+      ],
+      "origin": "PPT direction 2: 免疫炎症相关眼病的遗传因素与新药研发; 文章与方向.xlsx: 免疫炎症相关眼病的遗传因素与新药临床前研究."
+    },
+    {
+      "key": "sight",
+      "number": "03",
+      "short_label": "Sight-threatening disease",
+      "title": "Sight-threatening eye disease: genes, environment, and the long view",
+      "subtitle": "From the growing eye to the aging retina, vision is shaped by a lifetime of interaction between our genes and the world we live in.",
+      "summary": "From the growing eye to the aging retina, vision is shaped by a lifetime of interaction between our genes and the world we live in. We study myopia, diabetic retinopathy, macular degeneration, cataract, and the risk factors that connect them.",
+      "explanation": [
+        "Myopia is one of the clearest examples of a condition shaped by both nature and modern life: children's eyes grow in response to close work, time indoors, and light. Our 2014 study of schoolchildren in Beijing asked how two everyday habits — near work and time outdoors — line up with refractive error. More outdoor time was associated with slightly less myopic refraction in younger children; near work was not independently associated. The question still guides how we think about prevention.",
+        "Further down the retina, diabetes and aging can damage tiny vessels and the macula. Our work spans genetics, biomarkers, systematic reviews, and population cohorts, asking who is at greatest risk and what early signals could help."
+      ],
+      "questions": [
+        "Why have short-sightedness rates risen so quickly in some parts of the world?",
+        "Which signals in the blood or retina predict vision loss in diabetes?",
+        "How do aging, metabolism, and inflammation meet in age-related macular degeneration?"
+      ],
+      "keywords": [
+        "Myopia",
+        "Diabetic retinopathy",
+        "Age-related macular degeneration",
+        "Cataract",
+        "Epidemiology",
+        "Systematic review"
+      ],
+      "featured": [
+        "10.1097/opx.0000000000000219",
+        "10.1016/j.xops.2026.101187",
+        "10.1136/bjophthalmol-2018-313277"
+      ],
+      "origin": "PPT direction 3: 其他重要致视力损害性眼病的遗传与环境风险因素研究; 文章与方向.xlsx: 主要致盲性眼病的遗传与环境风险因素研究."
+    },
+    {
+      "key": "cross",
+      "number": "04",
+      "short_label": "Evidence & care",
+      "title": "From evidence to everyday care",
+      "subtitle": "How do discoveries earn their place in real lives — through transparent trials, careful evidence, and attention to the whole life course?",
+      "summary": "A cross-cutting thread asks how discoveries earn their place in real lives: transparent trials, careful evidence, and the factors that shape sight from the earliest days.",
+      "explanation": [
+        "A clinical-trial registry is not a glamorous data source, but it is a revealing one: what gets studied, by whom, and whether the results ever appear in public. Our work treats these records as a window into how translation really happens.",
+        "At the other end of the timeline, how a baby grows, what happens in the womb, and even how a corneal wound heals can echo decades later. We follow these questions where they lead — across ophthalmology, epidemiology, and the wider determinants of health."
+      ],
+      "questions": [
+        "What does the trial landscape reveal about what still needs to be studied?",
+        "How do early-life exposures shape later eye health?",
+        "What makes evidence clear enough to act on?"
+      ],
+      "keywords": [
+        "Trial transparency",
+        "Evidence synthesis",
+        "Retinopathy of prematurity",
+        "Lifecourse",
+        "Translation"
+      ],
+      "featured": [
+        "10.1136/bjo-2026-330847",
+        "10.1038/srep30732",
+        "10.1080/02713683.2016.1274038"
+      ],
+      "origin": "Cross-cutting '其他' work from 文章与方向.xlsx, plus cross-cutting methods and clinical-translation work."
+    }
+  ]
+}

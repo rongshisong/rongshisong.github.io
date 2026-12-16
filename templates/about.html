@@ -1,0 +1,63 @@
+<header class="page-header page-header--about">
+  <div class="container page-header-grid">
+    <div class="page-header-copy">
+      <p class="eyebrow">{{ABOUT_LABEL}}</p>
+      <h1 class="page-title">{{ABOUT_HEADING}}</h1>
+      <p class="page-lead">{{ABOUT_LEAD}}</p>
+    </div>
+    <figure class="about-photo">
+      <div class="portrait-wrap">
+        <img src="{{PORTRAIT_SRC}}" alt="{{PORTRAIT_ALT}}" width="250" height="250" fetchpriority="high">
+      </div>
+      <figcaption>{{PORTRAIT_CAPTION}}</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="section reveal" aria-labelledby="bio-title">
+  <div class="container section-grid">
+    <aside class="section-aside">
+      <p class="section-label"><span class="section-num">01</span>{{ABOUT_LABEL}}</p>
+      <h2 class="section-title" id="bio-title">{{ABOUT_SECTION_HEADING}}</h2>
+    </aside>
+    <div class="section-body">
+      <div class="prose">{{ABOUT_PARAGRAPHS}}</div>
+      <ul class="keywords" aria-label="Research areas">{{ABOUT_KEYWORDS}}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal" id="background" aria-labelledby="background-title">
+  <div class="container section-grid">
+    <aside class="section-aside">
+      <p class="section-label"><span class="section-num">02</span>{{BACKGROUND_LABEL}}</p>
+      <h2 class="section-title" id="background-title">{{BACKGROUND_HEADING}}</h2>
+    </aside>
+    <div class="section-body">
+      <p class="lead">{{BACKGROUND_INTRO}}</p>
+      <div class="timeline-groups">
+        <div class="timeline-group">
+          <h3 class="group-label">Appointments</h3>
+          <ol class="timeline">{{APPOINTMENTS_HTML}}</ol>
+        </div>
+        <div class="timeline-group">
+          <h3 class="group-label">Education</h3>
+          <ol class="timeline">{{EDUCATION_HTML}}</ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal" id="code" aria-labelledby="code-title">
+  <div class="container section-grid">
+    <aside class="section-aside">
+      <p class="section-label"><span class="section-num">03</span>{{CODE_LABEL}}</p>
+      <h2 class="section-title" id="code-title">{{CODE_HEADING}}</h2>
+    </aside>
+    <div class="section-body">
+      <p class="lead">{{CODE_INTRO}}</p>
+      <div class="code-list">{{CODE_CARDS}}</div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,937 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-16",
+  "description": "Curated research-direction and author-role annotations for every publication record. Direction keys map to data/directions.json; role tokens map in scripts/build_site.py.",
+  "items": [
+    {
+      "id": "doi:10.1016/j.xops.2026.101187",
+      "direction": "sight",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_first_author",
+        "co_corresponding_author"
+      ],
+      "byline_position": 11,
+      "byline_total": 11,
+      "evidence": "JATS XML: Yu Wang, Bo Zang and Shisong Rong contributed equally; four corresponding authors including Shisong Rong."
+    },
+    {
+      "id": "doi:10.1016/j.survophthal.2026.11.015",
+      "direction": "sight",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_corresponding_author"
+      ],
+      "byline_position": 5,
+      "byline_total": 6,
+      "evidence": "Crossref confirms the six-author order (Xinping Yan, Yingshi Zou, Tianyi Luo, Jingfa Zhang, Shisong Rong, Ming-Ming Yang); OpenAlex lists both Shisong Rong and Ming-Ming Yang as corresponding authors. The publisher page was not readable at the last check."
+    },
+    {
+      "id": "doi:10.1136/bjo-2026-330847",
+      "direction": "cross",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "sole_author",
+        "corresponding_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 1,
+      "evidence": "Single-author article; corresponding author (OpenAlex)."
+    },
+    {
+      "id": "doi:10.1002/biof.70165",
+      "direction": "immune",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 8,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1002/mdb2.70008",
+      "direction": "sight",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 5,
+      "byline_total": 10,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1016/j.visres.2024.108508",
+      "direction": "glaucoma",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 3,
+      "evidence": "Byline first author; Janey L. Wiggs corresponding."
+    },
+    {
+      "id": "doi:10.1016/j.exer.2025.110287",
+      "direction": "sight",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 6,
+      "byline_total": 17,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.3389/fpsyt.2025.1521347",
+      "direction": "sight",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_first_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 12,
+      "evidence": "JATS XML: Yu Wang, Shisong Rong and Bo Zang contributed equally; Yu Wang, Lin Zhong and Bo Zang corresponding (Rong not corresponding)."
+    },
+    {
+      "id": "doi:10.1007/s40820-024-01322-7",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "co_corresponding_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 11,
+      "evidence": "JATS XML: five corresponding authors including Shisong Rong; no equal-contribution note."
+    },
+    {
+      "id": "doi:10.1001/jamaophthalmol.2024.0363",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "co_first_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 12,
+      "evidence": "PMC full text: “Ms Liang, Ms Wang, and Dr Rong contributed equally to this work”; Li Jia Chen is the corresponding author."
+    },
+    {
+      "id": "doi:10.3390/genes15020142",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author",
+        "corresponding_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 3,
+      "evidence": "Byline first author; EBSCO/PubMed record identifies Shisong Rong as corresponding author."
+    },
+    {
+      "id": "doi:10.1097/iae.0000000000003992",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "co_first_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 11,
+      "evidence": "Ovid author page: B. Zang and S. Rong contributed equally; Yu Wang corresponding."
+    },
+    {
+      "id": "doi:10.3390/genes15020161",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author",
+        "corresponding_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 2,
+      "evidence": "Byline first author; sole corresponding author (PubMed/OpenAlex)."
+    },
+    {
+      "id": "doi:10.3390/genes14030653",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "co_first_author",
+        "corresponding_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 2,
+      "evidence": "JATS XML: Xinting Yu and Shisong Rong contributed equally; Shisong Rong corresponding."
+    },
+    {
+      "id": "doi:10.3390/ijms24043925",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author",
+        "corresponding_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 2,
+      "evidence": "Byline first author; sole corresponding author (PubMed/OpenAlex)."
+    },
+    {
+      "id": "doi:10.3389/fendo.2023.1263508",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "co_first_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 11,
+      "evidence": "JATS XML: Bo Zang and Shisong Rong contributed equally; Yu Wang corresponding."
+    },
+    {
+      "id": "doi:10.1002/humu.24320",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 15,
+      "byline_total": 16,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1136/bjophthalmol-2021-318953",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 13,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.2147/dmso.s343926",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 11,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1101/mcs.a006131",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 10,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1038/s41467-020-20851-4",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 34,
+      "byline_total": 100,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1080/09286586.2019.1680702",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 4,
+      "byline_total": 10,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1111/ceo.13744",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "co_first_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 18,
+      "evidence": "Publisher page: Shi Yao Lu, Shi Song Rong and Zhenggen Wu contributed equally; Li Jia Chen corresponding."
+    },
+    {
+      "id": "doi:10.1016/j.exer.2020.108215",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 10,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1007/978-981-15-8120-5_15",
+      "direction": "glaucoma",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 3,
+      "evidence": "Byline first author; Li Jia Chen corresponding (OpenAlex)."
+    },
+    {
+      "id": "doi:10.1136/bjophthalmol-2018-313277",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 14,
+      "evidence": "Byline first author; Danny Ng corresponding."
+    },
+    {
+      "id": "doi:10.1136/bjophthalmol-2018-312159",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 9,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1016/j.exer.2018.12.014",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 16,
+      "evidence": "Byline first author; Li Jia Chen corresponding."
+    },
+    {
+      "id": "doi:10.1016/j.survophthal.2017.09.009",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "co_first_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 5,
+      "evidence": "Publisher footnote: Bakthavatchalam, Lai and Rong contributed equally; Marten Brelen corresponding."
+    },
+    {
+      "id": "doi:10.1017/s0007114518002933",
+      "direction": "cross",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 9,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1016/j.jcrs.2018.08.021",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 3,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1136/bjophthalmol-2017-311576",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 8,
+      "byline_total": 11,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "pmid:30078984",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 11,
+      "byline_total": 13,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1007/978-981-13-0884-0_29",
+      "direction": "glaucoma",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 4,
+      "byline_total": 7,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1155/2017/8145651",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 2,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1038/s41598-017-04393-2",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 11,
+      "evidence": "Byline first author; Vishal Jhanji and Li Jia Chen corresponding."
+    },
+    {
+      "id": "doi:10.1038/s41598-017-11998-0",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 6,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1155/2017/2761301",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 4,
+      "byline_total": 8,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1080/02713683.2016.1274038",
+      "direction": "cross",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 10,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1007/978-4-431-56511-6_16",
+      "direction": "sight",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 3,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1038/srep35177",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 4,
+      "byline_total": 10,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1097/apo.0000000000000224",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 3,
+      "evidence": "Byline first author; no corresponding-author metadata found on OpenAlex."
+    },
+    {
+      "id": "doi:10.1016/j.ophtha.2015.12.027",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 12,
+      "evidence": "Byline first author; Li Jia Chen corresponding."
+    },
+    {
+      "id": "doi:10.1038/srep27837",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "co_first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 15,
+      "evidence": "JATS XML: Shisong Rong, Li Jia Chen, Christopher Leung and Kenji Matsushita contributed equally; Li Jia Chen corresponding."
+    },
+    {
+      "id": "doi:10.1038/srep30732",
+      "direction": "cross",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 4,
+      "byline_total": 9,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1167/iovs.iovs-15-18677",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 7,
+      "byline_total": 11,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1016/j.ophtha.2015.05.012",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 4,
+      "byline_total": 10,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1038/srep09091",
+      "direction": "cross",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 5,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1097/ijg.0000000000000075",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 4,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1038/srep16672",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "co_first_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 6,
+      "evidence": "JATS XML: Kah Hie Wong, Shisong Rong and Li Jia Chen contributed equally; Li Jia Chen corresponding."
+    },
+    {
+      "id": "doi:10.1038/srep09497",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 8,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.4103/2008-322x.176893",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 5,
+      "byline_total": 7,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1097/opx.0000000000000219",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 7,
+      "byline_total": 9,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0108196",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 11,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1097/opx.0000000000000224",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "co_first_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 6,
+      "evidence": "Acknowledgment: Shu Min Tang and Shi Song Rong contributed equally and are considered co-first authors; Li Jia Chen corresponding."
+    },
+    {
+      "id": "doi:10.1167/iovs.14-15046",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 5,
+      "evidence": "Byline first author; Vishal Jhanji corresponding."
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0109142",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 4,
+      "byline_total": 8,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1097/ijg.0b013e318285ff44",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 14,
+      "evidence": "Byline first author; Yuanbo Liang corresponding."
+    },
+    {
+      "id": "doi:10.1016/j.ophtha.2013.03.044",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 5,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1136/bjophthalmol-2012-302468",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 7,
+      "byline_total": 9,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1038/eye.2012.291",
+      "direction": "glaucoma",
+      "in_table_55": true,
+      "table_highlight": "第一或通讯",
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 10,
+      "evidence": "Byline first author; Yuanbo Liang corresponding (PubMed/OpenAlex)."
+    },
+    {
+      "id": "doi:10.3892/mmr.2013.1710",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 6,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1136/bjophthalmol-2013-303679",
+      "direction": "immune",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 6,
+      "byline_total": 7,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1097/opx.0b013e31828deef1",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 6,
+      "byline_total": 9,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.1097/opx.0b013e3182775e05",
+      "direction": "sight",
+      "in_table_55": true,
+      "table_highlight": "Important co-author",
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 6,
+      "byline_total": 9,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.3760/cma.j.cn112142-20211210-00581",
+      "direction": "sight",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 9,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.3760/cma.j.issn.0412-4081.2017.04.012",
+      "direction": "glaucoma",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 5,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.13281/j.cnki.issn.1004-4469.2014.02.006",
+      "direction": "glaucoma",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 7,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.13281/j.cnki.issn.1004-4469.2014.06.008",
+      "direction": "glaucoma",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 4,
+      "byline_total": 7,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "title:bb682510edd5",
+      "direction": "glaucoma",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 4,
+      "evidence": "Byline first author from publication record; corresponding-author status not verified."
+    },
+    {
+      "id": "title:4710e5d4cd23",
+      "direction": "sight",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 3,
+      "byline_total": 6,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "doi:10.3760/cma.j.issn.0412-4081.2012.07.021",
+      "direction": "sight",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 4,
+      "byline_total": 6,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "title:51ea05d40bb4",
+      "direction": "glaucoma",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 5,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "title:6fcdc6c44064",
+      "direction": "cross",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 4,
+      "byline_total": 5,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "title:f0b8a3883d75",
+      "direction": "glaucoma",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 2,
+      "byline_total": 8,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "title:f4b157f194bc",
+      "direction": "cross",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "co_author"
+      ],
+      "byline_position": 6,
+      "byline_total": 8,
+      "evidence": "Byline position; role follows the 文章与方向.xlsx reference table and the publication record."
+    },
+    {
+      "id": "title:4e8b4f3f7493",
+      "direction": "cross",
+      "in_table_55": false,
+      "table_highlight": null,
+      "roles": [
+        "first_author"
+      ],
+      "byline_position": 1,
+      "byline_total": 3,
+      "evidence": "Byline first author from publication record; corresponding-author status not verified."
+    }
+  ]
+}

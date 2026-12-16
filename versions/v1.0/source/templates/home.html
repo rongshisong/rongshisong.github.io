@@ -1,0 +1,108 @@
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">{{HERO_EYEBROW}}</p>
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-first">{{HERO_FIRST_NAME}}</span>
+        <span class="hero-last">{{HERO_LAST_NAME}}</span>
+      </h1>
+      <p class="hero-statement">{{HERO_STATEMENT}}</p>
+      <div class="hero-roles">{{HERO_ROLES}}</div>
+      <div class="hero-actions">{{HERO_ACTIONS}}</div>
+    </div>
+    <figure class="hero-figure">
+      <div class="portrait-wrap">
+        <img src="{{PORTRAIT_SRC}}" alt="{{PORTRAIT_ALT}}" width="250" height="250" fetchpriority="high">
+      </div>
+      <figcaption>{{PORTRAIT_CAPTION}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="metrics" aria-label="Publication metrics">
+  <div class="container">
+    <div class="metrics-grid">{{METRICS_ITEMS}}</div>
+    <p class="metrics-note">{{METRICS_NOTE}}</p>
+  </div>
+</section>
+
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container section-grid">
+    <aside class="section-aside">
+      <p class="section-label"><span class="section-num">01</span>{{ABOUT_LABEL}}</p>
+      <h2 class="section-title" id="about-title">{{ABOUT_HEADING}}</h2>
+    </aside>
+    <div class="section-body">
+      <div class="prose">{{ABOUT_PARAGRAPHS}}</div>
+      <ul class="keywords" aria-label="Research areas">{{ABOUT_KEYWORDS}}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="research" aria-labelledby="research-title">
+  <div class="container section-grid">
+    <aside class="section-aside">
+      <p class="section-label"><span class="section-num">02</span>{{RESEARCH_LABEL}}</p>
+      <h2 class="section-title" id="research-title">{{RESEARCH_HEADING}}</h2>
+    </aside>
+    <div class="section-body">
+      <p class="lead">{{RESEARCH_INTRO}}</p>
+      <div class="themes">{{RESEARCH_THEMES}}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="publications" aria-labelledby="publications-title">
+  <div class="container section-grid">
+    <aside class="section-aside">
+      <p class="section-label"><span class="section-num">03</span>{{PUBLICATIONS_LABEL}}</p>
+      <h2 class="section-title" id="publications-title">{{PUBLICATIONS_HEADING}}</h2>
+    </aside>
+    <div class="section-body">
+      <p class="lead">{{PUBLICATIONS_INTRO}}</p>
+      <div class="pub-list">{{SELECTED_PUBLICATIONS}}</div>
+      <div class="pub-footer">
+        <p class="pub-note">{{PUBLICATIONS_NOTE}}</p>
+        <a class="link-arrow" href="{{HOME}}publications/">
+          All {{PUBLICATIONS_COUNT}} publications
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="background" aria-labelledby="background-title">
+  <div class="container section-grid">
+    <aside class="section-aside">
+      <p class="section-label"><span class="section-num">04</span>{{BACKGROUND_LABEL}}</p>
+      <h2 class="section-title" id="background-title">{{BACKGROUND_HEADING}}</h2>
+    </aside>
+    <div class="section-body">
+      <p class="lead">{{BACKGROUND_INTRO}}</p>
+      <div class="timeline-groups">
+        <div class="timeline-group">
+          <h3 class="group-label">Appointments</h3>
+          <ol class="timeline">{{BACKGROUND_APPOINTMENTS}}</ol>
+        </div>
+        <div class="timeline-group">
+          <h3 class="group-label">Education</h3>
+          <ol class="timeline">{{BACKGROUND_EDUCATION}}</ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="code" aria-labelledby="code-title">
+  <div class="container section-grid">
+    <aside class="section-aside">
+      <p class="section-label"><span class="section-num">05</span>{{CODE_LABEL}}</p>
+      <h2 class="section-title" id="code-title">{{CODE_HEADING}}</h2>
+    </aside>
+    <div class="section-body">
+      <p class="lead">{{CODE_INTRO}}</p>
+      <div class="code-list">{{CODE_CARDS}}</div>
+    </div>
+  </div>
+</section>
